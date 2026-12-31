@@ -1,0 +1,3333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="三上100分" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <title>清北名师 · 新版人教PEP三上英语冲刺100分实验室</title>
+  <meta name="description" content="紧扣2024/2025/2026最新版人教PEP小学英语三年级上册教材：整合26字母四线三格与自然拼读CVC实验室、60核心词双速朗读、新教材五大语法避坑、交互式连词成句与100+10仿真考场，高效查缺补漏冲满分。" />
+  <style>
+
+:root {
+  --background: #f7f8fa;
+  --content: #f1f3f7;
+  --card: #ffffff;
+  --border: #dde2ec;
+  --card-border: #e6eaf2;
+  --foreground: #182032;
+  --muted-foreground: #5a657d;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1f2937;
+  --success: #15803d;
+  --warning: #d97706;
+  --error: #dc2626;
+  --chart-1: #2563eb;
+  --chart-2: #0d9488;
+  --chart-3: #d97706;
+  --chart-4: #7c3aed;
+  --chart-5: #db2777;
+  --chart-6: #16a34a;
+}
+[data-theme="dark"] {
+  --background: #0f1420;
+  --content: #171e2e;
+  --card: #1d263b;
+  --border: #2e3b56;
+  --card-border: #28344d;
+  --foreground: #eef2fa;
+  --muted-foreground: #9ca8c2;
+  --primary: #60a5fa;
+  --primary-foreground: #0b1120;
+  --secondary: #24304a;
+  --secondary-foreground: #e5ecf9;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --error: #f87171;
+  --chart-1: #60a5fa;
+  --chart-2: #2dd4bf;
+  --chart-3: #fbbf24;
+  --chart-4: #a78bfa;
+  --chart-5: #f472b6;
+  --chart-6: #4ade80;
+}
+/* Minimal Preflight for consistent Safari / Chrome / Edge / iPad rendering */
+*, *::before, *::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: var(--border); }
+html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif; }
+body { margin: 0; font-family: inherit; }
+h1, h2, h3, h4, p, figure, blockquote, ul, ol { margin: 0; }
+ul, ol { list-style: none; padding: 0; }
+button, input, select, textarea { font-family: inherit; font-size: 100%; color: inherit; margin: 0; padding: 0; background: transparent; }
+button { cursor: pointer; }
+img, svg, canvas { display: block; max-width: 100%; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.92em; padding: 1px 5px; border-radius: 5px; background: color-mix(in srgb, var(--foreground) 7%, transparent); }
+a { color: inherit; text-decoration: none; }
+
+/* Compiled Offline Tailwind Utilities (0 External Dependencies) */
+.-translate-x-1\/2{transform:translateX(-50%);}
+.accent-\[var\(--foreground\)\]{accent-color:var(--foreground);}
+.accent-\[var\(--primary\)\]{accent-color:var(--primary);}
+.accent-\[var\(--success\)\]{accent-color:var(--success);}
+.backdrop-blur-sm{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);}
+.bg-\[var\(--background\)\]{background-color:var(--background);}
+.bg-\[var\(--background\)\]\/95{background-color:color-mix(in srgb, var(--background) 95%, transparent);}
+.bg-\[var\(--card\)\]{background-color:var(--card);}
+.bg-\[var\(--content\)\]{background-color:var(--content);}
+.bg-\[var\(--error\)\]{background-color:var(--error);}
+.bg-\[var\(--foreground\)\]{background-color:var(--foreground);}
+.bg-\[var\(--primary\)\]{background-color:var(--primary);}
+.bg-\[var\(--success\)\]{background-color:var(--success);}
+.bg-transparent{background-color:transparent;}
+.block{display:block;}
+.border{border-width:1px;}
+.border-0{border-width:0px;}
+.border-2{border-width:2px;}
+.border-\[var\(--border\)\]{border-color:var(--border);}
+.border-\[var\(--card-border\)\]{border-color:var(--card-border);}
+.border-\[var\(--error\)\]{border-color:var(--error);}
+.border-\[var\(--primary\)\]{border-color:var(--primary);}
+.border-\[var\(--success\)\]{border-color:var(--success);}
+.border-\[var\(--warning\)\]{border-color:var(--warning);}
+.border-b{border-bottom-width:1px;}
+.border-dashed{border-style:dashed;}
+.border-l-4{border-left-width:4px;}
+.border-t{border-top-width:1px;}
+.border-transparent{border-color:transparent;}
+.bottom-3{bottom:0.75rem;}
+.bottom-4{bottom:1rem;}
+.col-span-3{grid-column:span 3 / span 3;}
+.cursor-pointer{cursor:pointer;}
+.disabled\:opacity-40:disabled{opacity:0.4;}
+.duration-1000{transition-duration:1000ms;}
+.duration-200{transition-duration:200ms;}
+.duration-300{transition-duration:300ms;}
+.fixed{position:fixed;}
+.flex{display:flex;}
+.flex-1{flex:1 1 0%;}
+.flex-col{flex-direction:column;}
+.flex-wrap{flex-wrap:wrap;}
+.focus\:border-\[var\(--primary\)\]:focus{border-color:var(--primary);}
+.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px;}
+.font-black{font-weight:900;}
+.font-bold{font-weight:700;}
+.font-extrabold{font-weight:800;}
+.font-medium{font-weight:500;}
+.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+.font-normal{font-weight:400;}
+.font-semibold{font-weight:600;}
+.gap-1{gap:0.25rem;}
+.gap-1\.5{gap:0.375rem;}
+.gap-2{gap:0.5rem;}
+.gap-2\.5{gap:0.625rem;}
+.gap-3{gap:0.75rem;}
+.gap-3\.5{gap:0.875rem;}
+.gap-4{gap:1rem;}
+.gap-5{gap:1.25rem;}
+.grid{display:grid;}
+.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr));}
+.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+.grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr));}
+.grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr));}
+.h-10{height:2.5rem;}
+.h-11{height:2.75rem;}
+.h-12{height:3rem;}
+.h-2{height:0.5rem;}
+.h-20{height:5rem;}
+.h-28{height:7rem;}
+.h-32{height:8rem;}
+.h-44{height:11rem;}
+.h-6{height:1.5rem;}
+.h-7{height:1.75rem;}
+.h-9{height:2.25rem;}
+.h-auto{height:auto;}
+.h-fit{height:fit-content;}
+.h-full{height:100%;}
+.hidden{display:none;}
+.hover\:border-\[var\(--primary\)\]:hover{border-color:var(--primary);}
+.hover\:underline:hover{text-decoration-line:underline;}
+.indent-7{text-indent:1.75rem;}
+.inline-block{display:inline-block;}
+.inline-flex{display:inline-flex;}
+.inset-0{inset:0px;}
+.italic{font-style:italic;}
+.items-baseline{align-items:baseline;}
+.items-center{align-items:center;}
+.items-start{align-items:flex-start;}
+.justify-between{justify-content:space-between;}
+.justify-center{justify-content:center;}
+.leading-none{line-height:1;}
+.leading-relaxed{line-height:1.625;}
+.leading-snug{line-height:1.375;}
+.left-1\/2{left:50%;}
+.max-w-2xl{max-width:42rem;}
+.max-w-6xl{max-width:72rem;}
+.max-w-\[220px\]{max-width:220px;}
+.max-w-\[300px\]{max-width:300px;}
+.max-w-\[360px\]{max-width:360px;}
+.max-w-lg{max-width:32rem;}
+.max-w-md{max-width:28rem;}
+.max-w-sm{max-width:24rem;}
+.max-w-xl{max-width:36rem;}
+.max-w-xs{max-width:20rem;}
+.mb-1{margin-bottom:0.25rem;}
+.mb-2{margin-bottom:0.5rem;}
+.min-h-\[44px\]{min-height:44px;}
+.min-h-\[48px\]{min-height:48px;}
+.min-h-\[60px\]{min-height:60px;}
+.min-w-0{min-width:0px;}
+.min-w-\[200px\]{min-width:200px;}
+.min-w-\[280px\]{min-width:280px;}
+.min-w-\[330px\]{min-width:330px;}
+.ml-1{margin-left:0.25rem;}
+.ml-2{margin-left:0.5rem;}
+.mt-0\.5{margin-top:0.125rem;}
+.mt-1{margin-top:0.25rem;}
+.mt-1\.5{margin-top:0.375rem;}
+.mt-2{margin-top:0.5rem;}
+.mt-2\.5{margin-top:0.625rem;}
+.mt-3{margin-top:0.75rem;}
+.mt-4{margin-top:1rem;}
+.mt-5{margin-top:1.25rem;}
+.mx-auto{margin-left:auto;margin-right:auto;}
+.my-1{margin-top:0.25rem;margin-bottom:0.25rem;}
+.my-2{margin-top:0.5rem;margin-bottom:0.5rem;}
+.my-3{margin-top:0.75rem;margin-bottom:0.75rem;}
+.opacity-0{opacity:0;}
+.opacity-55{opacity:0.55;}
+.opacity-90{opacity:0.9;}
+.outline-none{outline:2px solid transparent;outline-offset:2px;}
+.overflow-hidden{overflow:hidden;}
+.overflow-x-auto{overflow-x:auto;}
+.p-0{padding:0px;}
+.p-10{padding:2.5rem;}
+.p-2{padding:0.5rem;}
+.p-2\.5{padding:0.625rem;}
+.p-3{padding:0.75rem;}
+.p-3\.5{padding:0.875rem;}
+.p-4{padding:1rem;}
+.p-5{padding:1.25rem;}
+.p-6{padding:1.5rem;}
+.p-8{padding:2rem;}
+.pb-0\.5{padding-bottom:0.125rem;}
+.pb-1{padding-bottom:0.25rem;}
+.pb-2\.5{padding-bottom:0.625rem;}
+.pb-3{padding-bottom:0.75rem;}
+.pb-6{padding-bottom:1.5rem;}
+.pointer-events-none{pointer-events:none;}
+.pr-2{padding-right:0.5rem;}
+.pt-0\.5{padding-top:0.125rem;}
+.pt-1{padding-top:0.25rem;}
+.pt-2{padding-top:0.5rem;}
+.pt-2\.5{padding-top:0.625rem;}
+.pt-3{padding-top:0.75rem;}
+.px-1\.5{padding-left:0.375rem;padding-right:0.375rem;}
+.px-2{padding-left:0.5rem;padding-right:0.5rem;}
+.px-2\.5{padding-left:0.625rem;padding-right:0.625rem;}
+.px-3{padding-left:0.75rem;padding-right:0.75rem;}
+.px-3\.5{padding-left:0.875rem;padding-right:0.875rem;}
+.px-4{padding-left:1rem;padding-right:1rem;}
+.px-5{padding-left:1.25rem;padding-right:1.25rem;}
+.px-6{padding-left:1.5rem;padding-right:1.5rem;}
+.px-7{padding-left:1.75rem;padding-right:1.75rem;}
+.px-8{padding-left:2rem;padding-right:2rem;}
+.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem;}
+.py-1{padding-top:0.25rem;padding-bottom:0.25rem;}
+.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem;}
+.py-2{padding-top:0.5rem;padding-bottom:0.5rem;}
+.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem;}
+.py-3{padding-top:0.75rem;padding-bottom:0.75rem;}
+.py-4{padding-top:1rem;padding-bottom:1rem;}
+.py-5{padding-top:1.25rem;padding-bottom:1.25rem;}
+.py-6{padding-top:1.5rem;padding-bottom:1.5rem;}
+.relative{position:relative;}
+.right-3{right:0.75rem;}
+.rounded{border-radius:0.25rem;}
+.rounded-2xl{border-radius:1rem;}
+.rounded-full{border-radius:9999px;}
+.rounded-lg{border-radius:0.5rem;}
+.rounded-md{border-radius:0.375rem;}
+.rounded-xl{border-radius:0.75rem;}
+.select-none{user-select:none;-webkit-user-select:none;}
+.shadow-lg{box-shadow:0 10px 15px -3px rgba(0,0,0,0.12),0 4px 6px -4px rgba(0,0,0,0.08);}
+.shadow-xl{box-shadow:0 20px 25px -5px rgba(0,0,0,0.14),0 8px 10px -6px rgba(0,0,0,0.08);}
+.shrink-0{flex-shrink:0;}
+.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.125rem;}
+.space-y-1 > :not([hidden]) ~ :not([hidden]){margin-top:0.25rem;}
+.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.375rem;}
+.space-y-2 > :not([hidden]) ~ :not([hidden]){margin-top:0.5rem;}
+.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.625rem;}
+.space-y-3 > :not([hidden]) ~ :not([hidden]){margin-top:0.75rem;}
+.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.875rem;}
+.space-y-4 > :not([hidden]) ~ :not([hidden]){margin-top:1rem;}
+.space-y-5 > :not([hidden]) ~ :not([hidden]){margin-top:1.25rem;}
+.space-y-6 > :not([hidden]) ~ :not([hidden]){margin-top:1.5rem;}
+.sticky{position:sticky;}
+.text-2xl{font-size:1.5rem;line-height:2rem;}
+.text-3xl{font-size:1.875rem;line-height:2.25rem;}
+.text-4xl{font-size:2.25rem;line-height:2.5rem;}
+.text-5xl{font-size:3rem;line-height:1.1;}
+.text-\[var\(--background\)\]{color:var(--background);}
+.text-\[var\(--error\)\]{color:var(--error);}
+.text-\[var\(--foreground\)\]{color:var(--foreground);}
+.text-\[var\(--muted-foreground\)\]{color:var(--muted-foreground);}
+.text-\[var\(--primary\)\]{color:var(--primary);}
+.text-\[var\(--primary-foreground\)\]{color:var(--primary-foreground);}
+.text-\[var\(--success\)\]{color:var(--success);}
+.text-\[var\(--warning\)\]{color:var(--warning);}
+.text-base{font-size:1rem;line-height:1.5rem;}
+.text-center{text-align:center;}
+.text-left{text-align:left;}
+.text-lg{font-size:1.125rem;line-height:1.75rem;}
+.text-right{text-align:right;}
+.text-sm{font-size:0.875rem;line-height:1.25rem;}
+.text-xl{font-size:1.25rem;line-height:1.75rem;}
+.text-xs{font-size:0.75rem;line-height:1rem;}
+.top-0{top:0px;}
+.top-\[108px\]{top:108px;}
+.tracking-tight{letter-spacing:-0.025em;}
+.tracking-wide{letter-spacing:0.025em;}
+.tracking-wider{letter-spacing:0.05em;}
+.tracking-widest{letter-spacing:0.1em;}
+.transition{transition-property:color,background-color,border-color,transform,opacity;transition-duration:150ms;transition-timing-function:ease;}
+.transition-all{transition-property:all;transition-duration:150ms;transition-timing-function:ease;}
+.transition-colors{transition-property:color,background-color,border-color;transition-duration:150ms;transition-timing-function:ease;}
+.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.w-10{width:2.5rem;}
+.w-11{width:2.75rem;}
+.w-12{width:3rem;}
+.w-16{width:4rem;}
+.w-20{width:5rem;}
+.w-24{width:6rem;}
+.w-28{width:7rem;}
+.w-32{width:8rem;}
+.w-44{width:11rem;}
+.w-48{width:12rem;}
+.w-56{width:14rem;}
+.w-6{width:1.5rem;}
+.w-64{width:16rem;}
+.w-7{width:1.75rem;}
+.w-8{width:2rem;}
+.w-9{width:2.25rem;}
+.w-\[min\(94vw\,420px\)\]{width:min(94vw,420px);}
+.w-full{width:100%;}
+.whitespace-pre-line{white-space:pre-line;}
+.z-20{z-index:20;}
+.z-30{z-index:30;}
+.z-40{z-index:40;}
+.z-50{z-index:50;}
+@media (min-width: 640px) {
+.sm\:col-span-1{grid-column:span 1 / span 1;}
+.sm\:col-span-5{grid-column:span 5 / span 5;}
+.sm\:flex-row{flex-direction:row;}
+.sm\:gap-2{gap:0.5rem;}
+.sm\:gap-3{gap:0.75rem;}
+.sm\:grid-cols-11{grid-template-columns:repeat(11,minmax(0,1fr));}
+.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr));}
+.sm\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr));}
+.sm\:grid-cols-9{grid-template-columns:repeat(9,minmax(0,1fr));}
+.sm\:h-14{height:3.5rem;}
+.sm\:p-5{padding:1.25rem;}
+.sm\:p-6{padding:1.5rem;}
+.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem;}
+.sm\:py-6{padding-top:1.5rem;padding-bottom:1.5rem;}
+.sm\:text-2xl{font-size:1.5rem;line-height:2rem;}
+.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem;}
+.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem;}
+.sm\:text-5xl{font-size:3rem;line-height:1.1;}
+.sm\:text-base{font-size:1rem;line-height:1.5rem;}
+.sm\:text-lg{font-size:1.125rem;line-height:1.75rem;}
+.sm\:text-sm{font-size:0.875rem;line-height:1.25rem;}
+.sm\:text-xl{font-size:1.25rem;line-height:1.75rem;}
+.sm\:w-14{width:3.5rem;}
+.sm\:w-auto{width:auto;}
+}
+@media (min-width: 768px) {
+.md\:col-span-6{grid-column:span 6 / span 6;}
+.md\:flex{display:flex;}
+.md\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr));}
+.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.md\:grid-cols-\[repeat\(13\,minmax\(0\,1fr\)\)\]{grid-template-columns:repeat(13,minmax(0,1fr));}
+}
+@media (min-width: 1024px) {
+.lg\:col-span-4{grid-column:span 4 / span 4;}
+.lg\:col-span-5{grid-column:span 5 / span 5;}
+.lg\:col-span-6{grid-column:span 6 / span 6;}
+.lg\:col-span-7{grid-column:span 7 / span 7;}
+.lg\:col-span-8{grid-column:span 8 / span 8;}
+.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr));}
+.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+}
+  </style>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background: var(--background);
+      color: var(--foreground);
+      margin: 0;
+      padding: 0;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .math-num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+    .kw {
+      display: inline;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-weight: 800;
+      background: color-mix(in srgb, var(--warning) 22%, transparent);
+      color: var(--foreground);
+      border-bottom: 2px solid var(--warning);
+    }
+    .soft-primary { background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); border-color: color-mix(in srgb, var(--primary) 28%, transparent); }
+    .soft-success { background: color-mix(in srgb, var(--success) 13%, transparent); color: var(--success); border-color: color-mix(in srgb, var(--success) 30%, transparent); }
+    .soft-warning { background: color-mix(in srgb, var(--warning) 14%, transparent); color: var(--warning); border-color: color-mix(in srgb, var(--warning) 32%, transparent); }
+    .soft-error { background: color-mix(in srgb, var(--error) 13%, transparent); color: var(--error); border-color: color-mix(in srgb, var(--error) 30%, transparent); }
+
+    .surface-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 1px 2px color-mix(in srgb, var(--foreground) 5%, transparent);
+    }
+    .inset-panel {
+      background: var(--content);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+    }
+    .btn-primary {
+      background: var(--primary); color: var(--primary-foreground);
+      border: 1px solid transparent; border-radius: 12px; font-weight: 600;
+      transition: transform 0.14s ease, opacity 0.14s ease; cursor: pointer;
+    }
+    .btn-primary:hover:not(:disabled) { opacity: 0.92; transform: translateY(-1px); }
+    .btn-secondary {
+      background: var(--secondary); color: var(--secondary-foreground);
+      border: 1px solid var(--border); border-radius: 12px; font-weight: 600;
+      transition: border-color 0.14s ease, transform 0.14s ease; cursor: pointer;
+    }
+    .btn-secondary:hover:not(:disabled) { border-color: color-mix(in srgb, var(--primary) 55%, var(--border)); transform: translateY(-1px); }
+    .btn-danger-confirm {
+      background: var(--error); color: var(--primary-foreground);
+      border: 1px solid transparent; border-radius: 12px; font-weight: 700; cursor: pointer;
+    }
+
+    .opt-btn {
+      background: var(--content); border: 1.5px solid var(--border); border-radius: 12px;
+      transition: all 0.15s ease; cursor: pointer; text-align: left;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 6%, var(--content)); }
+    .opt-btn.selected { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 13%, var(--content)); }
+    .opt-btn.correct { border-color: var(--success); background: color-mix(in srgb, var(--success) 13%, var(--content)); }
+    .opt-btn.wrong { border-color: var(--error); background: color-mix(in srgb, var(--error) 12%, var(--content)); }
+
+    .word-tile {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 6px 12px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      background: var(--card); border: 1.5px solid var(--border);
+      cursor: pointer; transition: all 0.12s ease; user-select: none;
+    }
+    .word-tile:hover:not(:disabled) { border-color: var(--primary); transform: translateY(-1px); }
+    .word-tile.used { opacity: 0.35; cursor: not-allowed; }
+    .word-tile.picked { background: color-mix(in srgb, var(--primary) 14%, var(--card)); border-color: var(--primary); color: var(--primary); }
+
+    .tab-strip { scrollbar-width: none; -ms-overflow-style: none; }
+    .tab-strip::-webkit-scrollbar { display: none; }
+    .nav-tab { border-radius: 10px; font-weight: 600; white-space: nowrap; transition: all 0.15s ease; cursor: pointer; border: 1px solid transparent; }
+    .nav-tab.active { background: var(--primary); color: var(--primary-foreground); }
+    .nav-tab:not(.active) { color: var(--muted-foreground); background: transparent; }
+    .nav-tab:not(.active):hover { color: var(--foreground); background: color-mix(in srgb, var(--foreground) 6%, transparent); }
+
+    @keyframes fadeSlideIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .view-enter { animation: fadeSlideIn 0.2s ease-out; }
+    @keyframes stampPop { 0% { transform: scale(1.6) rotate(-14deg); opacity: 0; } 100% { transform: scale(1) rotate(-8deg); opacity: 1; } }
+    .stamp-anim { animation: stampPop 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards; }
+
+    @media print {
+      .no-print { display: none !important; }
+      .surface-card { box-shadow: none !important; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] min-w-0">
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50" style="display:none;"></canvas>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--background)]/95 backdrop-blur-sm no-print">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center font-black text-sm shrink-0 bg-[var(--primary)] text-[var(--primary-foreground)]">
+            En
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-sm sm:text-base font-bold tracking-tight truncate">清北名师 · 新版人教PEP三上英语冲刺100分实验室</h1>
+            <p class="text-xs text-[var(--muted-foreground)] truncate">2024/2025/2026最新PEP全6单元 · 四线三格 · 自然拼读 · 连词成句 · 100+10模考</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <a href="./index.html" class="btn-secondary px-2 py-1.5 text-xs" title="返回三科总目录">🏠</a>
+          <button id="btn-theme-toggle" onclick="toggleOfflineTheme()" class="btn-secondary px-2 py-1.5 text-xs" title="切换护眼浅色/深色模式">🌙</button>
+          <button id="btn-sound-toggle" onclick="toggleSound()" class="btn-secondary px-2 py-1.5 text-xs" title="开启/关闭英语朗读与音效">🔊</button>
+          <div class="px-2.5 py-1 rounded-lg border text-xs font-bold math-num soft-primary flex items-center gap-1">
+            <span>预估</span><span id="hdr-est-score" class="text-sm">64</span><span>分</span>
+          </div>
+          <div class="hidden md:flex px-2 py-1 rounded-lg border text-xs font-semibold math-num soft-warning items-center gap-1">
+            <span>🔥</span><span id="hdr-streak">0</span>
+          </div>
+          <button onclick="startDiagnosticExam()" class="btn-primary px-3 py-1.5 text-xs">⚡ 10分钟摸底</button>
+        </div>
+      </div>
+
+      <nav class="mt-2.5 flex items-center gap-1 overflow-x-auto tab-strip pb-0.5" aria-label="英语主导航">
+        <button class="nav-tab active px-3 py-1.5 text-xs sm:text-sm" data-tab="dashboard" onclick="switchTab('dashboard')">🎯 全景诊断</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="labs" onclick="switchTab('labs')">🔤 字母·拼读·实验室</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="vocab" onclick="switchTab('vocab')">🎧 64必背词·闪卡</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="practice" onclick="switchTab('practice')">⚔️ 三阶闯关</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="exam" onclick="switchTab('exam')">📝 100分模考</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm flex items-center gap-1" data-tab="mistakes" onclick="switchTab('mistakes')">
+          <span>📕 错题歼灭</span>
+          <span id="nav-mistake-badge" class="px-1.5 rounded-full text-xs math-num soft-error hidden">0</span>
+        </button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="guide" onclick="switchTab('guide')">📖 考前口诀总表</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-root" class="max-w-6xl mx-auto px-3 sm:px-5 py-4 sm:py-6 space-y-5 min-w-0"></main>
+  <div id="toast-box" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl text-xs font-semibold shadow-lg border transition-all duration-200 opacity-0 pointer-events-none bg-[var(--card)] border-[var(--border)] text-[var(--foreground)]"></div>
+
+  <script>
+
+    (function initOfflineTheme() {
+      try {
+        var saved = localStorage.getItem('g3_offline_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+    function toggleOfflineTheme() {
+      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('g3_offline_theme', next); } catch (e) {}
+      var btn = document.getElementById('btn-theme-toggle');
+      if (btn) btn.textContent = next === 'dark' ? '☀️' : '🌙';
+      try { window.dispatchEvent(new Event('themechange')); } catch (e) {}
+      if (typeof showToast === 'function') showToast(next === 'dark' ? '已切换护眼深色模式' : '已切换护眼浅色模式');
+    }
+
+    // =========================================================================
+    // 0. AUDIO + ENGLISH SPEECH ENGINE (标准英语双速朗读 & 鼓励音效)
+    // =========================================================================
+    let SOUND_ON = true;
+    let AUDIO_CTX = null;
+    function playTone(type) {
+      if (!SOUND_ON) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!AUDIO_CTX) AUDIO_CTX = new AC();
+        if (AUDIO_CTX.state === 'suspended') AUDIO_CTX.resume();
+        const now = AUDIO_CTX.currentTime;
+        const notes = type === 'win' ? [523.25, 659.25, 783.99, 1046.5] : type === 'ok' ? [587.33, 880] : [311.13, 261.63];
+        notes.forEach((f, i) => {
+          const o = AUDIO_CTX.createOscillator(), g = AUDIO_CTX.createGain();
+          o.type = type === 'err' ? 'triangle' : 'sine';
+          o.frequency.setValueAtTime(f, now + i * 0.075);
+          g.gain.setValueAtTime(0.001, now + i * 0.075);
+          g.gain.exponentialRampToValueAtTime(0.08, now + i * 0.075 + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.075 + 0.18);
+          o.connect(g); g.connect(AUDIO_CTX.destination);
+          o.start(now + i * 0.075); o.stop(now + i * 0.075 + 0.2);
+        });
+      } catch (e) {}
+    }
+
+    function speakEn(text, rate = 0.92) {
+      if (!SOUND_ON) { showToast('当前处于静音模式，点右上角 🔇 可开启英语朗读！'); return; }
+      try {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = 'en-US'; u.rate = rate;
+          window.speechSynthesis.speak(u);
+          return;
+        }
+      } catch (e) {}
+      showToast('当前环境不支持语音朗读，请对照音标拼读！');
+    }
+
+    function toggleSound() {
+      SOUND_ON = !SOUND_ON;
+      const b = document.getElementById('btn-sound-toggle');
+      if (b) b.textContent = SOUND_ON ? '🔊' : '🔇';
+      showToast(SOUND_ON ? '已开启标准英语朗读与音效' : '已切换静音模式');
+    }
+
+    function KW(t) { return `<span class="kw">${t}</span>`; }
+    function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+    function escHtml(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    // =========================================================================
+    // 1. 2024/2025/2026 新版人教PEP三上英语 · 6大单元板块（权重严格合计100分）
+    // =========================================================================
+    const UNITS = [
+      {
+        id: 'u1', code: 'Unit 1', name: 'Making friends 交朋友', short: 'U1 交朋友',
+        weight: 16, weightLabel: '约占16分 · 打招呼与身体部位', colorVar: '--chart-1', letters: 'Aa–Dd',
+        desc: '自我介绍 Hello/My name is…、Nice to meet you (too)、5个身体部位(ear/eye/mouth/hand/arm)、友好动词与 Aa–Dd 拼读',
+        keyPoints: ['Nice to meet you too', 'Point to your ear/eye', 'We can share / help', 'Aa–Dd 自然拼读']
+      },
+      {
+        id: 'u2', code: 'Unit 2', name: 'Different families 家庭', short: 'U2 大家庭',
+        weight: 16, weightLabel: '约占16分 · 家庭称呼与Is this', colorVar: '--chart-2', letters: 'Ee–Hh',
+        desc: '10大亲属称呼(mum/dad/grandma/grandpa/sister/brother/uncle/aunt/cousin)、This is… 与 Is this/that your…? 高频陷阱',
+        keyPoints: ['Is this/that…? Yes, it is.', 'uncle/aunt/cousin辨析', 'big vs small family', 'Ee–Hh 自然拼读']
+      },
+      {
+        id: 'u3', code: 'Unit 3', name: 'Our animal friends 动物', short: 'U3 动物朋友',
+        weight: 18, weightLabel: '约占18分 · 宠物动物与Do you have', colorVar: '--chart-3', letters: 'Ii–Ll',
+        desc: '宠物与野生动物12词(dog/cat/fish/bird/rabbit/fox/panda/monkey/tiger/elephant/lion/giraffe)、Do you have…? 与 What\'s this/that? It\'s…',
+        keyPoints: ['Do you have…? Yes, I do.', 'What\'s this? It\'s a/an…', 'fish 单复数同形', 'Ii–Ll 自然拼读']
+      },
+      {
+        id: 'u4', code: 'Unit 4', name: 'Plants around us 植物', short: 'U4 身边植物',
+        weight: 16, weightLabel: '约占16分 · 水果植物与Do you like', colorVar: '--chart-4', letters: 'Mm–Pp',
+        desc: '4大水果(apple/banana/orange/grape)复数、植物生长三要素(air, water, sun)、Do you like…? 与 We can water/plant…',
+        keyPoints: ['Do you like apples?', 'an apple / an orange', 'Plants need air, water, sun', 'Mm–Pp 自然拼读']
+      },
+      {
+        id: 'u5', code: 'Unit 5', name: 'The colourful world 颜色', short: 'U5 多彩世界',
+        weight: 16, weightLabel: '约占16分 · 10种颜色与三原色混合', colorVar: '--chart-5', letters: 'Qq–Uu',
+        desc: '10大颜色词(red/orange/yellow/green/blue/purple/brown/black/white/pink)、红黄蓝混合公式、What colour(s)…?',
+        keyPoints: ['Red + Blue = Purple', 'Blue + Yellow = Green', 'What colour is it?', 'Qq–Uu 自然拼读']
+      },
+      {
+        id: 'u6', code: 'Unit 6', name: 'Useful numbers 数字', short: 'U6 有用数字',
+        weight: 18, weightLabel: '约占18分 · 1-10与年龄数量购物', colorVar: '--chart-6', letters: 'Vv–Zz',
+        desc: '数字 one–ten、How old are you?(年龄) vs How many…?(数量+复数)、购物付钱 That\'s ten yuan / Here you are、时间 o\'clock',
+        keyPoints: ['How old vs How many', 'I\'m five years old.', 'That\'s ten yuan, please.', 'Vv–Zz 自然拼读']
+      }
+    ];
+    const UNIT_MAP = Object.fromEntries(UNITS.map(u => [u.id, u]));
+
+    // =========================================================================
+    // 2. 26 LETTERS 四线三格 EXACT PEP SPECIFICATION + PHONICS + CVC BLENDER
+    // =========================================================================
+    // grid: 'mid' (只占中格13个), 'top-mid' (占上中两格7个: b,d,h,i,k,l,t), 'mid-bot' (占中下两格4个: g,p,q,y), 'all' (占上中下三格2个: f,j)
+    const LETTERS_DATA = [
+      { up: 'A', lo: 'a', u: 'u1', sound: '/æ/', words: ['apple', 'bag'], grid: 'mid', vowel: true, tip: '元音字母！大写占上中两格，小写 a 只占中间一格。' },
+      { up: 'B', lo: 'b', u: 'u1', sound: '/b/', words: ['bed', 'Bob'], grid: 'top-mid', vowel: false, tip: '小写 b 肚子朝右，占上中两格（区分 d 肚子朝左！）。' },
+      { up: 'C', lo: 'c', u: 'u1', sound: '/k/', words: ['cat', 'can'], grid: 'mid', vowel: false, tip: '一笔写成半圆，小写 c 只占中格；自然拼读常发 /k/！' },
+      { up: 'D', lo: 'd', u: 'u1', sound: '/d/', words: ['dog', 'sad'], grid: 'top-mid', vowel: false, tip: '小写 d 肚子朝左，占上中两格！口诀：左手竖拇指像 b，右手像 d！' },
+      { up: 'E', lo: 'e', u: 'u2', sound: '/e/', words: ['egg', 'nest'], grid: 'mid', vowel: true, tip: '元音字母！小写 e 一笔写成，只占中格！' },
+      { up: 'F', lo: 'f', u: 'u2', sound: '/f/', words: ['fish', 'beef'], grid: 'all', vowel: false, tip: '【必考占格王】小写 f 占上、中、下全部三格！一横踩在第二条线上！' },
+      { up: 'G', lo: 'g', u: 'u2', sound: '/g/', words: ['girl', 'pig'], grid: 'mid-bot', vowel: false, tip: '小写 g 占中下两格，圆圈在中格，弯钩伸进下格！' },
+      { up: 'H', lo: 'h', u: 'u2', sound: '/h/', words: ['hot', 'hat'], grid: 'top-mid', vowel: false, tip: '小写 h 占上中两格，一笔竖下再拱门！' },
+      { up: 'I', lo: 'i', u: 'u3', sound: '/ɪ/', words: ['ill', 'kid'], grid: 'top-mid', vowel: true, tip: '元音字母！小写 i 主体在中格，小圆点在上格，故占上中两格！' },
+      { up: 'J', lo: 'j', u: 'u3', sound: '/dʒ/', words: ['job', 'jet'], grid: 'all', vowel: false, tip: '【必考占格王】小写 j 点在上格、竖穿中格、钩入下格——占全部三格！' },
+      { up: 'K', lo: 'k', u: 'u3', sound: '/k/', words: ['Kim', 'kite'], grid: 'top-mid', vowel: false, tip: '小写 k 占上中两格，注意右边小叉叉紧缩在中格里！' },
+      { up: 'L', lo: 'l', u: 'u3', sound: '/l/', words: ['leg', 'lion'], grid: 'top-mid', vowel: false, tip: '小写 l 占上中两格，就是一根高高直直的小木棍！' },
+      { up: 'M', lo: 'm', u: 'u4', sound: '/m/', words: ['map', 'mum'], grid: 'mid', vowel: false, tip: '小写 m 只占中格，两道小拱门饱满顶格！' },
+      { up: 'N', lo: 'n', u: 'u4', sound: '/n/', words: ['new', 'fan'], grid: 'mid', vowel: false, tip: '小写 n 只占中格，一道拱门，不要和 m、h 写混！' },
+      { up: 'O', lo: 'o', u: 'u4', sound: '/ɒ/', words: ['orange', 'fox'], grid: 'mid', vowel: true, tip: '元音字母！小写 o 只占中格，一笔逆时针画圆！' },
+      { up: 'P', lo: 'p', u: 'u4', sound: '/p/', words: ['pen', 'cup'], grid: 'mid-bot', vowel: false, tip: '小写 p 占中下两格（注意和大写 P 占上中两格完全相反，极易考！）。' },
+      { up: 'Q', lo: 'q', u: 'u5', sound: '/kw/', words: ['quiet', 'queen'], grid: 'mid-bot', vowel: false, tip: '小写 q 占中下两格，圆圈朝左，尾巴往右下翘！拼读常和 u 组合发 /kw/！' },
+      { up: 'R', lo: 'r', u: 'u5', sound: '/r/', words: ['red', 'ruler'], grid: 'mid', vowel: false, tip: '小写 r 只占中格，像一棵弯头小豆芽！' },
+      { up: 'S', lo: 's', u: 'u5', sound: '/s/', words: ['see', 'bus'], grid: 'mid', vowel: false, tip: '小写 s 只占中格，像一条盘在中间的小蛇！' },
+      { up: 'T', lo: 't', u: 'u5', sound: '/t/', words: ['Ted', 'sit'], grid: 'top-mid', vowel: false, tip: '小写 t 占上中两格，注意上端只出头半格，不要顶到第一条线！' },
+      { up: 'U', lo: 'u', u: 'u5', sound: '/ʌ/', words: ['up', 'run'], grid: 'mid', vowel: true, tip: '元音字母！小写 u 只占中格，注意右边要带一根小竖尾！' },
+      { up: 'V', lo: 'v', u: 'u6', sound: '/v/', words: ['van', 'vet'], grid: 'mid', vowel: false, tip: '小写 v 只占中格，底部尖尖的（区分 u 底部圆润！）。' },
+      { up: 'W', lo: 'w', u: 'u6', sound: '/w/', words: ['we', 'win'], grid: 'mid', vowel: false, tip: '小写 w 只占中格，两道尖谷像双 V！' },
+      { up: 'X', lo: 'x', u: 'u6', sound: '/ks/', words: ['box', 'six'], grid: 'mid', vowel: false, tip: '小写 x 只占中格，在词尾常发 /ks/（box, six, fox）！' },
+      { up: 'Y', lo: 'y', u: 'u6', sound: '/j/', words: ['yellow', 'yo-yo'], grid: 'mid-bot', vowel: false, tip: '小写 y 占中下两格，斜长腿一直伸到第四条线！' },
+      { up: 'Z', lo: 'z', u: 'u6', sound: '/z/', words: ['Zip', 'quiz'], grid: 'mid', vowel: false, tip: '小写 z 只占中格，一笔写成“横—斜—横”！' }
+    ];
+
+    const CVC_WORDS = [
+      { parts: ['c', 'a', 't'], word: 'cat', zh: '猫', emoji: '🐱', u: 'U1' },
+      { parts: ['b', 'a', 'g'], word: 'bag', zh: '包', emoji: '🎒', u: 'U1' },
+      { parts: ['b', 'e', 'd'], word: 'bed', zh: '床', emoji: '🛏️', u: 'U1' },
+      { parts: ['d', 'o', 'g'], word: 'dog', zh: '狗', emoji: '🐶', u: 'U1' },
+      { parts: ['p', 'i', 'g'], word: 'pig', zh: '猪', emoji: '🐷', u: 'U2' },
+      { parts: ['h', 'a', 't'], word: 'hat', zh: '帽子', emoji: '🎩', u: 'U2' },
+      { parts: ['k', 'i', 'd'], word: 'kid', zh: '小孩', emoji: '🧒', u: 'U3' },
+      { parts: ['l', 'e', 'g'], word: 'leg', zh: '腿', emoji: '🦵', u: 'U3' },
+      { parts: ['m', 'a', 'p'], word: 'map', zh: '地图', emoji: '🗺️', u: 'U4' },
+      { parts: ['f', 'o', 'x'], word: 'fox', zh: '狐狸', emoji: '🦊', u: 'U4' },
+      { parts: ['p', 'e', 'n'], word: 'pen', zh: '钢笔', emoji: '🖊️', u: 'U4' },
+      { parts: ['c', 'u', 'p'], word: 'cup', zh: '杯子', emoji: '☕', u: 'U4' },
+      { parts: ['r', 'e', 'd'], word: 'red', zh: '红色', emoji: '🔴', u: 'U5' },
+      { parts: ['b', 'u', 's'], word: 'bus', zh: '公交车', emoji: '🚌', u: 'U5' },
+      { parts: ['r', 'u', 'n'], word: 'run', zh: '跑', emoji: '🏃', u: 'U5' },
+      { parts: ['s', 'i', 'x'], word: 'six', zh: '六', emoji: '6️⃣', u: 'U6' },
+      { parts: ['b', 'o', 'x'], word: 'box', zh: '盒子', emoji: '📦', u: 'U6' },
+      { parts: ['v', 'a', 'n'], word: 'van', zh: '货车', emoji: '🚐', u: 'U6' }
+    ];
+
+    // =========================================================================
+    // 3. 2026人教PEP三上官方课本附录词表：全64黑体必背词(core:true) + 16高频认读词 = 80词
+    // =========================================================================
+    const VOCAB_DATA = [
+      // Unit 1: 必背9 + 认读3 = 12
+      { w: 'ear', core: true, ipa: '/ɪə(r)/', zh: '耳朵', emoji: '👂', u: 'u1', ex: 'Point to your ear.' },
+      { w: 'hand', core: true, ipa: '/hænd/', zh: '手', emoji: '✋', u: 'u1', ex: 'Wave your hand. Hello!' },
+      { w: 'eye', core: true, ipa: '/aɪ/', zh: '眼睛', emoji: '👀', u: 'u1', ex: 'Point to your eye.' },
+      { w: 'mouth', core: true, ipa: '/maʊθ/', zh: '嘴', emoji: '👄', u: 'u1', ex: 'Point to your mouth.' },
+      { w: 'arm', core: true, ipa: '/ɑːm/', zh: '胳膊', emoji: '💪', u: 'u1', ex: 'Wave your arm. Bye!' },
+      { w: 'share', core: true, ipa: '/ʃeə(r)/', zh: '分享', emoji: '🎁', u: 'u1', ex: 'We can share!' },
+      { w: 'smile', core: true, ipa: '/smaɪl/', zh: '微笑', emoji: '😊', u: 'u1', ex: 'I smile and say "Hi!"' },
+      { w: 'listen', core: true, ipa: '/ˈlɪsn/', zh: '倾听', emoji: '🎧', u: 'u1', ex: 'I listen with care.' },
+      { w: 'help', core: true, ipa: '/help/', zh: '帮助', emoji: '🤝', u: 'u1', ex: 'I help my friends.' },
+      { w: 'friend', core: false, ipa: '/frend/', zh: '朋友', emoji: '👫', u: 'u1', ex: 'I am a good friend.' },
+      { w: 'name', core: false, ipa: '/neɪm/', zh: '名字', emoji: '🪪', u: 'u1', ex: 'My name is Wu Binbin.' },
+      { w: 'nice', core: false, ipa: '/naɪs/', zh: '友好的；愉快的', emoji: '🌟', u: 'u1', ex: 'Nice to meet you.' },
+      // Unit 2: 必背15 + 认读1 = 16
+      { w: 'mum', core: true, ipa: '/mʌm/', zh: '妈妈(口语)', emoji: '👩', u: 'u2', ex: 'This is my mum.' },
+      { w: 'dad', core: true, ipa: '/dæd/', zh: '爸爸(口语)', emoji: '👨', u: 'u2', ex: 'This is my dad.' },
+      { w: 'grandma', core: true, ipa: '/ˈɡrænmɑː/', zh: '奶奶/姥姥', emoji: '👵', u: 'u2', ex: 'This is my grandma.' },
+      { w: 'grandpa', core: true, ipa: '/ˈɡrænpɑː/', zh: '爷爷/姥爷', emoji: '👴', u: 'u2', ex: 'This is my grandpa.' },
+      { w: 'grandfather', core: true, ipa: '/ˈɡrænfɑːðə(r)/', zh: '(外)祖父', emoji: '👴', u: 'u2', ex: 'This is my grandfather.' },
+      { w: 'grandmother', core: true, ipa: '/ˈɡrænmʌðə(r)/', zh: '(外)祖母', emoji: '👵', u: 'u2', ex: 'This is my grandmother.' },
+      { w: 'mother', core: true, ipa: '/ˈmʌðə(r)/', zh: '母亲；妈妈', emoji: '👩‍👧', u: 'u2', ex: 'I love my mother.' },
+      { w: 'father', core: true, ipa: '/ˈfɑːðə(r)/', zh: '父亲；爸爸', emoji: '👨‍👧', u: 'u2', ex: 'I love my father.' },
+      { w: 'me', core: true, ipa: '/miː/', zh: '我(宾格)', emoji: '🙋', u: 'u2', ex: 'Look! That is me!' },
+      { w: 'sister', core: true, ipa: '/ˈsɪstə(r)/', zh: '姐/妹', emoji: '👧', u: 'u2', ex: 'Is this your sister?' },
+      { w: 'cousin', core: true, ipa: '/ˈkʌzn/', zh: '堂/表兄妹', emoji: '🧒', u: 'u2', ex: 'No, it isn\'t. It\'s my cousin.' },
+      { w: 'brother', core: true, ipa: '/ˈbrʌðə(r)/', zh: '兄/弟', emoji: '👦', u: 'u2', ex: 'Is that your brother?' },
+      { w: 'baby', core: true, ipa: '/ˈbeɪbi/', zh: '婴儿；宝宝', emoji: '👶', u: 'u2', ex: 'I have a baby sister.' },
+      { w: 'uncle', core: true, ipa: '/ˈʌŋkl/', zh: '叔/伯/舅', emoji: '🧔', u: 'u2', ex: 'This is my uncle.' },
+      { w: 'aunt', core: true, ipa: '/ɑːnt/', zh: '姑/姨/婶', emoji: '👩‍🦱', u: 'u2', ex: 'This is my aunt.' },
+      { w: 'family', core: false, ipa: '/ˈfæməli/', zh: '家庭', emoji: '🏠', u: 'u2', ex: 'I have a big family.' },
+      // Unit 3: 必背10 + 认读4 = 14
+      { w: 'dog', core: true, ipa: '/dɒɡ/', zh: '狗', emoji: '🐶', u: 'u3', ex: 'I like your dog.' },
+      { w: 'cat', core: true, ipa: '/kæt/', zh: '猫', emoji: '🐱', u: 'u3', ex: 'Do you have a cat?' },
+      { w: 'fish', core: true, ipa: '/fɪʃ/', zh: '鱼(单复同形)', emoji: '🐟', u: 'u3', ex: 'Swim like a fish!' },
+      { w: 'bird', core: true, ipa: '/bɜːd/', zh: '鸟', emoji: '🐦', u: 'u3', ex: 'Sing like a bird!' },
+      { w: 'rabbit', core: true, ipa: '/ˈræbɪt/', zh: '兔子', emoji: '🐰', u: 'u3', ex: 'Hop like a rabbit!' },
+      { w: 'panda', core: true, ipa: '/ˈpændə/', zh: '大熊猫', emoji: '🐼', u: 'u3', ex: 'It\'s a red panda!' },
+      { w: 'monkey', core: true, ipa: '/ˈmʌŋki/', zh: '猴子', emoji: '🐵', u: 'u3', ex: 'It\'s a cute monkey.' },
+      { w: 'tiger', core: true, ipa: '/ˈtaɪɡə(r)/', zh: '老虎', emoji: '🐯', u: 'u3', ex: 'Look! It\'s a tiger.' },
+      { w: 'elephant', core: true, ipa: '/ˈelɪfənt/', zh: '大象(用an!)', emoji: '🐘', u: 'u3', ex: 'The elephant is big!' },
+      { w: 'lion', core: true, ipa: '/ˈlaɪən/', zh: '狮子', emoji: '🦁', u: 'u3', ex: 'The lion is fast!' },
+      { w: 'pet', core: false, ipa: '/pet/', zh: '宠物', emoji: '🐾', u: 'u3', ex: 'Do you have a pet?' },
+      { w: 'fox', core: false, ipa: '/fɒks/', zh: '狐狸', emoji: '🦊', u: 'u3', ex: 'What\'s this? It\'s a fox.' },
+      { w: 'giraffe', core: false, ipa: '/dʒəˈrɑːf/', zh: '长颈鹿', emoji: '🦒', u: 'u3', ex: 'The giraffe is tall!' },
+      { w: 'zoo', core: false, ipa: '/zuː/', zh: '动物园', emoji: '🏞️', u: 'u3', ex: 'Let\'s go to the zoo!' },
+      // Unit 4: 必背10 + 认读2 = 12
+      { w: 'apple', core: true, ipa: '/ˈæpl/', zh: '苹果(用an!)', emoji: '🍎', u: 'u4', ex: 'Do you like apples?' },
+      { w: 'banana', core: true, ipa: '/bəˈnɑːnə/', zh: '香蕉', emoji: '🍌', u: 'u4', ex: 'Yes, I do. I like bananas.' },
+      { w: 'air', core: true, ipa: '/eə(r)/', zh: '空气', emoji: '💨', u: 'u4', ex: 'Plants need air.' },
+      { w: 'orange', key: 'u4_orange', core: true, ipa: '/ˈɒrɪndʒ/', zh: '橙子；柑橘', emoji: '🍊', u: 'u4', ex: 'An orange is sweet.' },
+      { w: 'grape', core: true, ipa: '/ɡreɪp/', zh: '葡萄', emoji: '🍇', u: 'u4', ex: 'Grapes are small.' },
+      { w: 'water', core: true, ipa: '/ˈwɔːtə(r)/', zh: '水 / 给…浇水', emoji: '💧', u: 'u4', ex: 'We can water the flowers.' },
+      { w: 'flower', core: true, ipa: '/ˈflaʊə(r)/', zh: '花朵', emoji: '🌸', u: 'u4', ex: 'The flowers are nice.' },
+      { w: 'grass', core: true, ipa: '/ɡrɑːs/', zh: '草；草地', emoji: '🌿', u: 'u4', ex: 'We can water the grass.' },
+      { w: 'tree', core: true, ipa: '/triː/', zh: '树', emoji: '🌳', u: 'u4', ex: 'We can plant new trees.' },
+      { w: 'sun', core: true, ipa: '/sʌn/', zh: '阳光；太阳', emoji: '☀️', u: 'u4', ex: 'Plants need sun.' },
+      { w: 'farm', core: false, ipa: '/fɑːm/', zh: '农场', emoji: '🚜', u: 'u4', ex: 'Do you like the farm?' },
+      { w: 'garden', core: false, ipa: '/ˈɡɑːdn/', zh: '花园', emoji: '🏡', u: 'u4', ex: 'The school gardens need help.' },
+      // Unit 5: 必背10 + 认读2 = 12
+      { w: 'orange', key: 'u5_orange', core: true, ipa: '/ˈɒrɪndʒ/', zh: '橙色(的)', emoji: '🟠', u: 'u5', ex: 'Red and yellow make orange.' },
+      { w: 'green', core: true, ipa: '/ɡriːn/', zh: '绿色(的)', emoji: '🟢', u: 'u5', ex: 'Green can say "Go!"' },
+      { w: 'red', core: true, ipa: '/red/', zh: '红色(的)', emoji: '🔴', u: 'u5', ex: 'Red can say "No!"' },
+      { w: 'blue', core: true, ipa: '/bluː/', zh: '蓝色(的)', emoji: '🔵', u: 'u5', ex: 'Blue can say "Use again!"' },
+      { w: 'purple', core: true, ipa: '/ˈpɜːpl/', zh: '紫色(的)', emoji: '🟣', u: 'u5', ex: 'Red and blue make purple.' },
+      { w: 'brown', core: true, ipa: '/braʊn/', zh: '棕色(的)', emoji: '🟤', u: 'u5', ex: 'It\'s a brown bear.' },
+      { w: 'yellow', core: true, ipa: '/ˈjeləʊ/', zh: '黄色(的)', emoji: '🟡', u: 'u5', ex: 'Yellow can say "Be careful!"' },
+      { w: 'pink', core: true, ipa: '/pɪŋk/', zh: '粉色(的)', emoji: '🩷', u: 'u5', ex: 'I like red and pink.' },
+      { w: 'white', core: true, ipa: '/waɪt/', zh: '白色(的)', emoji: '⚪', u: 'u5', ex: 'White, white, turn around!' },
+      { w: 'black', core: true, ipa: '/blæk/', zh: '黑色(的)', emoji: '⚫', u: 'u5', ex: 'Black, black, sit down!' },
+      { w: 'colour', core: false, ipa: '/ˈkʌlə(r)/', zh: '颜色', emoji: '🎨', u: 'u5', ex: 'What colour is it?' },
+      { w: 'draw', core: false, ipa: '/drɔː/', zh: '画', emoji: '🖍️', u: 'u5', ex: 'Let\'s draw some purple birds.' },
+      // Unit 6: 必背10 + 认读4 = 14
+      { w: 'one', core: true, ipa: '/wʌn/', zh: '一', emoji: '1️⃣', u: 'u6', ex: 'One orange, please.' },
+      { w: 'two', core: true, ipa: '/tuː/', zh: '二', emoji: '2️⃣', u: 'u6', ex: 'How many apples? Two.' },
+      { w: 'three', core: true, ipa: '/θriː/', zh: '三', emoji: '3️⃣', u: 'u6', ex: 'Three cuts, six pieces!' },
+      { w: 'four', core: true, ipa: '/fɔː(r)/', zh: '四', emoji: '4️⃣', u: 'u6', ex: 'I have four bananas.' },
+      { w: 'five', core: true, ipa: '/faɪv/', zh: '五', emoji: '5️⃣', u: 'u6', ex: 'I\'m five years old.' },
+      { w: 'six', core: true, ipa: '/sɪks/', zh: '六', emoji: '6️⃣', u: 'u6', ex: 'Six yuan, please.' },
+      { w: 'seven', core: true, ipa: '/ˈsevn/', zh: '七', emoji: '7️⃣', u: 'u6', ex: 'It\'s seven o\'clock.' },
+      { w: 'eight', core: true, ipa: '/eɪt/', zh: '八', emoji: '8️⃣', u: 'u6', ex: 'Eight birds in the tree.' },
+      { w: 'nine', core: true, ipa: '/naɪn/', zh: '九', emoji: '9️⃣', u: 'u6', ex: 'Nine dogs run fast.' },
+      { w: 'ten', core: true, ipa: '/ten/', zh: '十', emoji: '🔟', u: 'u6', ex: 'That\'s ten yuan, please.' },
+      { w: 'old', core: false, ipa: '/əʊld/', zh: '(多少)岁；年纪', emoji: '🎂', u: 'u6', ex: 'How old are you?' },
+      { w: 'year', core: false, ipa: '/jɪə(r)/', zh: '年；年纪', emoji: '📅', u: 'u6', ex: 'I\'m six years old.' },
+      { w: 'cake', core: false, ipa: '/keɪk/', zh: '蛋糕', emoji: '🍰', u: 'u6', ex: 'Let\'s eat the birthday cake!' },
+      { w: 'o\'clock', core: false, ipa: '/əˈklɒk/', zh: '……点钟', emoji: '🕖', u: 'u6', ex: 'It\'s seven o\'clock.' }
+    ];
+
+    // =========================================================================
+    // 4. CURATED 60-QUESTION MASTER BANK (10 PER UNIT: Choice + Listen + Scramble + Reading)
+    // =========================================================================
+    const STATIC_QUESTIONS = [
+      // ---------------- UNIT 1: Making friends (10题) ----------------
+      {
+        id: 'e1_b1', unit: 'u1', level: 1, type: 'choice', tag: '情景交际 · 初次见面',
+        prompt: '初次见到新朋友 Sarah，她笑着对你说：“<strong>Nice to meet you.</strong>” 你最礼貌的回答是（ ）。',
+        hint: '提示：回答“很高兴见到你”时，要在句子末尾加上一个表示“也”的单词！',
+        options: ['Goodbye!', 'Nice to meet you too.', 'My name is Mike.', 'Thank you.'], answer: 1,
+        tip: 'Unit 1 必考黄金交际句型！',
+        steps: ['Nice to meet you. 见到你很高兴。', 'Nice to meet you too. 见到你我也很高兴！'],
+        trap: '别漏掉末尾的 too，也别写成数字 two！',
+        chant: '初次见面 Nice to meet you，礼貌回答加上 too！'
+      },
+      {
+        id: 'e1_b2', unit: 'u1', level: 1, type: 'choice', tag: '听音辨词 · 身体部位',
+        audioText: 'Point to your mouth. Smile!',
+        prompt: '🔊 点击上方听音按钮，听听指令让你指向身体的哪个部位？',
+        hint: '提示：听一听指令最后还跟着 Smile!（微笑），微笑要用身体的哪个部位呢？',
+        options: ['👂 ear (耳朵)', '👀 eye (眼睛)', '👄 mouth (嘴巴)', '✋ hand (手)'], answer: 2,
+        tip: 'Unit 1 Let\'s do 经典动作指令：Point to your ear/eye/mouth/arm + Wave your hand！',
+        steps: ['听清关键词 mouth（嘴巴）+ Smile!（微笑） ⇒ 选 C！'],
+        trap: '注意区分 ear(耳朵) 和 eye(眼睛)，拼写都以 e 开头！',
+        chant: 'Point to your mouth 笑一笑，Point to your ear 仔细听！'
+      },
+      {
+        id: 'e1_b3', unit: 'u1', level: 1, type: 'choice', tag: '词汇分类 · Odd One Out',
+        prompt: `选出下面四个单词中${KW('不同类')}的一项（ ）。`,
+        hint: '提示：把每个词翻译成中文——哪三个是身体部位，哪一个是动作？',
+        options: ['ear', 'eye', 'arm', 'smile'], answer: 3,
+        tip: '词汇分类题三步法：先译中文，再分大类（身体/亲属/动物/水果/颜色/数字/动词）！',
+        steps: ['A.耳朵(身体)；B.眼睛(身体)；C.胳膊(身体)；D.微笑(动词) ⇒ 选 D ✓！'],
+        trap: '口头默念词义，绝不凭字母长短瞎猜！',
+        chant: 'ear眼eye臂arm是一家，smile微笑是动作！'
+      },
+      {
+        id: 'e1_b4', unit: 'u1', level: 1, type: 'choice', tag: '自然拼读 · Aa–Dd',
+        prompt: `选出划线字母发音与单词 <strong><u>c</u>at</strong> 中“c”相同的一项（ ）。`,
+        hint: '提示：cat 里的 c 发清脆的 /k/ 音，读一读下面哪个词开头也是 /k/？',
+        options: ['<u>b</u>ed', '<u>c</u>an', '<u>d</u>og', '<u>a</u>pple'], answer: 1,
+        tip: 'Unit 1 Phonics：Aa /æ/ apple/bag；Bb /b/ bed/Bob；Cc /k/ cat/can；Dd /d/ dog/sad！',
+        steps: ['cat /k/ 与 can /k/ 首音完全一致 ✓！'],
+        trap: '读出声就能秒辨首音，切记字母 c 在三年级自然拼读中发 /k/！',
+        chant: 'C says /k/, /k/ /k/ cat, /k/ /k/ can!'
+      },
+      {
+        id: 'e1_t1', unit: 'u1', level: 2, type: 'choice', tag: '高频语法坑 · a vs an',
+        prompt: `Look! I have ______ eye and ______ ear. 空格处应依次填入（ ）。`,
+        hint: '提示：看看 eye 和 ear 开头是不是元音音素（a, e, i, o, u）！',
+        options: ['a; a', 'an; an', 'a; an', 'an; a'], answer: 1,
+        tip: '三上头号语法高频坑：元音音素开头的单数名词前必须用 an！',
+        steps: ['eye /aɪ/ 元音开头 ⇒ an eye；ear /ɪə/ 元音开头 ⇒ an ear！全册还有 an arm / an apple / an orange / an elephant / an uncle / an aunt！'],
+        trap: '很多孩子背顺了 a dog / a cat，看到 eye/ear/arm 忘了换成 an！',
+        chant: '眼耳臂(eye/ear/arm)前全用 an，元音开头记心间！'
+      },
+      {
+        id: 'e1_t2', unit: 'u1', level: 2, type: 'choice', tag: '四线三格规范 · Aa–Dd',
+        prompt: `按照人教PEP标准手写体，小写字母 <strong>b</strong> 和 <strong>d</strong> 在四线三格中占哪几格？`,
+        hint: '提示：想一想 b 和 d 都有一根高高立起来的“长竖杆”！',
+        options: ['只占中间一格', '占上、中两格', '占中、下两格', '占上、中、下三格'], answer: 1,
+        tip: '四线三格占上中两格的小写字母共 7 个：b, d, h, i, k, l, t！',
+        steps: ['b 和 d 的长竖从第一条线顶到第三条线，圆肚子填满中格 ⇒ 占上、中两格 ✓！'],
+        trap: '记住“b 肚朝右、d 肚朝左”，写作业千万别写反镜像！',
+        chant: 'bdhiklt 戴高帽，稳稳占住上中格！'
+      },
+      {
+        id: 'e1_t3', unit: 'u1', level: 2, type: 'choice', tag: '情景交际 · 友好分享',
+        prompt: '美术课上好朋友忘带水彩笔了，你想主动把画笔分享给他，应该说（ ）。',
+        hint: '提示：想想 Unit 1 课文中 Chen Jie 和 Sarah 分享玩具时说的那句暖心话！',
+        options: ['Oh no!', 'We can share.', 'Goodbye!', 'Wave your arm.'], answer: 1,
+        tip: 'Unit 1 核心价值观句型：It\'s OK. We can share. / Thank you!',
+        steps: ['We can share. = 我们可以一起分享！完美贴合语境 ✓！'],
+        trap: '别人说 We can share. 时，你要礼貌回答 Thank you! / Thanks!',
+        chant: '好朋友忘带不用慌，We can share 最暖心！'
+      },
+      {
+        id: 'e1_t4', unit: 'u1', level: 2, type: 'scramble', tag: '交互式连词成句 · U1',
+        prompt: '把下面打乱的单词点按排好，组成正确的自我介绍句子（注意标点在最后）：',
+        hint: '提示：先找首字母大写的词组成“我的名字”，再接 be 动词和带句号的人名！',
+        tiles: ['name', 'My', 'Wu Binbin.', 'is'],
+        answer: 'My name is Wu Binbin.',
+        tip: '记住自我介绍两大等价句型：① I\'m Wu Binbin. ② My name is Wu Binbin.',
+        steps: ['首字母大写词 My 放句首 ⇒ My name is Wu Binbin.'],
+        trap: '切记：句子第一个单词首字母大写，人名姓和名首字母都要大写（Wu Binbin）！',
+        chant: '连词成句三步走：先找大写，再排主谓，句末标点别漏掉！'
+      },
+      {
+        id: 'e1_p1', unit: 'u1', level: 3, type: 'choice', tag: '清北拔高 · 姓名格式文化',
+        prompt: `在英文中介绍“迈克·布莱克”和“吴斌斌”时，${KW('完全规范')}的书写是（ ）。`,
+        hint: '提示：英文人名“名在前、姓在后”，汉语拼音人名“姓在前、名在后且名连写”！',
+        options: ['mike black / Wu Bin Bin', 'Mike Black / Wu Binbin', 'Black Mike / wu binbin', 'Mike black / Wu binbin'], answer: 1,
+        tip: '新教材第一课文化常识考点：中外姓名拼写规范！',
+        steps: ['• 英语姓名：名+姓，各首字母大写 ⇒ Mike Black；', '• 中文拼音姓名：姓+名（两字名连写不空格），各首字母大写 ⇒ Wu Binbin ✓！'],
+        trap: '千万别把 Wu Binbin 写成 Wu Bin Bin（多了空格且第二个字误大写）！',
+        chant: '外国名在前 Mike Black，中国姓在前 Wu Binbin！'
+      },
+      {
+        id: 'e1_p2', unit: 'u1', level: 3, type: 'choice', tag: '清北拔高 · 短文阅读 U1',
+        prompt: `读短文判断：<em>"Hello! I'm Chen Jie. Sarah is my good friend. We listen with care. We help and share. We play together!"</em> 根据短文，下面哪一项是${KW('错误')}的？`,
+        hint: '提示：回原文核对谁和谁是好朋友、她们一起做什么！',
+        options: ['Chen Jie and Sarah are good friends.', 'They listen with care.', 'They help and share.', 'They never play together.'], answer: 3,
+        tip: '英语阅读理解秒杀招：圈出否定词 never/not，回原文逐句比对！',
+        steps: ['原文说 "We play together!"（我们一起玩），D 选项说 never（从不）与原文相反，故选 D ✓！'],
+        trap: '看到题干问“错误的 / False”，千万别手快选成了正确的句子！',
+        chant: '阅读理解不靠蒙，回文找原句比一比！'
+      },
+
+      // ---------------- UNIT 2: Different families (10题) ----------------
+      {
+        id: 'e2_b1', unit: 'u2', level: 1, type: 'choice', tag: '家庭成员词义',
+        prompt: '爸爸的哥哥或弟弟，在英文里应该称呼为（ ）。',
+        hint: '提示：想想叔叔、伯伯、舅舅对应的英文亲属单词！',
+        options: ['grandpa', 'uncle', 'aunt', 'cousin'], answer: 1,
+        tip: 'Unit 2 亲属树核心词：uncle(叔/伯/舅)、aunt(姑/姨/婶)、cousin(堂/表兄妹)！',
+        steps: ['爸爸的兄弟 = 叔叔/伯伯 ⇒ uncle ✓！'],
+        trap: '注意 uncle 和 aunt 都是元音音素开头，前面要用 an（an uncle / an aunt）！',
+        chant: '男长辈 uncle 叔伯舅，女长辈 aunt 姑姨婶，平辈 cousin 堂表亲！'
+      },
+      {
+        id: 'e2_b2', unit: 'u2', level: 1, type: 'choice', tag: '听音辨词 · 介绍家人',
+        audioText: 'Mum, this is my friend, Sarah Miller.',
+        prompt: '🔊 点击听音，说话人正在向妈妈介绍谁？',
+        hint: '提示：仔细听 this is my ... 后面的关键身份单词！',
+        options: ['她的妹妹 (sister)', '她的表妹 (cousin)', '她的朋友 (friend)', '她的奶奶 (grandma)'], answer: 2,
+        tip: '介绍他人标准句型：This is my + 身份 + 名字！',
+        steps: ['音频原句：Mum, this is my friend, Sarah Miller. ⇒ 介绍她的朋友 ✓！'],
+        trap: '注意区分 this is my friend(朋友) 和 this is my family(家庭)！',
+        chant: '介绍他人 This is my…，大方礼貌不害羞！'
+      },
+      {
+        id: 'e2_b3', unit: 'u2', level: 1, type: 'choice', tag: '自然拼读 · Ee–Hh',
+        prompt: `选出划线字母发音与 <strong><u>e</u>gg</strong> 中“e”相同的一项（ ）。`,
+        hint: '提示：egg 里的 e 发短元音 /e/，大声读出四个词听听哪一个中间也发 /e/？',
+        options: ['b<u>e</u>ef', 'n<u>e</u>st', 'f<u>i</u>sh', 'h<u>a</u>t'], answer: 1,
+        tip: 'Unit 2 Phonics：Ee /e/ egg/nest；Ff /f/ fish/beef；Gg /g/ girl/pig；Hh /h/ hot/hat！',
+        steps: ['egg /e/ 与 nest /e/ 元音完全相同 ✓！beef 中 ee 发长音 /iː/！'],
+        trap: '别被 beef 里也有字母 e 迷惑——两个 ee 组合发 /iː/，单个短音 e 才发 /e/！',
+        chant: 'E says /e/, /e/ /e/ egg, /e/ /e/ nest!'
+      },
+      {
+        id: 'e2_b4', unit: 'u2', level: 1, type: 'choice', tag: '词汇分类 · 家庭成员',
+        prompt: `选出下面四个单词中${KW('不同类')}的一项（ ）。`,
+        hint: '提示：看看哪三个是家庭成员，哪一个是形容大小高矮的词？',
+        options: ['grandma', 'father', 'sister', 'small'], answer: 3,
+        tip: 'big(大的) 和 small(小的) 是形容词，其余三个都是家庭成员名词！',
+        steps: ['grandma(奶奶)、father(爸爸)、sister(姐妹)均为家人；small(小的)是形容词 ✓！'],
+        trap: '注意记住同义配对：mum = mother，dad = father，grandma = grandmother，grandpa = grandfather！',
+        chant: 'mum对mother，dad对father，big和small是形容词！'
+      },
+      {
+        id: 'e2_t1', unit: 'u2', level: 2, type: 'choice', tag: '高频语法坑 · Is this/that回答',
+        prompt: `— <strong>Is that your brother?</strong><br>— ____________. It's my cousin.`,
+        hint: '提示：后面紧跟着“It\'s my cousin.（那是我的堂兄）”，所以前面是肯定还是否定？而且答句主语不能用 that，必须用什么代词？',
+        options: ['Yes, it is.', 'No, that isn\'t.', 'No, it isn\'t.', 'No, I don\'t.'], answer: 2,
+        tip: 'Unit 2 头号扣分王！问句用 Is this / Is that…? 回答一律用 it 代替：Yes, it is. / No, it isn\'t.',
+        steps: ['1. 后面说是 cousin，所以是否定回答；', '2. 问句有 that，回答必须换 it ⇒ No, it isn\'t. ✓！'],
+        trap: '90% 同学会误选 B（No, that isn\'t.）！牢记口诀：问 this/that，答一律变 it！',
+        chant: 'Is this / Is that 提问，回答统统换 it：Yes, it is / No, it isn\'t！'
+      },
+      {
+        id: 'e2_t2', unit: 'u2', level: 2, type: 'choice', tag: '四线三格规范 · 占三格之王',
+        prompt: `在 26 个英文小写字母中，下面哪一个字母在四线三格中${KW('占满上、中、下全部三格')}？`,
+        hint: '提示：人教PEP标准里只有两个小写字母占满全部三格，一个来自 Unit 2，一个来自 Unit 3！',
+        options: ['e', 'f', 'g', 'h'], answer: 1,
+        tip: '全册 26 小写字母中，占满上中下三格的只有 2 个：f 和 j！',
+        steps: ['e(中格)、f(上中下三格✓)、g(中下两格)、h(上中两格)！'],
+        trap: '千万别错选 g（g 只占中下两格，不到上格）！',
+        chant: '上中下全占仅俩娃：f 和 j 是高个霸！'
+      },
+      {
+        id: 'e2_t3', unit: 'u2', level: 2, type: 'choice', tag: '字母邻居 · 顺序检查',
+        prompt: '写出字母 <strong>Gg</strong> 的左邻右舍（大小写都要一致），完全正确的是（ ）。',
+        hint: '提示：轻声唱一遍 ABC 歌：A B C D E F G H I…',
+        options: ['Ee; Hh', 'Ff; Hh', 'Ff; Ii', 'Dd; Hh'], answer: 1,
+        tip: '期末必考“写出相邻字母”题，既考顺序又考大小写配对！',
+        steps: ['… E, F, G, H … ⇒ Gg 左边是 Ff，右边是 Hh ✓！'],
+        trap: '审题一定要看清给的是大写、小写还是大小写成对！',
+        chant: '字母邻居不会错，心里默唱 ABC 歌！'
+      },
+      {
+        id: 'e2_t4', unit: 'u2', level: 2, type: 'scramble', tag: '交互式连词成句 · U2',
+        prompt: '把下面单词排成正确的一般疑问句“这是你的小妹妹吗？”：',
+        hint: '提示：一般疑问句先找首字母大写的 be 动词领头，再按“这 + 你的 + 小妹妹？”语序排列！',
+        tiles: ['your', 'Is', 'sister?', 'this', 'baby'],
+        answer: 'Is this your baby sister?',
+        tip: 'Unit 2 核心疑问句：Is this your + 家庭成员?',
+        steps: ['大写 Is 放句首 ⇒ Is this your baby sister?'],
+        trap: '注意 baby 要放在 sister 前面修饰“小妹妹”！',
+        chant: '一般疑问 Is 领头，Is this your… 记牢喽！'
+      },
+      {
+        id: 'e2_p1', unit: 'u2', level: 3, type: 'choice', tag: '清北拔高 · 家庭逻辑推理',
+        prompt: 'My mother\'s sister is my ______. Her son (儿子) is my ______.',
+        hint: '提示：妈妈的姐妹是谁？她的儿子又是你的谁？',
+        options: ['grandma; brother', 'aunt; cousin', 'uncle; cousin', 'aunt; brother'], answer: 1,
+        tip: '英语家庭关系逻辑推理题（名校压轴常客）！',
+        steps: ['1. mother\'s sister（妈妈的姐妹）= 姨妈 ⇒ aunt；', '2. aunt\'s son（姨妈的儿子）= 表哥/表弟 ⇒ cousin ✓！'],
+        trap: '只有自己亲爸亲妈生的才是 brother/sister，姑姨叔伯的孩子一律叫 cousin！',
+        chant: '爸妈同胞是 uncle/aunt，他们的娃全叫 cousin！'
+      },
+      {
+        id: 'e2_p2', unit: 'u2', level: 3, type: 'choice', tag: '清北拔高 · 课文主题句',
+        prompt: 'Unit 2 课本绘本结尾总结了一句温暖名言：“Families are ______, but family love is the ______.” 空缺处应填（ ）。',
+        hint: '提示：有的家庭大、有的家庭小，各不相同，但家人的爱都是一样的！',
+        options: ['big; small', 'different; same', 'small; different', 'same; different'], answer: 1,
+        tip: '2024/2026 新教材 Unit 2 核心主题金句！',
+        steps: ['Families are different, but family love is the same.（家庭各不相同，但家人的爱是一样的！）✓'],
+        trap: '牢记一对反义词：different(不同的) ↔ same(相同的)！',
+        chant: '家庭 big/small 各不同(different)，爱都一样(the same)！'
+      },
+
+      // ---------------- UNIT 3: Our animal friends (10题) ----------------
+      {
+        id: 'e3_b1', unit: 'u3', level: 1, type: 'choice', tag: '核心句型 · Do you have',
+        prompt: `— <strong>Do you have a pet?</strong><br>— ____________. I have a cute dog.`,
+        hint: '提示：后面说“我有一只可爱的狗”，所以前面要肯定回答，而且问句用 Do 提问，回答也要用 do！',
+        options: ['Yes, it is.', 'Yes, I do.', 'No, I don\'t.', 'Yes, I am.'], answer: 1,
+        tip: 'Unit 3 核心一般疑问句：Do you have…? ⇒ Yes, I do. / No, I don\'t.',
+        steps: ['Do you… 开头问，回答锁定 I do / I don\'t；后文说有狗 ⇒ Yes, I do. ✓！'],
+        trap: '千万别串台答成 Yes, it is.（那是 Is this/that 的答句）！',
+        chant: 'Do you 提问 do 来答：肯定 Yes, I do，否定 No, I don\'t！'
+      },
+      {
+        id: 'e3_b2', unit: 'u3', level: 1, type: 'choice', tag: '听音辨动物 · 动物园',
+        audioText: 'Look! The giraffe is tall! And the lion is fast!',
+        prompt: '🔊 点击听音，录音里夸奖“很高(tall)”的是哪种动物？',
+        hint: '提示：听清哪个动物紧跟着 is tall!',
+        options: ['🐼 panda', '🦒 giraffe', '🦁 lion', '🐘 elephant'], answer: 1,
+        tip: 'Unit 3 动物特征绝配：giraffe → tall(高)、lion → fast(快)、elephant → big(大)、fish → small(小)！',
+        steps: ['音频：The giraffe is tall! ⇒ 长颈鹿 giraffe ✓！'],
+        trap: '分清四种动物的形容词标签：tall长颈鹿、fast狮子、big大象、small小鱼！',
+        chant: '长颈鹿 tall，大狮子 fast，大象 big，小鱼 small！'
+      },
+      {
+        id: 'e3_b3', unit: 'u3', level: 1, type: 'choice', tag: '自然拼读 · Ii–Ll',
+        prompt: `选出划线字母发音与 <strong><u>i</u>ll</strong> 中“i”相同的一项（ ）。`,
+        hint: '提示：ill 里的 i 发短音 /ɪ/，读一读下面哪一个单词里的 i 也发短音 /ɪ/（不是字母本身音 /aɪ/）？',
+        options: ['k<u>i</u>te', 'k<u>i</u>d', 'l<u>i</u>on', 'f<u>i</u>ve'], answer: 1,
+        tip: 'Unit 3 Phonics：Ii /ɪ/ ill/kid；Jj /dʒ/ job/jet；Kk /k/ Kim/kite；Ll /l/ leg/lion！',
+        steps: ['ill /ɪ/ 与 kid /ɪ/ 同发短音 /ɪ/ ✓！kite/lion/five 中 i 发 /aɪ/！'],
+        trap: '考场高频辨音坑：kite 和 five 末尾有不发音的 e，里面 i 发 /aɪ/，不发 /ɪ/！',
+        chant: 'I says /ɪ/, /ɪ/ /ɪ/ ill, /ɪ/ /ɪ/ kid!'
+      },
+      {
+        id: 'e3_b4', unit: 'u3', level: 1, type: 'choice', tag: '高频语法坑 · What\'s this回答',
+        prompt: `— <strong>What's that?</strong><br>— ____________`,
+        hint: '提示：注意两点：① 回答 What\'s this/that? 要用 It\'s…；② elephant 是元音开头，前面用 a 还是 an？',
+        options: ['That is a elephant.', 'It\'s a elephant.', 'It\'s an elephant.', 'Yes, it is.'], answer: 2,
+        tip: '双重必考坑打包：What\'s this/that? ⇒ It\'s + a/an…；且 elephant 前必须用 an！',
+        steps: ['1. 问 that 答 It\'s；2. elephant /e/ 元音音素开头用 an ⇒ It\'s an elephant. ✓！'],
+        trap: '漏换 an 或漏换 It\'s 都会直接扣全分！',
+        chant: '问 What\'s this/that 答 It\'s，大象 elephant 前面加 an！'
+      },
+      {
+        id: 'e3_t1', unit: 'u3', level: 2, type: 'choice', tag: '词汇分类 · 宠物 vs 野生动物',
+        prompt: `课本把动物分成 Pets(宠物) 和 Wild animals(野生动物)。下面哪一组${KW('全部是野生动物')}？`,
+        hint: '提示：排除能在家里养的宠物（dog, cat, rabbit, bird）！',
+        options: ['dog, fox, panda', 'fox, tiger, lion, giraffe', 'cat, rabbit, monkey', 'fish, bird, elephant'], answer: 1,
+        tip: '2024新教材 Unit 3 重点概念：Pets（dog/cat/fish/bird/rabbit）vs Wild animals（fox/panda/monkey/tiger/elephant/lion/giraffe）！',
+        steps: ['B 组狐狸、老虎、狮子、长颈鹿全属于野生动物 ✓！'],
+        trap: '考试常考看图把动物归入 Pet 或 Wild animal 两个篮子！',
+        chant: '猫狗鱼鸟兔是 Pet，狐熊猴虎象狮鹿是 Wild！'
+      },
+      {
+        id: 'e3_t2', unit: 'u3', level: 2, type: 'choice', tag: '必考易错坑 · fish单复数',
+        prompt: 'Look at the sea! I see five ______ in the water.',
+        hint: '提示：five 是“五条”，但是“鱼”这个单词在英语里表示多条鱼时，要不要加 s 呢？',
+        options: ['fishs', 'fish', 'a fish', 'dog'], answer: 1,
+        tip: '小学三年级首个不规则复数：fish 表示鱼的数量时单复数同形（one fish, five fish）！',
+        steps: ['five 后面接复数，但 fish 单复数同形不加 s ⇒ five fish ✓！'],
+        trap: '千万别顺手写成 fishs 或 fishes（表示同种鱼数量时就写 fish）！',
+        chant: '一条鱼 one fish，五条鱼还是 five fish！'
+      },
+      {
+        id: 'e3_t3', unit: 'u3', level: 2, type: 'choice', tag: '动作搭配 · 模仿动物',
+        prompt: '课本歌谣里：“Run like a dog. Sleep like a cat. ______ like a rabbit. ______ like a bird.” 空格应依次填（ ）。',
+        hint: '提示：兔子怎么移动（单脚跳/蹦跳）？小鸟会做什么？',
+        options: ['Swim; Hop', 'Hop; Sing', 'Sing; Swim', 'Run; Sleep'], answer: 1,
+        tip: 'Unit 3 Let\'s do 动物动词绝配：Run(dog)、Sleep(cat)、Sing(bird)、Hop(rabbit)、Swim(fish)！',
+        steps: ['兔子蹦跳 = Hop like a rabbit；小鸟唱歌 = Sing like a bird ✓！'],
+        trap: '记住 Hop(蹦跳) 对应 rabbit，Swim(游泳) 对应 fish！',
+        chant: '狗跑猫睡鸟儿唱(Sing)，兔蹦(Hop)小鱼水里游(Swim)！'
+      },
+      {
+        id: 'e3_t4', unit: 'u3', level: 2, type: 'scramble', tag: '交互式连词成句 · U3',
+        prompt: '点按单词拼出正确句子：“你有一只宠物吗？”',
+        hint: '提示：一般疑问句先找首字母大写的助动词领头，再按“你 + 有 + 一只宠物？”语序排列！',
+        tiles: ['have', 'Do', 'pet?', 'you', 'a'],
+        answer: 'Do you have a pet?',
+        tip: 'Unit 3 核心句型结构：Do + you + 动词(have/like) + 宾语?',
+        steps: ['Do you have a pet? ✓'],
+        trap: '切忌把 a 和 pet 拆开或忘了末尾问号！',
+        chant: 'Do you have a pet，问人有没有宠物！'
+      },
+      {
+        id: 'e3_p1', unit: 'u3', level: 3, type: 'choice', tag: '清北拔高 · 动物科普判断',
+        prompt: `Unit 3 课本“Amazing animals”科普提到：Some animals are wild, some live with us. 下面关于课文动物特点描述${KW('正确')}的是（ ）。`,
+        hint: '提示：对照课文原句回忆：长颈鹿有多高？狮子跑得多快？大象有多大？',
+        options: [
+          'The giraffe is 6 m tall.',
+          'The lion is very slow (慢的).',
+          'The fish is 3 m big.',
+          'The elephant is small.'
+        ], answer: 0,
+        tip: '2024新教材跨学科亮点：用真实数字读懂动物世界（giraffe 6 m tall / lion 60 km/h fast / elephant 3 m big / fish 8 cm small）！',
+        steps: ['长颈鹿约 6 米高（6 m tall）完全符合课本数据 ✓！'],
+        trap: '注意审清 big/small、tall/short、fast/slow 三组反义词！',
+        chant: 'Giraffe 6m 高又高，Lion 奔跑 fast 如风！'
+      },
+      {
+        id: 'e3_p2', unit: 'u3', level: 3, type: 'choice', tag: '清北拔高 · 短文阅读 U3',
+        prompt: `读短文回答：<em>"Hi, I'm Mike. I go to the zoo with my sister. Look! That's a red panda. It's cute! And the elephant is big. I like monkeys too."</em> Mike 和谁一起去了动物园？`,
+        hint: '提示：定位短文第二句 “I go to the zoo with my ...”！',
+        options: ['His brother', 'His sister', 'His cousin', 'His dad'], answer: 1,
+        tip: '细节定位题：看到 with(和……一起)，直接锁定后方的亲属词！',
+        steps: ['原文：I go to the zoo with my sister. ⇒ 选 B (His sister) ✓！'],
+        trap: '注意题目里把第一人称 my 转换成了第三人称 His！',
+        chant: '阅读细节找原词，my 变 His 别糊涂！'
+      },
+
+      // ---------------- UNIT 4: Plants around us (10题) ----------------
+      {
+        id: 'e4_b1', unit: 'u4', level: 1, type: 'choice', tag: '核心句型 · Do you like',
+        prompt: `— <strong>Do you like apples?</strong><br>— ____________. I like bananas.`,
+        hint: '提示：后面接着说“我喜欢香蕉”，说明前面不喜欢苹果，要用否定回答！',
+        options: ['Yes, I do.', 'No, I don\'t.', 'No, it isn\'t.', 'Thank you.'], answer: 1,
+        tip: 'Unit 4 必考句型：Do you like + 水果复数? ⇒ Yes, I do. / No, I don\'t.',
+        steps: ['后句转折说 I like bananas ⇒ 前句否定回答 No, I don\'t. ✓！'],
+        trap: '注意 like 后面表示泛指喜欢某类水果时，通常用复数（apples, bananas, oranges, grapes）！',
+        chant: '喜欢某类用复数：like apples / like bananas，答用 I do / I don\'t！'
+      },
+      {
+        id: 'e4_b2', unit: 'u4', level: 1, type: 'choice', tag: '植物生长三要素',
+        prompt: 'Unit 4 课文告诉我们，植物生长需要哪三样最重要的东西？“Plants need ______, ______ and ______.”',
+        hint: '提示：回忆阳光、空气和水三个英文单词！',
+        options: ['air, water, sun', 'dogs, cats, birds', 'apples, grapes, oranges', 'red, blue, yellow'], answer: 0,
+        tip: 'Unit 4 核心自然科学金句：Plants need air, water and sun. They help plants grow!',
+        steps: ['空气 air + 水 water + 阳光 sun ⇒ 选 A ✓！'],
+        trap: '记住 air、water、sun 都是不可数名词，后面绝不加 s！',
+        chant: '植物长大靠三宝：air 空气、water 水、sun 阳光！'
+      },
+      {
+        id: 'e4_b3', unit: 'u4', level: 1, type: 'choice', tag: '听音辨句 · 爱护校园植物',
+        audioText: 'We can water the flowers and plant new trees.',
+        prompt: '🔊 点击听音，同学们打算为校园花园做哪两件事？',
+        hint: '提示：听清两个动词短语 water the ... 和 plant new ...！',
+        options: ['浇花和种新树', '浇草和摘苹果', '喂小鸟和画树', '吃葡萄和喝水'], answer: 0,
+        tip: '熟记 Unit 4 环保行动短语：water the flowers(浇花)、water the grass(浇草)、plant new trees(种新树)！',
+        steps: ['water the flowers(浇花) + plant new trees(种新树) ⇒ 选 A ✓！'],
+        trap: '注意 water 既可作名词“水”，也可作动词“浇水”！',
+        chant: 'water 作动词是浇水，plant 作动词是种植！'
+      },
+      {
+        id: 'e4_b4', unit: 'u4', level: 1, type: 'choice', tag: '自然拼读 · Mm–Pp',
+        prompt: `选出划线字母发音与 <strong>f<u>o</u>x</strong> 中“o”相同的一项（ ）。`,
+        hint: '提示：fox 里的 o 发短音 /ɒ/，找一找哪一个词开头的 o 也发短音 /ɒ/？',
+        options: ['<u>o</u>range', '<u>m</u>ap', '<u>p</u>en', '<u>n</u>ew'], answer: 0,
+        tip: 'Unit 4 Phonics：Mm /m/ map/mum；Nn /n/ new/fan；Oo /ɒ/ orange/fox；Pp /p/ pen/cup！',
+        steps: ['fox /ɒ/ 与 orange /ɒ/ 发音一致 ✓！'],
+        trap: 'orange 一词两用：作水果是“橙子”（an orange），作颜色是“橙色”！',
+        chant: 'O says /ɒ/, /ɒ/ /ɒ/ orange, /ɒ/ /ɒ/ fox!'
+      },
+      {
+        id: 'e4_t1', unit: 'u4', level: 2, type: 'choice', tag: '高频语法坑 · a/an与水果复数',
+        prompt: `下面句子中，语法${KW('完全正确')}的一项是（ ）。`,
+        hint: '提示：逐项检查 a/an 搭配（orange/apple 元音开头！）以及数字 two 后面是否用了复数！',
+        options: [
+          'I have a orange.',
+          'I have an banana.',
+          'I have an apple and two grapes.',
+          'I like apple.'
+        ], answer: 2,
+        tip: '把 Unit 4 最易丢分的冠词+复数坑一次排清！',
+        steps: ['A 错：应为 an orange；B 错：应为 a banana；C 完全正确 ✓；D 泛指喜欢应为 apples！'],
+        trap: '记住全册最常考的 an 水果组合：an apple、an orange！',
+        chant: '一个苹果 an apple，一个橙子 an orange，两颗葡萄加 s！'
+      },
+      {
+        id: 'e4_t2', unit: 'u4', level: 2, type: 'choice', tag: '四线三格规范 · p的大写与小写',
+        prompt: `字母 <strong>Pp</strong> 是四线三格考试头号陷阱！请问大写 <strong>P</strong> 和小写 <strong>p</strong> 分别占哪几格？`,
+        hint: '提示：所有大写字母永远稳占上中两格！那小写 p 的小竖腿往哪边伸？',
+        options: [
+          '大写 P 占上中两格；小写 p 占中下两格',
+          '大写 P 和小写 p 都占上中两格',
+          '大写 P 占中下两格；小写 p 占上中两格',
+          '大写 P 和小写 p 都只占中格'
+        ], answer: 0,
+        tip: '书写铁律：26 个大写字母 100% 占上中两格；小写 p, q, g, y 占中下两格！',
+        steps: ['大写 P 占上中两格；小写 p 占中下两格 ✓！'],
+        trap: '90% 孩子写小写 p 时容易像大写一样悬在上面，必须把竖伸进下格！',
+        chant: '大写全部上中格，小写 gpqy 腿向下伸中下格！'
+      },
+      {
+        id: 'e4_t3', unit: 'u4', level: 2, type: 'choice', tag: '词汇分类 · 水果 vs 植物自然',
+        prompt: `选出下面四个单词中${KW('不同类')}的一项（ ）。`,
+        hint: '提示：哪三个是可以直接吃的水果，哪一个是提供空气和阴凉的植物？',
+        options: ['apple', 'banana', 'grape', 'tree'], answer: 3,
+        tip: '准确区分果树/植物(tree/grass/flower)与水果(apple/banana/orange/grape)！',
+        steps: ['apple(苹果)、banana(香蕉)、grape(葡萄)均为水果；tree(树)为植物 ✓！'],
+        trap: '记住“Plants give us many things”——果树给我们带来水果、新鲜空气和美景！',
+        chant: '树 grass 花 flower 是植物，苹果香蕉葡萄是水果！'
+      },
+      {
+        id: 'e4_t4', unit: 'u4', level: 2, type: 'scramble', tag: '交互式连词成句 · U4',
+        prompt: '点按单词拼出核心金句：“植物需要空气、水和阳光。”',
+        hint: '提示：先找首字母大写的词作主语（“植物”），再接动词“需要”，最后并列说出植物成长的三大法宝（带逗号的词在前）！',
+        tiles: ['need', 'air,', 'Plants', 'sun.', 'water', 'and'],
+        answer: 'Plants need air, water and sun.',
+        tip: '英文列举三样事物格式：A, B and C（前两项逗号隔开，最后两项用 and 连接）！',
+        steps: ['Plants need air, water and sun. ✓'],
+        trap: '注意带逗号的词 air, 一定排在 water 前面！',
+        chant: '英文三并列：A 逗号 B and C！'
+      },
+      {
+        id: 'e4_p1', unit: 'u4', level: 3, type: 'choice', tag: '清北拔高 · 因果逻辑理解',
+        prompt: `课本阅读说：<em>"Apple trees need air, water and sun. We help them grow. Then they give us apples!"</em> 下面理解${KW('正确')}的是（ ）。`,
+        hint: '提示：我们帮助果树成长，果树回馈给我们什么？',
+        options: [
+          'Apple trees do not need water.',
+          'We help plants, and plants give us fruit and fresh air.',
+          'Apple trees give us bananas.',
+          'Plants only need sun.'
+        ], answer: 1,
+        tip: 'Unit 4 双向互助主题：We help plants, and plants help us!',
+        steps: ['人与植物互惠互助，B 项精准概括主旨 ✓！'],
+        trap: '看到选项里有 only(仅仅) 或 do not，立刻回原文检验真伪！',
+        chant: '我们帮植物成长，植物给我们果实与清新空气！'
+      },
+      {
+        id: 'e4_p2', unit: 'u4', level: 3, type: 'choice', tag: '清北拔高 · 完形情景对话',
+        prompt: `— Do you like the farm?<br>— Yes, Miss White. I like ______ air.<br>最贴合 Unit 4 课文原句的词是（ ）。`,
+        hint: '提示：农场里的空气怎么样？是“新鲜的”！',
+        options: ['fresh', 'fast', 'tall', 'old'], answer: 0,
+        tip: 'Unit 4 Let\'s talk 原文高频词：I like fresh air!（我喜欢新鲜空气！）',
+        steps: ['fresh air = 新鲜空气 ✓！'],
+        trap: '记牢搭配：fresh air(新鲜空气)、sweet apples(甜苹果)、new trees(新树)！',
+        chant: '农场空气真清新，fresh air 记在心！'
+      },
+
+      // ---------------- UNIT 5: The colourful world (10题) ----------------
+      {
+        id: 'e5_b1', unit: 'u5', level: 1, type: 'choice', tag: '三原色混合 · 必考！',
+        prompt: '🎨 调色小魔法：<strong>Red and blue make ______.</strong>',
+        hint: '提示：红色颜料加上蓝色颜料，搅拌均匀会变成哪一种高贵的颜色？',
+        options: ['green', 'orange', 'purple', 'yellow'], answer: 2,
+        tip: 'Unit 5 期末 100% 必考三原色混合公式！',
+        steps: ['• Red + Blue = Purple(紫) ✓！', '• Red + Yellow = Orange(橙)', '• Blue + Yellow = Green(绿)'],
+        trap: '去【字母·拼读·实验室】的魔法调色盘亲手混 3 遍，一辈子不忘！',
+        chant: '红蓝变紫(purple)，红黄变橙(orange)，蓝黄变绿(green)！'
+      },
+      {
+        id: 'e5_b2', unit: 'u5', level: 1, type: 'choice', tag: '三原色混合 · 必考！',
+        prompt: '🎨 调色小魔法：<strong>Blue and yellow make ______.</strong>',
+        hint: '提示：蓝色的天空加上黄色的太阳光，混在一起像小草一样是什么颜色？',
+        options: ['purple', 'orange', 'green', 'brown'], answer: 2,
+        tip: '蓝色 + 黄色 = 绿色(green)！',
+        steps: ['Blue + Yellow ⇒ green ✓！'],
+        trap: '千万别把 green(绿) 和 grape(葡萄) 拼混！',
+        chant: 'Blue and yellow make green，小草绿油油！'
+      },
+      {
+        id: 'e5_b3', unit: 'u5', level: 1, type: 'choice', tag: '听音辨颜色',
+        audioText: 'What colour is it? It is brown. It is a brown bear.',
+        prompt: '🔊 点击听音，录音里说的小熊是什么颜色的？',
+        hint: '提示：听清 It is a ____ bear! 里的颜色词！',
+        options: ['⚫ black (黑色)', '🟤 brown (棕色)', '⚪ white (白色)', '🩷 pink (粉色)'], answer: 1,
+        tip: 'Unit 5 课文经典搭配：a brown bear(棕熊)、a yellow duck(黄鸭)、a purple flower(紫花)、green grass(绿草)、blue sea(蓝海)！',
+        steps: ['录音说 brown bear（棕色小熊）⇒ 选 B ✓！'],
+        trap: '注意区分 black(黑)、blue(蓝)、brown(棕)——都以 b 开头！',
+        chant: 'brown 棕熊，black 黑，blue 蓝色大海美！'
+      },
+      {
+        id: 'e5_b4', unit: 'u5', level: 1, type: 'choice', tag: '自然拼读 · Qq–Uu',
+        prompt: `选出划线字母发音与 <strong>r<u>u</u>n</strong> 中“u”相同的一项（ ）。`,
+        hint: '提示：run 里的 u 发短元音 /ʌ/，看看下面哪一个词开头的 u 也发 /ʌ/？',
+        options: ['<u>u</u>p', 'bl<u>u</u>e', 'r<u>u</u>ler', '<u>q</u>ueen'], answer: 0,
+        tip: 'Unit 5 Phonics：Qq /kw/ quiet/queen；Rr /r/ red/ruler；Ss /s/ see/bus；Tt /t/ Ted/sit；Uu /ʌ/ up/run！',
+        steps: ['run /ʌ/ 与 up /ʌ/ 同发短音 /ʌ/ ✓！（blue/ruler 中 u 发 /uː/）'],
+        trap: '记住课本短音 /ʌ/ 代表词：up, run, duck, sun, cup, mum！',
+        chant: 'U says /ʌ/, /ʌ/ /ʌ/ up, /ʌ/ /ʌ/ run!'
+      },
+      {
+        id: 'e5_t1', unit: 'u5', level: 2, type: 'choice', tag: '情景交际 · 询问喜好颜色',
+        prompt: `— <strong>What colours do you like?</strong><br>— ____________`,
+        hint: '提示：对方问“你喜欢什么颜色（复数 colours）？”，用 I like… 回答！',
+        options: ['It\'s a red flower.', 'I like red and pink.', 'Yes, I do.', 'I\'m five years old.'], answer: 1,
+        tip: '区分 Unit 5 两大问句：① What colour is it?(它是什么颜色?) → It\'s… ② What colours do you like?(你喜欢什么颜色?) → I like…',
+        steps: ['问 do you like ⇒ 答 I like red and pink. ✓！'],
+        trap: '看到 What 开头（特殊疑问句）绝不能用 Yes/No 回答！',
+        chant: 'What 开头不用 Yes/No：问 is it 答 It\'s，问 do you like 答 I like！'
+      },
+      {
+        id: 'e5_t2', unit: 'u5', level: 2, type: 'choice', tag: '颜色安全信号 · 跨学科必考',
+        prompt: 'Unit 5 绘本《Colours are useful》说：“______ can say \'No!\' ______ can say \'Go!\'” 依次应填入（ ）。',
+        hint: '提示：想想马路上的红绿灯——什么颜色停下说 No，什么颜色通行说 Go？',
+        options: ['Red; Green', 'Green; Red', 'Yellow; Blue', 'Black; White'], answer: 0,
+        tip: '2024新教材 Unit 5 跨学科生活常识必考！',
+        steps: ['• Red = "No!"(禁止/红灯停)；• Green = "Go!"(安全通行)；• Yellow = "Be careful!"(小心)；• Blue = "Use again!"(可回收)！'],
+        trap: '把四种功能色记牢：红停、绿行、黄小心、蓝回收！',
+        chant: '红说 No、绿说 Go，黄说 Be careful、蓝说 Use again！'
+      },
+      {
+        id: 'e5_t3', unit: 'u5', level: 2, type: 'choice', tag: '五个元音字母 · 必考！',
+        prompt: `学完 Unit 5，英文中的 <strong>5 个元音字母 (Vowels)</strong> 全部学齐啦！它们是（ ）。`,
+        hint: '提示：还记得“啊(a)、鹅(e)、衣(i)、哦(o)、乌(u)”五个超级元音宝宝吗？',
+        options: ['Aa, Bb, Cc, Dd, Ee', 'Aa, Ee, Ii, Oo, Uu', 'Aa, Ee, Ii, Oo, Yy', 'Ee, Ii, Oo, Uu, Ww'], answer: 1,
+        tip: '小学英语终身必背基石：5 个元音字母 Aa, Ee, Ii, Oo, Uu！',
+        steps: ['Aa, Ee, Ii, Oo, Uu 共 5 个元音字母 ✓！'],
+        trap: '千万别把 Yy 混进 5 个基本元音字母里！',
+        chant: '五个元音记牢靠：A E I O U 五大宝！'
+      },
+      {
+        id: 'e5_t4', unit: 'u5', level: 2, type: 'scramble', tag: '交互式连词成句 · U5',
+        prompt: '点按单词拼出核心问句：“它是什么颜色的？”',
+        hint: '提示：先组合特殊疑问词组“什么颜色”放句首，再放倒装的 be 动词与主语！',
+        tiles: ['it?', 'What', 'is', 'colour'],
+        answer: 'What colour is it?',
+        tip: 'Unit 5 第一核心问句：What colour is it? → It\'s orange / green / purple.',
+        steps: ['What colour is it? ✓'],
+        trap: '记住 What 和 colour 必须紧挨着，组成“什么颜色”！',
+        chant: '问颜色 What colour 紧相连，后面跟着 is it！'
+      },
+      {
+        id: 'e5_p1', unit: 'u5', level: 3, type: 'choice', tag: '清北拔高 · 一词多义 orange',
+        prompt: `句子“<strong>I have an <u>orange</u> <u>orange</u>.</strong>”中，两个划线词“orange”的意思依次是（ ）。`,
+        hint: '提示：第一个修饰后面的水果表示颜色，第二个是名词水果！',
+        options: ['橙子；橙色的', '橙色的；橙子', '橙子；橙子', '红色的；橙子'], answer: 1,
+        tip: '名校压轴趣味题！“修饰词在前，名词在后” ⇒ an orange(橙色的) orange(橙子)！',
+        steps: ['第 1 个 orange = 橙色的(形容词)；第 2 个 orange = 橙子(名词) ✓！'],
+        trap: '就像 a red apple 一样，英语里颜色词必须放在物品名词前面！',
+        chant: '颜色在前物品在后：an orange orange 一个橙色的橙子！'
+      },
+      {
+        id: 'e5_p2', unit: 'u5', level: 3, type: 'choice', tag: '清北拔高 · 歌谣动作匹配',
+        prompt: 'Unit 5 课本经典歌谣：“Black, black, sit down. White, white, ______. Pink and red, touch the ground.” 横线处应填（ ）。',
+        hint: '提示：想想“白色、白色、转个圈”的英文短语！',
+        options: ['jump up and down', 'turn around', 'wave your hand', 'water the grass'], answer: 1,
+        tip: 'Unit 5 Let\'s do 4 个高频动作短语：sit down(坐下)、turn around(转身)、touch the ground(摸地面)、jump up and down(上下跳)！',
+        steps: ['White, white, turn around.（白色、白色，转个圈！）✓'],
+        trap: '注意押韵记忆：down/ground/around 尾音押韵！',
+        chant: '黑坐下(sit down)、白转身(turn around)、粉红摸地(touch the ground)！'
+      },
+
+      // ---------------- UNIT 6: Useful numbers (10题) ----------------
+      {
+        id: 'e6_b1', unit: 'u6', level: 1, type: 'choice', tag: '必考核心 · How old are you',
+        prompt: `— <strong>How old are you?</strong><br>— ____________`,
+        hint: '提示：How old 是在问“你几岁了？”，选出回答年龄的完整句子！',
+        options: ['I\'m fine, thank you.', 'I\'m five years old.', 'That\'s five yuan.', 'It\'s five o\'clock.'], answer: 1,
+        tip: 'Unit 6 头号必考对话：How old are you? ⇒ I\'m + 数字 + years old. (1岁才用 year old！)',
+        steps: ['问年龄 How old ⇒ 答 I\'m five years old. ✓！'],
+        trap: '千万别错选 A（I\'m fine 是回答 How are you? 你好吗？）！',
+        chant: 'How old 问岁数，I\'m … years old！How are you 才答 I\'m fine！'
+      },
+      {
+        id: 'e6_b2', unit: 'u6', level: 1, type: 'choice', tag: '必考区分 · How old vs How many',
+        prompt: `— <strong>______ apples?</strong><br>— Two.`,
+        hint: '提示：回答是“两个（数量）”，而且后面跟着复数名词 apples，应该用哪一个疑问词组？',
+        options: ['How old', 'How many', 'What colour', 'How are'], answer: 1,
+        tip: 'Unit 6 最强区分考点：How old 问年龄；How many + 可数名词复数 问数量！',
+        steps: ['问“多少个苹果” ⇒ How many apples? ✓！'],
+        trap: '牢记 How many 后面必须接名词复数（apples / bananas / lions / yuan 除外）！',
+        chant: 'How old 问年龄，How many 问数量、后面名词加 s！'
+      },
+      {
+        id: 'e6_b3', unit: 'u6', level: 1, type: 'choice', tag: '听音算术 · 数字1-10',
+        audioText: 'I have three apples and four bananas. How many fruits in total?',
+        prompt: '🔊 点击听音，算一算录音里一共有几个水果（three + four）？',
+        hint: '提示：听清两个英文数字 three 和 four，把它们加起来！',
+        options: ['six (6)', 'seven (7)', 'eight (8)', 'nine (9)'], answer: 1,
+        tip: '期末听力+笔试超爱考“英文数字简单加减法”！',
+        steps: ['three(3) + four(4) = seven(7) ✓！'],
+        trap: '注意区分容易听混/写混的数字：three(3) vs tree(树)、four(4) vs five(5)、six(6) vs seven(7)！',
+        chant: 'one two three four five，six seven eight nine ten 滚瓜熟！'
+      },
+      {
+        id: 'e6_b4', unit: 'u6', level: 1, type: 'choice', tag: '自然拼读 · Vv–Zz',
+        prompt: `选出划线字母发音与 <strong>bo<u>x</u></strong> 中“x”相同的一项（ ）。`,
+        hint: '提示：box 末尾的 x 发 /ks/，找找下面哪一个数字单词末尾也是 x 发 /ks/？',
+        options: ['<u>v</u>an', '<u>w</u>in', 'si<u>x</u>', '<u>y</u>ellow'], answer: 2,
+        tip: 'Unit 6 Phonics：Vv /v/ van/vet；Ww /w/ we/win；Xx /ks/ box/six；Yy /j/ yellow/yo-yo；Zz /z/ Zip/quiz！',
+        steps: ['box /ks/ 与 six /ks/ 尾音完全相同 ✓！'],
+        trap: '记住课本三个以 x 结尾发 /ks/ 的明星词：fox、box、six！',
+        chant: 'X says /ks/, box, six, fox 全发 /ks/！'
+      },
+      {
+        id: 'e6_t1', unit: 'u6', level: 2, type: 'choice', tag: '情景交际 · 购物付钱',
+        prompt: `在水果店结账，店员说：“<strong>That's ten yuan, please.</strong>” 你递给店员 10 元钱时，最地道的英文是（ ）。`,
+        hint: '提示：递东西给别人时，英语里最经典的一句“给你！”怎么说？',
+        options: ['Here you are.', 'Me too!', 'Happy birthday!', 'Goodbye!'], answer: 0,
+        tip: 'Unit 6 购物必备黄金应答：That\'s ten yuan, please. ⇒ Here you are.（给你！）',
+        steps: ['递钱/递物给对方 ⇒ Here you are. ✓！'],
+        trap: '注意 yuan（元）在英语里单复数同形：one yuan, ten yuan（绝不加 s！）！',
+        chant: '递物付钱 Here you are，人民币 yuan 永不加 s！'
+      },
+      {
+        id: 'e6_t2', unit: 'u6', level: 2, type: 'choice', tag: '情景交际 · 生日派对',
+        prompt: '今天是好朋友 Sam 的生日，你走进派对应该先对他说（ ）。',
+        hint: '提示：祝别人生日快乐！',
+        options: ['Nice to meet you.', 'Happy birthday!', 'It\'s seven o\'clock.', 'We can share.'], answer: 1,
+        tip: '生日交际全套：— Happy birthday! — Thank you!',
+        steps: ['Happy birthday!（生日快乐！）✓！'],
+        trap: '别人祝你 Happy birthday! 时，回答 Thank you!（不要回答 Happy birthday too!）！',
+        chant: '祝人 Happy birthday，礼貌回复 Thank you！'
+      },
+      {
+        id: 'e6_t3', unit: 'u6', level: 2, type: 'choice', tag: '字母顺序总检 · Vv–Zz',
+        prompt: `下面四组字母中，${KW('完全按照 26 个英文字母表先后顺序')}排列的是（ ）。`,
+        hint: '提示：轻轻默背字母表最后一段：T U V W X Y Z！',
+        options: ['u, v, x, w, y', 'v, w, x, y, z', 'w, v, x, y, z', 'v, w, y, x, z'], answer: 1,
+        tip: '期末卷必考“按字母表顺序排列字母/单词”！',
+        steps: ['正确顺序：u → v → w → x → y → z ⇒ B 完全正确 ✓！'],
+        trap: '最容易搞反的两对邻居：u-v-w 和 x-y-z，一定背顺！',
+        chant: 'U V W, X Y Z，最后六字母倒背如流！'
+      },
+      {
+        id: 'e6_t4', unit: 'u6', level: 2, type: 'scramble', tag: '交互式连词成句 · U6',
+        prompt: '点按单词拼出高频问句：“你几岁了？”',
+        hint: '提示：先拼出询问年龄的固定疑问词组放句首，再按“be动词 + 你？”语序排在后面！',
+        tiles: ['are', 'How', 'you?', 'old'],
+        answer: 'How old are you?',
+        tip: 'Unit 6 核心问句：How old are you? → I\'m … years old.',
+        steps: ['How old are you? ✓'],
+        trap: '注意 are you 不要写成 you are（疑问句 be 动词在主语前）！',
+        chant: '问年龄 How old are you，答句 I\'m + 数字 + years old！'
+      },
+      {
+        id: 'e6_p1', unit: 'u6', level: 3, type: 'choice', tag: '清北拔高 · 切蛋糕趣味思维(课本原题)',
+        prompt: 'Unit 6 课本原题：“It\'s seven o\'clock. Hurry! One more cut for the dog!” 原本切 3 刀把蛋糕分成了 6 块(Three cuts, six pieces)，如果每人吃 1 块，又来了一只小狗也要 1 块，一共需要几块蛋糕？',
+        hint: '提示：6 个人每人 1 块，再加上 1 只小狗，一共需要多少块？用英文选出来！',
+        options: ['five', 'six', 'seven', 'eight'], answer: 2,
+        tip: '2024新教材 Unit 6 Start to read 真实思维题：英文阅读 + 数学逻辑结合！',
+        steps: ['6 块 + 给小狗多切 1 块 = 7 块 ⇒ seven ✓！'],
+        trap: '记住课本原句：It\'s seven o\'clock.(七点整)、One more cut for the dog!(再给小狗切一刀！)',
+        chant: '英语阅读加数学，抓准数字稳拿满！'
+      },
+      {
+        id: 'e6_p2', unit: 'u6', level: 3, type: 'choice', tag: '清北拔高 · 综合阅读理解 U6',
+        prompt: `读短文回答：<em>"Hello! I'm Sam. Today is my birthday. I'm six years old! My sister Sarah is nine years old. We have a big cake and ten oranges. I like orange!"</em> 根据短文，下面哪一句是${KW('正确')}的？`,
+        hint: '提示：仔细核对 Sam 几岁、Sarah 几岁、有几个橙子！',
+        options: [
+          'Sam is nine years old.',
+          'Sarah is six years old.',
+          'They have ten oranges.',
+          'They have ten apples.'
+        ], answer: 2,
+        tip: '综合跨单元阅读压轴题（融合 U2 家庭 + U4 水果 + U5 颜色 + U6 数字年龄）！',
+        steps: ['• Sam 6岁(排除A)；• Sarah 9岁(排除B)；• ten oranges(C 正确 ✓，排除 D)！'],
+        trap: '张冠李戴是英语阅读最爱设的陷阱——把人物名字和对应数字用手指连线核对！',
+        chant: '人名数字一对一，逐句核对零失误！'
+      }
+    ];
+
+    // =========================================================================
+    // 5. GRAMMAR TRAP LAB DATA & COLOUR MIXING DATA & GUIDE DATA
+    // =========================================================================
+    const COLOUR_SWATCHES = [
+      { id: 'red', name: 'Red', zh: '红色', hex: '#ef4444' },
+      { id: 'yellow', name: 'Yellow', zh: '黄色', hex: '#eab308' },
+      { id: 'blue', name: 'Blue', zh: '蓝色', hex: '#3b82f6' },
+      { id: 'orange', name: 'Orange', zh: '橙色', hex: '#f97316' },
+      { id: 'green', name: 'Green', zh: '绿色', hex: '#22c55e' },
+      { id: 'purple', name: 'Purple', zh: '紫色', hex: '#a855f7' },
+      { id: 'brown', name: 'Brown', zh: '棕色', hex: '#92400e' },
+      { id: 'black', name: 'Black', zh: '黑色', hex: '#1f2937' },
+      { id: 'white', name: 'White', zh: '白色', hex: '#f8fafc' },
+      { id: 'pink', name: 'Pink', zh: '粉色', hex: '#ec4899' }
+    ];
+
+    const MIX_RULES = {
+      'blue+red': { res: 'Purple', zh: '紫色', hex: '#9333ea', en: 'Red and blue make purple!' },
+      'red+yellow': { res: 'Orange', zh: '橙色', hex: '#f97316', en: 'Red and yellow make orange!' },
+      'blue+yellow': { res: 'Green', zh: '绿色', hex: '#16a34a', en: 'Blue and yellow make green!' },
+      'red+red': { res: 'Red', zh: '红色', hex: '#ef4444', en: 'Red and red is still red!' },
+      'blue+blue': { res: 'Blue', zh: '蓝色', hex: '#3b82f6', en: 'Blue and blue is still blue!' },
+      'yellow+yellow': { res: 'Yellow', zh: '黄色', hex: '#eab308', en: 'Yellow and yellow is still yellow!' }
+    };
+
+    const GRAMMAR_TRAPS = [
+      {
+        id: 'g1', title: '坑1：a 还是 an？（元音音素开头铁律）', badge: '必考频率 ★★★★★',
+        rule: '看到单数名词以 5 大元音音素 (a, e, i, o, u 发元音) 开头，前面必须用 an！',
+        right: ['an apple', 'an orange', 'an elephant', 'an eye', 'an ear', 'an arm', 'an aunt', 'an uncle'],
+        wrong: ['a apple ❌', 'a elephant ❌', 'a orange ❌', 'a eye ❌'],
+        chant: '眼耳臂(eye/ear/arm)、苹果橙子大象、姑叔(aunt/uncle)全用 an！',
+        audio: 'An apple, an orange, an elephant, an eye, an ear, an arm, an aunt, and an uncle.'
+      },
+      {
+        id: 'g2', title: '坑2：What\'s this / that? 绝不能答 This is…！', badge: '必考频率 ★★★★★',
+        rule: '无论问句用 this(近处) 还是 that(远处)，回答统统换成 It\'s a/an …！',
+        right: ['What\'s this? → It\'s a fox. ✓', 'What\'s that? → It\'s an elephant. ✓'],
+        wrong: ['What\'s this? → This is a fox. ❌', 'What\'s that? → That is a elephant. ❌'],
+        chant: '问 What\'s this / that，回答统统换 It\'s！',
+        audio: 'What is this? It is a fox. What is that? It is an elephant.'
+      },
+      {
+        id: 'g3', title: '坑3：Is this / that your…? 回答也要换 it！', badge: '必考频率 ★★★★★',
+        rule: '问句用 Is this/that…?，肯定答 Yes, it is. 否定答 No, it isn\'t.！',
+        right: ['Is this your sister? → Yes, it is. ✓', 'Is that your brother? → No, it isn\'t. ✓'],
+        wrong: ['Yes, this is. ❌', 'No, that isn\'t. ❌', 'No, I don\'t. ❌'],
+        chant: 'Is this / Is that 问，答句永远换 it！',
+        audio: 'Is this your sister? Yes, it is. Is that your brother? No, it is not.'
+      },
+      {
+        id: 'g4', title: '坑4：Do you have / like…? 用 do 问就用 do 答！', badge: '必考频率 ★★★★☆',
+        rule: '以 Do you 开头的一般疑问句，肯定答 Yes, I do. 否定答 No, I don\'t.！',
+        right: ['Do you have a pet? → Yes, I do. ✓', 'Do you like apples? → No, I don\'t. ✓'],
+        wrong: ['Do you have a pet? → Yes, I have. ❌', 'Do you like apples? → Yes, it is. ❌'],
+        chant: 'Do you 问，do 来答：Yes, I do / No, I don\'t！',
+        audio: 'Do you have a pet? Yes, I do. Do you like apples? No, I do not.'
+      },
+      {
+        id: 'g5', title: '坑5：How old vs How many & 复数特例(fish/yuan)', badge: '必考频率 ★★★★★',
+        rule: 'How old 问年龄(答 I\'m…years old)；How many 问数量(后接复数)；fish(鱼) 和 yuan(元) 单复数同形不加 s！',
+        right: ['How old are you? → I\'m six years old. ✓', 'How many apples? → Two. ✓', 'five fish / ten yuan ✓'],
+        wrong: ['How old apples? ❌', 'five fishs ❌', 'ten yuans ❌'],
+        chant: 'How old 问岁数，How many 问多少；鱼(fish)和元(yuan)永不加 s！',
+        audio: 'How old are you? I am six years old. How many apples? Two. Five fish. Ten yuan.'
+      },
+      {
+        id: 'g6', title: '坑6：单说颜色不加 a & can 后接动词原形', badge: '必考频率 ★★★★☆',
+        rule: '① 单独回答颜色说 It\'s blue.（绝不加 a！），后面有具体名词才加 a（It\'s a blue bird.）；② 情态动词 can 后面永远接动词原形！',
+        right: ['It\'s blue. ✓', 'It\'s a blue bird. ✓', 'I can help. / We can share. ✓'],
+        wrong: ['It\'s a blue. ❌', 'I can helps. ❌', 'I eight years old. (漏am) ❌'],
+        chant: '单说颜色不加 a，带了名词才加 a；can 后面跟动词原形！',
+        audio: 'It is blue. It is a blue bird. I can help. We can share.'
+      }
+    ];
+
+    function vocabKey(v) { return v.key || v.w; }
+    const QUESTION_MAP = Object.fromEntries(STATIC_QUESTIONS.map(q => [q.id, q]));
+    function getQuestionById(id) { return QUESTION_MAP[id] || null; }
+
+    function generateDynamicEnQuestion(unitId) {
+      const pool = unitId && unitId !== 'all' ? VOCAB_DATA.filter(v => v.u === unitId) : VOCAB_DATA;
+      const target = pool[randInt(0, pool.length - 1)];
+      const distractors = VOCAB_DATA.filter(v => v.w !== target.w).sort(() => Math.random() - 0.5).slice(0, 3);
+      const optsObj = [target, ...distractors].sort(() => Math.random() - 0.5);
+      const ansIdx = optsObj.findIndex(x => x.w === target.w);
+      return {
+        id: `dyn_en_${target.w}_${Date.now()}`, unit: target.u, level: 1, type: 'choice', tag: '随机听音辨词变式', isDynamic: true,
+        audioText: `${target.w}. ${target.ex}`,
+        prompt: `🔊 点击听音（或看提示 <strong>${target.emoji} ${target.zh}</strong>），选出对应的英文单词：`,
+        hint: `提示：来自 ${UNIT_MAP[target.u].code}，首字母是 "${target.w[0]}"！`,
+        options: optsObj.map(x => `${x.w}  ${x.ipa}`),
+        answer: ansIdx,
+        tip: `例句：${target.ex}`,
+        steps: [`${target.w} ${target.ipa} = ${target.zh} ${target.emoji}`],
+        trap: '每天用闪卡听 3 遍，眼耳口同步记忆最牢固！',
+        chant: `${target.w}，${target.zh}：${target.ex}`
+      };
+    }
+
+    // =========================================================================
+    // 6. STATE ENGINE + “消错即涨分” SCORING MODEL (LocalStorage Persisted)
+    // =========================================================================
+    const STORAGE_KEY = 'g3_pep_2025_en100_v1';
+    const DEFAULT_STATE = () => ({
+      questionStatus: {},   // { qid: 'mastered' | 'missed' }
+      vocabMastered: {},    // { key: true }
+      lettersChecked: {},   // { A..Z: true }
+      labsExplored: {},     // { key: true }
+      dayPlanChecked: {},   // { d1..d7: true }
+      mistakes: {},         // { qid: { id, count, lastWrong, myAns } }
+      examsHistory: [],     // [{ type, title, mainScore, bonusScore, ts }]
+      streak: 0,
+      bestStreak: 0,
+      speedBest: 0,
+      totalAnswered: 0
+    });
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return DEFAULT_STATE();
+        return Object.assign(DEFAULT_STATE(), JSON.parse(raw));
+      } catch (e) { return DEFAULT_STATE(); }
+    }
+    let STATE = loadState();
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(STATE)); } catch (e) {}
+    }
+
+    function normalizeEn(str) {
+      return String(str || '').trim().replace(/\s+/g, ' ').toLowerCase();
+    }
+
+    function checkQuestionAnswer(q, userVal) {
+      if (q.type === 'choice') return Number(userVal) === q.answer;
+      if (q.type === 'scramble') return normalizeEn(userVal) === normalizeEn(q.answer);
+      return normalizeEn(userVal) === normalizeEn(q.answer);
+    }
+
+    function getUnitStats(unitId) {
+      const qs = STATIC_QUESTIONS.filter(q => q.unit === unitId);
+      let mastered = 0, missed = 0;
+      qs.forEach(q => {
+        const st = STATE.questionStatus[q.id];
+        if (st === 'mastered') mastered++;
+        else if (st === 'missed') missed++;
+      });
+      const attempted = mastered + missed;
+      const uVocab = VOCAB_DATA.filter(v => v.u === unitId);
+      const vDone = uVocab.filter(v => STATE.vocabMastered[vocabKey(v)]).length;
+      const vBonus = (vDone / Math.max(1, uVocab.length)) * 0.16;
+
+      let rate;
+      if (attempted === 0) {
+        rate = Math.min(0.95, 0.64 + vBonus);
+      } else {
+        const coverage = attempted / Math.max(1, qs.length);
+        const accuracy = mastered / attempted;
+        const qRate = accuracy * (0.45 + 0.55 * coverage) + 0.64 * (1 - (0.45 + 0.55 * coverage));
+        rate = Math.min(1, qRate + vBonus * (1 - qRate * 0.5));
+        if (mastered === qs.length && missed === 0) rate = 1;
+      }
+      return { total: qs.length, mastered, missed, attempted, vDone, vTotal: uVocab.length, pct: Math.round(rate * 100) };
+    }
+
+    function getEstimatedScore() {
+      let sum = 0;
+      UNITS.forEach(u => {
+        const st = getUnitStats(u.id);
+        sum += (st.pct / 100) * u.weight;
+      });
+      return Math.round(sum);
+    }
+
+    function recordOutcome(q, isCorrect, myAnsText) {
+      STATE.totalAnswered++;
+      if (isCorrect) {
+        STATE.streak++;
+        if (STATE.streak > STATE.bestStreak) STATE.bestStreak = STATE.streak;
+        if (!q.isDynamic) STATE.questionStatus[q.id] = 'mastered';
+      } else {
+        STATE.streak = 0;
+        if (!q.isDynamic) {
+          STATE.questionStatus[q.id] = 'missed';
+          const prev = STATE.mistakes[q.id];
+          STATE.mistakes[q.id] = {
+            id: q.id,
+            count: (prev ? prev.count : 0) + 1,
+            lastWrong: Date.now(),
+            myAns: myAnsText || ''
+          };
+        }
+      }
+      saveState();
+      updateHeaderBadges();
+    }
+
+    function updateHeaderBadges() {
+      const sEl = document.getElementById('hdr-est-score');
+      if (sEl) sEl.textContent = getEstimatedScore();
+      const stEl = document.getElementById('hdr-streak');
+      if (stEl) stEl.textContent = STATE.streak;
+      const mCount = Object.keys(STATE.mistakes).length;
+      const badge = document.getElementById('nav-mistake-badge');
+      if (badge) {
+        badge.textContent = mCount;
+        badge.classList.toggle('hidden', mCount === 0);
+      }
+    }
+
+    let TOAST_TIMER = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      if (!box) return;
+      box.textContent = msg;
+      box.style.opacity = '1';
+      box.style.transform = 'translate(-50%, 0)';
+      clearTimeout(TOAST_TIMER);
+      TOAST_TIMER = setTimeout(() => {
+        box.style.opacity = '0';
+        box.style.transform = 'translate(-50%, 8px)';
+      }, 2400);
+    }
+
+    function fireConfetti() {
+      const cvs = document.getElementById('confetti-canvas');
+      if (!cvs || !cvs.getContext) return;
+      cvs.width = window.innerWidth; cvs.height = window.innerHeight;
+      cvs.style.display = 'block';
+      const ctx = cvs.getContext('2d');
+      const colors = ['#2563eb', '#16a34a', '#ea580c', '#dc2626', '#7c3aed', '#eab308'];
+      const parts = Array.from({ length: 60 }, () => ({
+        x: Math.random() * cvs.width, y: -15 - Math.random() * 60,
+        vx: (Math.random() - 0.5) * 5, vy: 2.5 + Math.random() * 4,
+        s: 5 + Math.random() * 5, c: colors[Math.floor(Math.random() * colors.length)],
+        r: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.25
+      }));
+      let frames = 0;
+      function step() {
+        ctx.clearRect(0, 0, cvs.width, cvs.height);
+        parts.forEach(p => {
+          p.x += p.vx; p.y += p.vy; p.r += p.vr;
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r);
+          ctx.fillStyle = p.c; ctx.fillRect(-p.s / 2, -p.s / 2, p.s, p.s * 0.65);
+          ctx.restore();
+        });
+        if (++frames < 65) requestAnimationFrame(step);
+        else cvs.style.display = 'none';
+      }
+      requestAnimationFrame(step);
+    }
+
+    // =========================================================================
+    // 7. ROUTER & INTERACTIVE STATES
+    // =========================================================================
+    let CURRENT_TAB = 'dashboard';
+    let SHOW_PARENT_PLAN = false;
+    let RESET_ARMED = false;
+
+    // Labs state
+    let LAB_SUB = 'letters'; // 'letters' | 'colors' | 'numbers' | 'grammar'
+    let LETTER_IDX = 0;
+    let CVC_IDX = 0;
+    let MIX_A = 'red';
+    let MIX_B = 'blue';
+    let CAKE_AGE = 6;
+    let SHOP_APPLES = 3;
+    let GRAMMAR_IDX = 0;
+
+    // Vocab & 60s speed sprint state
+    let VOCAB_SUB = 'cards'; // 'cards' | 'speed'
+    let VOCAB_UNIT = 'all';
+    let VOCAB_ONLY_CORE = false;
+    let VOCAB_ONLY_UNPASSED = false;
+    let VOCAB_IDX = 0;
+    let VOCAB_HIDE_ZH = false;
+    let VOCAB_SPELL_MODE = false;
+    let VOCAB_SPELL_VAL = '';
+    let VOCAB_SPELL_RES = null; // null | 'ok' | 'err'
+    let SPEED_EN = { running: false, finished: false, timeLeft: 60, score: 0, total: 0, cur: null, lastFeedback: '', timer: null };
+
+    // Practice state
+    let PRAC_UNIT = 'all';
+    let PRAC_LEVEL = 0;
+    let PRAC_CUR_Q = null;
+    let PRAC_SELECTED = null;
+    let PRAC_SCRAMBLE_IDXS = []; // indices of q.tiles picked in order
+    let PRAC_SHOW_HINT = false;
+    let PRAC_SUBMITTED = false;
+    let PRAC_IS_CORRECT = false;
+
+    // Exam blueprints (strict 100 / 100+10)
+    const EXAM_BLUEPRINTS = {
+      diag: {
+        id: 'diag', title: '10分钟全册英语摸底诊断卷', badge: '⚡ 快速查缺', durationSec: 600,
+        desc: '6大单元各抽 2 道核心必考题（满分100分），10分钟精准扫描字母、词汇、语法、句型漏洞！',
+        main: [
+          { id: 'e1_b1', pts: 8 }, { id: 'e1_t1', pts: 9 },
+          { id: 'e2_b1', pts: 8 }, { id: 'e2_t1', pts: 9 },
+          { id: 'e3_b1', pts: 8 }, { id: 'e3_b4', pts: 9 },
+          { id: 'e4_b1', pts: 8 }, { id: 'e4_t1', pts: 8 },
+          { id: 'e5_b1', pts: 8 }, { id: 'e5_t1', pts: 9 },
+          { id: 'e6_b1', pts: 8 }, { id: 'e6_b2', pts: 8 }
+        ],
+        bonus: []
+      },
+      paperA: {
+        id: 'paperA', title: '仿真期末A卷 · 稳拿95+基础盘', badge: '📘 标准仿真', durationSec: 1800,
+        desc: '含听力辨词 + 自然拼读 + 词汇分类 + 核心对话 + 连词成句 + 短文阅读（20主卷100分 + 2附加10分）！',
+        main: [
+          'e1_b2','e1_b3','e1_b4','e1_t3',
+          'e2_b2','e2_b3','e2_b4',
+          'e3_b2','e3_b3','e3_t3',
+          'e4_b2','e4_b3','e4_b4',
+          'e5_b2','e5_b3','e5_b4','e5_t3',
+          'e6_b3','e6_b4','e6_t2'
+        ].map(id => ({ id, pts: 5 })),
+        bonus: ['e1_t4','e3_p2'].map(id => ({ id, pts: 5 }))
+      },
+      paperB: {
+        id: 'paperB', title: '名校提优B卷 · 冲刺100+10拔高盘', badge: '🏆 冲刺满分', durationSec: 2100,
+        desc: '专攻四线三格坑、a/an、Is this/that、fish单复数、连词成句与跨单元综合阅读（100+10分）！',
+        main: [
+          'e1_t1','e1_t2','e1_p1',
+          'e2_t1','e2_t2','e2_t3','e2_t4',
+          'e3_t1','e3_t2','e3_t4',
+          'e4_t1','e4_t2','e4_t3','e4_t4',
+          'e5_t1','e5_t2','e5_t4',
+          'e6_t1','e6_t3','e6_t4'
+        ].map(id => ({ id, pts: 5 })),
+        bonus: ['e5_p1','e6_p2'].map(id => ({ id, pts: 5 }))
+      }
+    };
+
+    let EXAM_STATE = {
+      active: false, finished: false, blueprintId: null, title: '',
+      items: [], answers: {}, scrambleMap: {}, timeLeft: 0, timer: null, submitArmed: false, report: null
+    };
+
+    // Mistake redo state
+    let MISTAKE_REDO_ID = null;
+    let MISTAKE_SCRAMBLE_IDXS = [];
+    let MISTAKE_REDO_ERR = false;
+
+    function switchTab(tab) {
+      if (SPEED_EN.running && tab !== 'vocab') stopSpeedEn();
+      CURRENT_TAB = tab;
+      RESET_ARMED = false;
+      document.querySelectorAll('.nav-tab').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-tab') === tab);
+      });
+      if (tab === 'practice' && !PRAC_CUR_Q) pickNextPracticeQuestion();
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderApp() {
+      updateHeaderBadges();
+      const root = document.getElementById('app-root');
+      if (!root) return;
+      if (CURRENT_TAB === 'dashboard') root.innerHTML = renderDashboard();
+      else if (CURRENT_TAB === 'labs') root.innerHTML = renderLabsView();
+      else if (CURRENT_TAB === 'vocab') root.innerHTML = renderVocabView();
+      else if (CURRENT_TAB === 'practice') root.innerHTML = renderPracticeView();
+      else if (CURRENT_TAB === 'exam') root.innerHTML = renderExamView();
+      else if (CURRENT_TAB === 'mistakes') root.innerHTML = renderMistakesView();
+      else if (CURRENT_TAB === 'guide') root.innerHTML = renderGuideView();
+    }
+
+    // =========================================================================
+    // 8. TAB 1: DASHBOARD (6-Unit Radar + 名师提分处方 + 7天磨耳朵冲刺表)
+    // =========================================================================
+    const SEVEN_DAY_EN_PLAN = [
+      { id: 'd1', day: 'Day 1', theme: '10分钟全景摸底 + Unit 1 & Aa–Dd 拼读', task: '做完【10分钟摸底】；在【字母实验室】过一遍 Aa–Dd 四线三格与自然拼读；听读 Unit 1 身体部位10词。' },
+      { id: 'd2', day: 'Day 2', theme: 'Unit 2 大家庭 & Ee–Hh + Is this/that 绝不丢分', task: '死磕小写 f 占三格 + uncle/aunt/cousin；在【语法避坑台】练透 Is this/that → Yes, it is / No, it isn\'t！' },
+      { id: 'd3', day: 'Day 3', theme: 'Unit 3 动物朋友 & Ii–Ll + Do you have', task: '分清宠物 vs 野生动物；死记 an elephant、five fish 不加 s、What\'s this → It\'s…！' },
+      { id: 'd4', day: 'Day 4', theme: 'Unit 4 身边植物 & Mm–Pp + CVC 拼词机', task: '背熟 Plants need air, water and sun. 与 an apple/an orange；用 CVC 拼词机拼读 18 个经典三字母词！' },
+      { id: 'd5', day: 'Day 5', theme: 'Unit 5 魔法颜色 & Qq–Uu + 五大元音字母', task: '在【魔法调色盘】亲手混合红黄蓝三原色；背熟 5 个元音字母 Aa Ee Ii Oo Uu 和红绿蓝黄安全含义！' },
+      { id: 'd6', day: 'Day 6', theme: 'Unit 6 有用数字 & Vv–Zz + 仿真期末A卷', task: '在【数字情景台】分清 How old(年龄) vs How many(数量+复数) + yuan 不加 s；计时完成【仿真A卷】！' },
+      { id: 'd7', day: 'Day 7', theme: '错题清零 + 60秒听音闪电战 + 名校B卷冲满分', task: '清零【错题歼灭本】亲眼看分涨到 98+；玩 2 轮 60秒听音闪电战，通关【名校提优B卷】100+10！' }
+    ];
+
+    function buildRadarSvg(uStats) {
+      const cx = 150, cy = 132, r = 80;
+      const n = UNITS.length;
+      const ptsFor = (ratio) => UNITS.map((u, i) => {
+        const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+        return [cx + Math.cos(ang) * r * ratio, cy + Math.sin(ang) * r * ratio];
+      });
+      const rings = [0.25, 0.5, 0.75, 1].map(ratio => {
+        const p = ptsFor(ratio).map(xy => `${xy[0].toFixed(1)},${xy[1].toFixed(1)}`).join(' ');
+        return `<polygon points="${p}" fill="none" stroke="var(--border)" stroke-width="1" stroke-dasharray="${ratio < 1 ? '3 3' : ''}"/>`;
+      }).join('');
+      const axes = ptsFor(1).map(xy =>
+        `<line x1="${cx}" y1="${cy}" x2="${xy[0].toFixed(1)}" y2="${xy[1].toFixed(1)}" stroke="var(--border)" stroke-width="1"/>`
+      ).join('');
+      const dataPts = UNITS.map((u, i) => {
+        const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+        const val = Math.max(0.15, uStats[u.id].pct / 100);
+        return [cx + Math.cos(ang) * r * val, cy + Math.sin(ang) * r * val];
+      });
+      const polyStr = dataPts.map(xy => `${xy[0].toFixed(1)},${xy[1].toFixed(1)}`).join(' ');
+      const dots = dataPts.map((xy, i) =>
+        `<circle cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="4.2" fill="var(${UNITS[i].colorVar})" stroke="var(--card)" stroke-width="1.5"/>`
+      ).join('');
+      const labels = UNITS.map((u, i) => {
+        const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+        const lx = cx + Math.cos(ang) * (r + 28);
+        const ly = cy + Math.sin(ang) * (r + 22);
+        const anchor = Math.abs(Math.cos(ang)) < 0.2 ? 'middle' : (Math.cos(ang) > 0 ? 'start' : 'end');
+        return `<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${anchor}" font-size="12" font-weight="700" fill="var(--foreground)">${u.short} ${uStats[u.id].pct}%</text>`;
+      }).join('');
+      return `
+        <svg viewBox="0 0 300 264" class="w-full max-w-[300px] mx-auto block" role="img" aria-label="六大英语单元掌握度雷达图">
+          ${rings}${axes}
+          <polygon points="${polyStr}" fill="color-mix(in srgb, var(--primary) 20%, transparent)" stroke="var(--primary)" stroke-width="2.2"/>
+          ${dots}${labels}
+        </svg>
+      `;
+    }
+
+    function renderDashboard() {
+      const uStats = Object.fromEntries(UNITS.map(u => [u.id, getUnitStats(u.id)]));
+      const est = getEstimatedScore();
+      const sortedWeak = [...UNITS].sort((a, b) => uStats[a.id].pct - uStats[b.id].pct);
+      const weakest = sortedWeak[0];
+      const vocabDone = Object.keys(STATE.vocabMastered).length;
+      const lettersDone = Object.keys(STATE.lettersChecked).length;
+      const mistakeCount = Object.keys(STATE.mistakes).length;
+      const planCheckedCount = Object.keys(STATE.dayPlanChecked).filter(k => STATE.dayPlanChecked[k]).length;
+
+      const scoreBadge = est >= 95 ? '🏆 稳冲英语满分状元线' : est >= 88 ? '🌟 优等梯队 · 拔高冲100' : est >= 78 ? '📈 夯实语法 · 排清易错坑' : '🚀 黄金提分期 · 先磨耳朵抓死分';
+
+      return `
+        <div class="view-enter space-y-5">
+          <section class="surface-card p-4 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+            <div class="lg:col-span-7 space-y-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${scoreBadge}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border soft-success">2024/2025/2026新版人教PEP同步</span>
+              </div>
+              <div class="flex items-baseline gap-3 flex-wrap">
+                <div class="text-4xl sm:text-5xl font-black math-num text-[var(--primary)]">${est}<span class="text-lg font-bold text-[var(--muted-foreground)]"> / 100分</span></div>
+                <div class="text-xs text-[var(--muted-foreground)] space-y-0.5">
+                  <div>核心词过关 <strong class="math-num text-[var(--foreground)]">${vocabDone}/${VOCAB_DATA.length}</strong> 词 · 四线格字母 <strong class="math-num text-[var(--foreground)]">${lettersDone}/26</strong></div>
+                  <div>待歼灭错题 <strong class="math-num text-[var(--error)]">${mistakeCount}</strong> 道 · 最高连对 <strong class="math-num text-[var(--warning)]">${STATE.bestStreak}</strong> 题</div>
+                </div>
+              </div>
+
+              <div class="inset-panel p-3.5 space-y-1.5">
+                <div class="text-xs font-bold text-[var(--primary)]">👨‍🏫 清北英语名师「新教材冲100分靶向处方」</div>
+                <p class="text-xs sm:text-sm text-[var(--foreground)]">
+                  新版PEP三上英语最大变化是<strong>全 26 字母自然拼读 + 5 大高频语法坑（a/an、It's、Is this、Do you、How old/many）</strong>！
+                  当前最薄弱单元是 <strong class="text-[var(--error)]">【${weakest.name}】（掌握 ${uStats[weakest.id].pct}%）</strong>。
+                  每天 15 分钟：“听读 10 词 + 练 4 个字母占格与拼读 + 刷 8 道排雷题”，7 天轻松冲满分！
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-2 pt-1">
+                <button onclick="startDiagnosticExam()" class="btn-primary px-3.5 py-2 text-xs sm:text-sm">⚡ 10分钟摸底诊断</button>
+                <button onclick="jumpToUnitPractice('${weakest.id}')" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">🎯 猛攻最弱单元：${weakest.short}</button>
+                <button onclick="switchTab('labs')" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">🔤 26字母四线格与拼读</button>
+                <button onclick="toggleParentPlan()" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">👨‍👩‍👧 7天磨耳朵冲刺表 (${planCheckedCount}/7)</button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 inset-panel p-3">
+              <div class="text-xs font-bold text-center text-[var(--muted-foreground)] mb-1">三上英语 6 大单元掌握度雷达图</div>
+              ${buildRadarSvg(uStats)}
+            </div>
+          </section>
+
+          ${SHOW_PARENT_PLAN ? renderParentPlanCard() : ''}
+
+          <!-- 6 Unit Cards -->
+          <section class="space-y-3">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <h2 class="text-base font-bold">📚 新版人教PEP三上 6 大单元全景图（课本 64 黑体必背词 + 16 认读词 + 26 字母全覆盖）</h2>
+              <div class="flex items-center gap-2">
+                ${RESET_ARMED ? `
+                  <button onclick="confirmResetProgress()" class="btn-danger-confirm px-3 py-1.5 text-xs">确认清空全部进度？</button>
+                  <button onclick="cancelResetProgress()" class="btn-secondary px-2.5 py-1.5 text-xs">取消</button>
+                ` : `
+                  <button onclick="armResetProgress()" class="btn-secondary px-2.5 py-1.5 text-xs">🔄 重置进度</button>
+                `}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+              ${UNITS.map(u => {
+                const st = uStats[u.id];
+                const barColor = st.pct >= 85 ? 'var(--success)' : st.pct >= 70 ? 'var(--primary)' : 'var(--warning)';
+                return `
+                  <div class="surface-card p-4 flex flex-col justify-between gap-3">
+                    <div class="space-y-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-primary">${u.code} · ${u.letters} · ${u.weight}分</span>
+                        <span class="text-sm font-black math-num" style="color:${barColor};">${st.pct}%</span>
+                      </div>
+                      <div>
+                        <h3 class="font-bold text-sm sm:text-base">${u.name}</h3>
+                        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">${u.desc}</p>
+                      </div>
+                      <div class="w-full h-2 rounded-full bg-[var(--content)] overflow-hidden border border-[var(--card-border)]">
+                        <div class="h-full rounded-full transition-all duration-300" style="width:${st.pct}%;background:${barColor};"></div>
+                      </div>
+                      <div class="flex flex-wrap gap-1.5 pt-0.5">
+                        ${u.keyPoints.map(kp => `<span class="px-2 py-0.5 rounded-md text-xs bg-[var(--content)] border border-[var(--card-border)] text-[var(--muted-foreground)]">${kp}</span>`).join('')}
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)]">
+                      <span class="text-xs text-[var(--muted-foreground)] math-num">词 ${st.vDone}/${st.vTotal} · 题 ${st.mastered}/${st.total}</span>
+                      <div class="flex gap-1.5">
+                        <button onclick="openUnitVocab('${u.id}')" class="btn-secondary px-2.5 py-1 text-xs">听词</button>
+                        <button onclick="jumpToUnitPractice('${u.id}')" class="btn-primary px-2.5 py-1 text-xs">刷题</button>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderParentPlanCard() {
+      return `
+        <section class="surface-card p-4 sm:p-5 space-y-3 border-2" style="border-color:color-mix(in srgb, var(--primary) 40%, var(--border));">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm sm:text-base font-bold">🗓️ 家长陪学 · 考前7天「每天15分钟」英语磨耳朵满分表</h3>
+              <p class="text-xs text-[var(--muted-foreground)]">一天一单元稳扎稳打：听音跟读 + 四线三格 + 语法排雷，点击每日卡片打卡！</p>
+            </div>
+            <div class="flex gap-2 no-print">
+              <button onclick="copySevenDayPlan()" class="btn-secondary px-2.5 py-1.5 text-xs">📋 复制计划</button>
+              <button onclick="window.print()" class="btn-secondary px-2.5 py-1.5 text-xs">🖨️ 打印打卡表</button>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            ${SEVEN_DAY_EN_PLAN.map(item => {
+              const checked = !!STATE.dayPlanChecked[item.id];
+              return `
+                <button onclick="toggleDayCheck('${item.id}')" class="opt-btn p-3 flex items-start gap-2.5 ${checked ? 'correct' : ''}">
+                  <span class="text-base leading-none mt-0.5">${checked ? '✅' : '⬜'}</span>
+                  <div class="text-left min-w-0">
+                    <div class="text-xs font-bold">${item.day} · ${item.theme}</div>
+                    <div class="text-xs text-[var(--muted-foreground)] mt-0.5">${item.task}</div>
+                  </div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function toggleParentPlan() { SHOW_PARENT_PLAN = !SHOW_PARENT_PLAN; renderApp(); }
+    function toggleDayCheck(id) { STATE.dayPlanChecked[id] = !STATE.dayPlanChecked[id]; saveState(); playTone('ok'); renderApp(); }
+    function copySevenDayPlan() {
+      const txt = SEVEN_DAY_EN_PLAN.map(d => `${d.day}【${d.theme}】：${d.task}`).join('\n');
+      try { navigator.clipboard.writeText('【清北名师·新版PEP三上英语7天冲满分打卡表】\n' + txt); showToast('已复制 7 天打卡表到剪贴板！'); }
+      catch (e) { showToast('请直接点击“打印打卡表”保存！'); }
+    }
+    function armResetProgress() { RESET_ARMED = true; renderApp(); }
+    function cancelResetProgress() { RESET_ARMED = false; renderApp(); }
+    function confirmResetProgress() { STATE = DEFAULT_STATE(); saveState(); RESET_ARMED = false; showToast('已重置全部英语学习记录！'); renderApp(); }
+    function openUnitVocab(uId) { VOCAB_UNIT = uId; VOCAB_IDX = 0; VOCAB_SUB = 'cards'; switchTab('vocab'); }
+    function jumpToUnitPractice(uId) { PRAC_UNIT = uId; PRAC_LEVEL = 0; PRAC_CUR_Q = null; switchTab('practice'); }
+
+    // =========================================================================
+    // 9. TAB 2: 🔤 4大交互实验室 (四线三格&CVC拼读 + 颜色混合 + 数字情景 + 5大语法坑)
+    // =========================================================================
+    function buildFourLineSvg(item) {
+      // 4 lines at y = 26, 62, 102 (red baseline), 138
+      const bands = {
+        'mid': { y: 62, h: 40, label: '小写只占中格（13字母）' },
+        'top-mid': { y: 26, h: 76, label: '小写占上、中两格（7字母: b,d,h,i,k,l,t）' },
+        'mid-bot': { y: 62, h: 76, label: '小写占中、下两格（4字母: g,p,q,y）' },
+        'all': { y: 26, h: 112, label: '小写占上、中、下全部三格（仅 f 和 j！）' }
+      };
+      const b = bands[item.grid];
+      return `
+        <svg viewBox="0 0 340 164" class="w-full max-w-[360px] mx-auto block" role="img" aria-label="字母 ${item.up}${item.lo} 四线三格规范示意图">
+          <!-- Shaded occupancy bands: Uppercase always Top+Mid; Lowercase according to grid -->
+          <rect x="44" y="26" width="96" height="76" rx="4" fill="color-mix(in srgb, var(--primary) 13%, transparent)"/>
+          <rect x="168" y="${b.y}" width="96" height="${b.h}" rx="4" fill="color-mix(in srgb, var(--success) 18%, transparent)"/>
+
+          <!-- Four lines -->
+          <line x1="20" y1="26" x2="296" y2="26" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <line x1="20" y1="62" x2="296" y2="62" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <line x1="20" y1="102" x2="296" y2="102" stroke="var(--error)" stroke-width="2"/>
+          <line x1="20" y1="138" x2="296" y2="138" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+          <!-- Grid labels (>=12px) -->
+          <text x="304" y="49" font-size="12" font-weight="700" fill="var(--muted-foreground)">上格</text>
+          <text x="304" y="87" font-size="12" font-weight="700" fill="var(--error)">中格</text>
+          <text x="304" y="125" font-size="12" font-weight="700" fill="var(--muted-foreground)">下格</text>
+
+          <!-- Letters cleanly anchored on red baseline y=102 -->
+          <text x="92" y="102" text-anchor="middle" font-size="88" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, Arial, sans-serif" fill="var(--foreground)">${item.up}</text>
+          <text x="216" y="102" text-anchor="middle" font-size="88" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, Arial, sans-serif" fill="var(--primary)">${item.lo}</text>
+
+          <!-- Caption (>=12px) -->
+          <text x="92" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">大写永远占上中</text>
+          <text x="216" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--success)">${item.lo === 'f' ? '手写体占上中下三格!' : item.grid === 'mid' ? '小写只占中格' : item.grid === 'top-mid' ? '小写占上中两格' : item.grid === 'mid-bot' ? '小写占中下两格' : '小写占上中下三格!'}</text>
+        </svg>
+      `;
+    }
+
+    function renderLabsView() {
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">🔤 英语可视化交互实验室（把抽象语音、占格、语法变成看得见的动画！）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">涵盖 26 字母四线三格 & CVC 自然拼读 + Unit 5 调色盘 + Unit 6 数字情景 + 6 大考场语法坑。</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="LAB_SUB='letters';renderApp();" class="nav-tab px-3 py-1.5 text-xs ${LAB_SUB === 'letters' ? 'active' : ''}">🔤 四线格 & Phonics</button>
+              <button onclick="LAB_SUB='colors';renderApp();" class="nav-tab px-3 py-1.5 text-xs ${LAB_SUB === 'colors' ? 'active' : ''}">🎨 Unit 5 调色盘</button>
+              <button onclick="LAB_SUB='numbers';renderApp();" class="nav-tab px-3 py-1.5 text-xs ${LAB_SUB === 'numbers' ? 'active' : ''}">🔢 Unit 6 年龄购物</button>
+              <button onclick="LAB_SUB='grammar';renderApp();" class="nav-tab px-3 py-1.5 text-xs ${LAB_SUB === 'grammar' ? 'active' : ''}">⚙️ 6大语法避坑台</button>
+            </div>
+          </section>
+
+          ${LAB_SUB === 'letters' ? renderLettersLab() : LAB_SUB === 'colors' ? renderColorsLab() : LAB_SUB === 'numbers' ? renderNumbersLab() : renderGrammarLab()}
+        </div>
+      `;
+    }
+
+    function renderLettersLab() {
+      const cur = LETTERS_DATA[LETTER_IDX];
+      const cvc = CVC_WORDS[CVC_IDX];
+      return `
+        <div class="space-y-4">
+          <section class="surface-card p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-bold text-sm sm:text-base">✍️ 26字母四线三格规范 & Letters and sounds（点击任意字母听读音）</h3>
+                <p class="text-xs text-[var(--muted-foreground)]">橙色标记为 <strong>5大元音字母 (Aa Ee Ii Oo Uu)</strong>；重点盯牢占三格的 <strong>f, j</strong> 和占中下两格的 <strong>g, p, q, y</strong>！</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary math-num">已探索 ${Object.keys(STATE.lettersChecked).length}/26</span>
+            </div>
+
+            <div class="grid grid-cols-6 sm:grid-cols-9 md:grid-cols-[repeat(13,minmax(0,1fr))] gap-1.5">
+              ${LETTERS_DATA.map((lt, idx) => {
+                const act = idx === LETTER_IDX;
+                const cls = act
+                  ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent'
+                  : lt.vowel ? 'soft-warning' : STATE.lettersChecked[lt.up] ? 'soft-success' : 'bg-[var(--content)] border-[var(--border)] text-[var(--foreground)]';
+                return `<button onclick="selectLetter(${idx})" class="py-1.5 rounded-lg text-xs font-black border cursor-pointer text-center ${cls}">${lt.up}${lt.lo}</button>`;
+              }).join('')}
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center pt-1">
+              <div class="lg:col-span-6 inset-panel p-4">
+                ${buildFourLineSvg(cur)}
+              </div>
+              <div class="lg:col-span-6 space-y-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-3xl font-black text-[var(--primary)]">${cur.up}${cur.lo}</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${UNIT_MAP[cur.u].code}</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-success">Phonics ${cur.sound}</span>
+                  ${cur.vowel ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-warning">⭐ 5大元音字母之一</span>` : ''}
+                </div>
+                <div class="p-3 rounded-xl border soft-primary text-xs sm:text-sm font-semibold">📌 ${cur.tip}</div>
+                <div class="inset-panel p-3 space-y-2">
+                  <div class="text-xs font-bold text-[var(--muted-foreground)]">教材原版例词（点击发音）：</div>
+                  <div class="flex flex-wrap gap-2">
+                    <button onclick="speakLetterCombo(${LETTER_IDX})" class="btn-primary px-3.5 py-1.5 text-xs">🔊 朗读字母 + 拼读 + 例词</button>
+                    ${cur.words.map(w => `<button onclick="speakEn('${w}', 0.85)" class="btn-secondary px-3 py-1.5 text-xs font-bold">🔊 ${w}</button>`).join('')}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- CVC Word Blender -->
+          <section class="surface-card p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-bold text-sm sm:text-base">🧩 2024新教材重头戏 · CVC 三字母自然拼读合体机</h3>
+                <p class="text-xs text-[var(--muted-foreground)]">见词能读、听音能写！点选下方教材词卡，听“拆音拼读 → 整词连读”。</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${CVC_WORDS.map((c, idx) => `
+                <button onclick="selectCvc(${idx})" class="px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer ${idx === CVC_IDX ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent' : 'bg-[var(--content)] border-[var(--border)] text-[var(--foreground)]'}">${c.emoji} ${c.word}</button>
+              `).join('')}
+            </div>
+            <div class="inset-panel p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex items-center gap-2 sm:gap-3">
+                ${cvc.parts.map((p, i) => `
+                  <span class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl border-2 flex items-center justify-center text-2xl sm:text-3xl font-black ${i === 1 ? 'soft-warning' : 'soft-primary'}">${p}</span>
+                  ${i < 2 ? '<span class="text-lg font-black text-[var(--muted-foreground)]">+</span>' : ''}
+                `).join('')}
+                <span class="text-lg font-black text-[var(--muted-foreground)]">=</span>
+                <span class="px-4 py-2 rounded-xl border-2 soft-success text-xl sm:text-2xl font-black">${cvc.emoji} ${cvc.word} <span class="text-sm font-bold">(${cvc.zh})</span></span>
+              </div>
+              <div class="flex gap-2 shrink-0">
+                <button onclick="speakEn('${cvc.parts.join(', ')}. ${cvc.word}!', 0.72)" class="btn-primary px-4 py-2 text-xs">🔊 拆音拼读</button>
+                <button onclick="speakEn('${cvc.word}', 0.9)" class="btn-secondary px-3.5 py-2 text-xs">⚡ 整词朗读</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderColorsLab() {
+      const primaries = COLOUR_SWATCHES.slice(0, 3);
+      const key = [MIX_A, MIX_B].sort().join('+');
+      const res = MIX_RULES[key];
+      const ca = primaries.find(c => c.id === MIX_A);
+      const cb = primaries.find(c => c.id === MIX_B);
+
+      return `
+        <div class="space-y-4">
+          <section class="surface-card p-5 space-y-4">
+            <h3 class="font-bold text-sm sm:text-base">🎨 Unit 5 三原色魔法调色盘（点选两种颜料实时混合 + 英文播报！）</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+              <div class="inset-panel p-4 space-y-2 text-center">
+                <div class="text-xs font-bold text-[var(--muted-foreground)]">颜料 A</div>
+                <div class="flex justify-center gap-2">
+                  ${primaries.map(c => `
+                    <button onclick="setMixColor('A','${c.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border-2 cursor-pointer ${MIX_A === c.id ? 'border-[var(--foreground)] scale-105' : 'border-transparent opacity-80'}" style="background:${c.hex};color:#ffffff;">${c.name}</button>
+                  `).join('')}
+                </div>
+              </div>
+              <div class="inset-panel p-4 space-y-2 text-center">
+                <div class="text-xs font-bold text-[var(--muted-foreground)]">颜料 B</div>
+                <div class="flex justify-center gap-2">
+                  ${primaries.map(c => `
+                    <button onclick="setMixColor('B','${c.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border-2 cursor-pointer ${MIX_B === c.id ? 'border-[var(--foreground)] scale-105' : 'border-transparent opacity-80'}" style="background:${c.hex};color:#ffffff;">${c.name}</button>
+                  `).join('')}
+                </div>
+              </div>
+              <div class="inset-panel p-4 text-center space-y-2">
+                <svg viewBox="0 0 220 84" class="w-full max-w-[220px] mx-auto block" role="img" aria-label="颜料混合结果">
+                  <circle cx="42" cy="42" r="24" fill="${ca.hex}"/>
+                  <text x="80" y="48" text-anchor="middle" font-size="18" font-weight="900" fill="var(--foreground)">+</text>
+                  <circle cx="118" cy="42" r="24" fill="${cb.hex}"/>
+                  <text x="154" y="48" text-anchor="middle" font-size="18" font-weight="900" fill="var(--foreground)">=</text>
+                  <circle cx="190" cy="42" r="26" fill="${res.hex}" stroke="var(--border)" stroke-width="2"/>
+                </svg>
+                <div class="text-sm font-black">${res.en}</div>
+                <div class="text-xs text-[var(--muted-foreground)]">${ca.zh} + ${cb.zh} = <strong>${res.zh} (${res.res})</strong></div>
+                <button onclick="speakEn('${res.en}', 0.88)" class="btn-primary px-3.5 py-1.5 text-xs">🔊 朗读调色公式</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="surface-card p-4 sm:p-5 space-y-3">
+            <h3 class="font-bold text-sm sm:text-base">🌈 全册 10 大颜色词汇发音墙（点色块听读音）</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+              ${COLOUR_SWATCHES.map(c => `
+                <button onclick="speakEn('${c.name}. What colour is it? It is ${c.id}.', 0.88)" class="opt-btn p-3 flex items-center gap-2.5">
+                  <span class="w-7 h-7 rounded-full border border-[var(--border)] shrink-0" style="background:${c.hex};"></span>
+                  <div class="min-w-0">
+                    <div class="text-sm font-bold">${c.name}</div>
+                    <div class="text-xs text-[var(--muted-foreground)]">${c.zh}</div>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    const NUM_WORDS = ['zero','one','two','three','four','five','six','seven','eight','nine','ten'];
+    function renderNumbersLab() {
+      const ageWord = NUM_WORDS[CAKE_AGE];
+      const ageUnit = CAKE_AGE === 1 ? 'year old' : 'years old';
+      const price = SHOP_APPLES * 2;
+      const appleUnit = SHOP_APPLES === 1 ? 'apple' : 'apples';
+      return `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Birthday Age Lab -->
+          <section class="surface-card p-5 space-y-3">
+            <h3 class="font-bold text-sm sm:text-base">🎂 情景1：问年龄（How old are you?）</h3>
+            <div class="inset-panel p-4 text-center space-y-3">
+              <div class="text-3xl tracking-widest">${'🕯️'.repeat(CAKE_AGE)}</div>
+              <div class="text-2xl">🎂</div>
+              <div class="flex items-center justify-center gap-3">
+                <button onclick="adjustCakeAge(-1)" class="btn-secondary px-3 py-1.5 text-sm font-black">− 1 岁</button>
+                <span class="text-xl font-black math-num text-[var(--primary)]">${CAKE_AGE} (${ageWord})</span>
+                <button onclick="adjustCakeAge(1)" class="btn-secondary px-3 py-1.5 text-sm font-black">+ 1 岁</button>
+              </div>
+              <div class="p-3 rounded-xl bg-[var(--card)] border border-[var(--border)] text-sm font-bold space-y-1">
+                <div>A: How old are you?</div>
+                <div class="text-[var(--primary)]">B: I'm ${ageWord} ${ageUnit}.</div>
+              </div>
+              <button onclick="speakEn('How old are you? I am ${ageWord} ${ageUnit}. Happy birthday!', 0.86)" class="btn-primary px-4 py-2 text-xs">🔊 播放情景对话</button>
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)]">💡 易错细节：只有 1 岁用 <strong>year old</strong>，2~10 岁全部用复数 <strong>years old</strong>！</div>
+          </section>
+
+          <!-- Fruit Shop Lab -->
+          <section class="surface-card p-5 space-y-3">
+            <h3 class="font-bold text-sm sm:text-base">🛒 情景2：问数量 & 付钱（How many + yuan）</h3>
+            <div class="inset-panel p-4 text-center space-y-3">
+              <div class="text-3xl tracking-wider">${'🍎'.repeat(SHOP_APPLES)}</div>
+              <div class="flex items-center justify-center gap-3">
+                <button onclick="adjustShopApples(-1)" class="btn-secondary px-3 py-1.5 text-sm font-black">− 1 个</button>
+                <span class="text-xl font-black math-num text-[var(--primary)]">${SHOP_APPLES} ${appleUnit} · ¥${price}</span>
+                <button onclick="adjustShopApples(1)" class="btn-secondary px-3 py-1.5 text-sm font-black">+ 1 个</button>
+              </div>
+              <div class="p-3 rounded-xl bg-[var(--card)] border border-[var(--border)] text-sm font-bold space-y-1">
+                <div>A: How many apples?</div>
+                <div class="text-[var(--primary)]">B: ${NUM_WORDS[SHOP_APPLES][0].toUpperCase() + NUM_WORDS[SHOP_APPLES].slice(1)}.</div>
+                <div>A: That's ${NUM_WORDS[price]} yuan, please. → B: Here you are.</div>
+              </div>
+              <button onclick="speakEn('How many apples? ${NUM_WORDS[SHOP_APPLES]}. That is ${NUM_WORDS[price]} yuan, please. Here you are.', 0.86)" class="btn-primary px-4 py-2 text-xs">🔊 播放购物对话</button>
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)]">💡 易错细节：人民币单位 <strong>yuan 永远不加 s</strong>（如 ten yuan）！</div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderGrammarLab() {
+      const g = GRAMMAR_TRAPS[GRAMMAR_IDX];
+      return `
+        <section class="surface-card p-5 space-y-4">
+          <div class="flex flex-wrap gap-1.5">
+            ${GRAMMAR_TRAPS.map((item, idx) => `
+              <button onclick="GRAMMAR_IDX=${idx};STATE.labsExplored['g'+${idx}]=true;saveState();renderApp();" class="nav-tab px-3 py-1.5 text-xs ${GRAMMAR_IDX === idx ? 'active' : ''}">语法坑 ${idx + 1}</button>
+            `).join('')}
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-base sm:text-lg font-black">${g.title}</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-error">${g.badge}</span>
+            </div>
+            <div class="p-3.5 rounded-xl border soft-primary text-xs sm:text-sm font-semibold">📌 ${g.rule}</div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="inset-panel p-4 space-y-2 border-2" style="border-color:color-mix(in srgb, var(--success) 45%, var(--border));">
+                <div class="text-xs font-bold text-[var(--success)]">✅ 满分正确示范</div>
+                <div class="flex flex-wrap gap-2">
+                  ${g.right.map(r => `<span class="px-2.5 py-1 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs sm:text-sm font-bold">${r}</span>`).join('')}
+                </div>
+              </div>
+              <div class="inset-panel p-4 space-y-2 border-2" style="border-color:color-mix(in srgb, var(--error) 45%, var(--border));">
+                <div class="text-xs font-bold text-[var(--error)]">❌ 考场常见丢分写法</div>
+                <div class="flex flex-wrap gap-2">
+                  ${g.wrong.map(w => `<span class="px-2.5 py-1 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs sm:text-sm font-bold text-[var(--error)]">${w}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 p-3.5 rounded-xl border soft-warning">
+              <div class="text-xs sm:text-sm font-bold">🎵 考场必背口诀：${g.chant}</div>
+              <button onclick="speakGrammarTrap(${GRAMMAR_IDX})" class="btn-primary px-3.5 py-1.5 text-xs shrink-0">🔊 听正确示范朗读</button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function speakGrammarTrap(idx) {
+      const g = GRAMMAR_TRAPS[idx];
+      if (g) speakEn(g.audio, 0.86);
+    }
+    function speakCurrentVocab(slow) {
+      const pool = getVocabPool();
+      const item = pool[VOCAB_IDX] || VOCAB_DATA[0];
+      speakEn(slow ? item.w : `${item.w}. ${item.ex}`, slow ? 0.68 : 0.9);
+    }
+    function speakDialoguePair(idx) {
+      const d = DIALOGUE_PAIRS[idx];
+      if (d) speakEn(`${d.q} ${d.a}`, 0.88);
+    }
+    function selectLetter(idx) {
+      LETTER_IDX = idx;
+      STATE.lettersChecked[LETTERS_DATA[idx].up] = true;
+      saveState();
+      speakLetterCombo(idx);
+      renderApp();
+    }
+    function speakLetterCombo(idx) {
+      const l = LETTERS_DATA[idx];
+      speakEn(`${l.up}. ${l.words[0]}, ${l.words[1]}.`, 0.85);
+    }
+    function selectCvc(idx) {
+      CVC_IDX = idx;
+      const c = CVC_WORDS[idx];
+      speakEn(`${c.parts.join(', ')}. ${c.word}!`, 0.74);
+      renderApp();
+    }
+    function setMixColor(slot, cid) {
+      if (slot === 'A') MIX_A = cid; else MIX_B = cid;
+      const key = [MIX_A, MIX_B].sort().join('+');
+      const res = MIX_RULES[key];
+      if (res) speakEn(res.en, 0.9);
+      renderApp();
+    }
+    function adjustCakeAge(d) {
+      CAKE_AGE = Math.max(1, Math.min(10, CAKE_AGE + d));
+      playTone('ok'); renderApp();
+    }
+    function adjustShopApples(d) {
+      SHOP_APPLES = Math.max(1, Math.min(5, SHOP_APPLES + d));
+      playTone('ok'); renderApp();
+    }
+
+    // =========================================================================
+    // 10. TAB 3: 🎧 课本64黑体必背词 + 16认读词 双速闪卡 · 拼写自测 · 60秒闪电战
+    // =========================================================================
+    function getVocabPool() {
+      let pool = VOCAB_UNIT === 'all' ? VOCAB_DATA : VOCAB_DATA.filter(v => v.u === VOCAB_UNIT);
+      if (VOCAB_ONLY_CORE) pool = pool.filter(v => v.core);
+      if (VOCAB_ONLY_UNPASSED) {
+        const un = pool.filter(v => !STATE.vocabMastered[vocabKey(v)]);
+        if (un.length) pool = un;
+      }
+      return pool;
+    }
+
+    function renderVocabView() {
+      const coreTotal = VOCAB_DATA.filter(v => v.core).length;
+      const coreDone = VOCAB_DATA.filter(v => v.core && STATE.vocabMastered[vocabKey(v)]).length;
+      const allDone = Object.keys(STATE.vocabMastered).length;
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">🎧 人教PEP官方词表闪卡 & 听音闪电战（黑体必背 ${coreDone}/${coreTotal} · 全部 ${allDone}/${VOCAB_DATA.length}）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">100% 同步 2026 人教PEP三上附录词表：全 64 个黑体必背词（会读会写会用）+ 16 个高频认读词！</p>
+            </div>
+            <div class="flex gap-1.5">
+              <button onclick="setVocabSub('cards')" class="nav-tab px-3 py-1.5 text-xs ${VOCAB_SUB === 'cards' ? 'active' : ''}">🃏 双速闪卡 & 拼写</button>
+              <button onclick="setVocabSub('speed')" class="nav-tab px-3 py-1.5 text-xs ${VOCAB_SUB === 'speed' ? 'active' : ''}">⚡ 60秒听音闪电战</button>
+            </div>
+          </section>
+
+          ${VOCAB_SUB === 'cards' ? renderVocabCardsSub() : renderSpeedEnSub()}
+        </div>
+      `;
+    }
+
+    function renderVocabCardsSub() {
+      const pool = getVocabPool();
+      if (VOCAB_IDX >= pool.length) VOCAB_IDX = 0;
+      const item = pool[VOCAB_IDX];
+      const isDone = !!STATE.vocabMastered[vocabKey(item)];
+      const hideWord = VOCAB_SPELL_MODE && VOCAB_SPELL_RES !== 'ok';
+
+      return `
+        <section class="surface-card p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="setVocabUnit('all')" class="nav-tab px-2.5 py-1 text-xs ${VOCAB_UNIT === 'all' ? 'active' : ''}">全册(${VOCAB_DATA.length}词)</button>
+              ${UNITS.map(u => `<button onclick="setVocabUnit('${u.id}')" class="nav-tab px-2.5 py-1 text-xs ${VOCAB_UNIT === u.id ? 'active' : ''}">${u.code}</button>`).join('')}
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="VOCAB_ONLY_CORE=!VOCAB_ONLY_CORE;VOCAB_IDX=0;resetVocabSpell();renderApp();" class="${VOCAB_ONLY_CORE ? 'btn-primary' : 'btn-secondary'} px-2.5 py-1 text-xs">
+                ${VOCAB_ONLY_CORE ? '★ 当前：仅64黑体必背词' : '★ 只练64黑体必背词'}
+              </button>
+              <button onclick="toggleVocabSpellMode()" class="${VOCAB_SPELL_MODE ? 'btn-primary' : 'btn-secondary'} px-2.5 py-1 text-xs">
+                ${VOCAB_SPELL_MODE ? '✍️ 拼写默写模式(开)' : '✍️ 开启拼写默写'}
+              </button>
+              <button onclick="VOCAB_HIDE_ZH=!VOCAB_HIDE_ZH;renderApp();" class="btn-secondary px-2.5 py-1 text-xs">${VOCAB_HIDE_ZH ? '👁️ 显中文' : '🙈 遮中文'}</button>
+              <button onclick="VOCAB_ONLY_UNPASSED=!VOCAB_ONLY_UNPASSED;VOCAB_IDX=0;resetVocabSpell();renderApp();" class="btn-secondary px-2.5 py-1 text-xs">${VOCAB_ONLY_UNPASSED ? '🎯 仅未掌握' : '🔍 滤未掌握'}</button>
+            </div>
+          </div>
+
+          <div class="inset-panel p-6 text-center space-y-3 max-w-xl mx-auto">
+            <div class="flex flex-wrap items-center justify-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${UNIT_MAP[item.u].code}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${item.core ? 'soft-warning' : 'bg-[var(--card)] border-[var(--border)] text-[var(--muted-foreground)]'}">${item.core ? '★ 课本黑体必背' : '☆ 课本认读词'}</span>
+              <span class="text-xs text-[var(--muted-foreground)] math-num">第 ${VOCAB_IDX + 1} / ${pool.length} 词</span>
+              ${isDone ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold border soft-success">✓ 已掌握</span>` : ''}
+            </div>
+            <div class="text-5xl">${item.emoji}</div>
+            ${hideWord ? `
+              <div class="text-2xl font-black tracking-widest text-[var(--muted-foreground)]">${item.w[0]}${' _'.repeat(Math.max(1, item.w.length - 1))}</div>
+            ` : `
+              <div class="text-3xl sm:text-4xl font-black tracking-wide text-[var(--primary)]">${item.w}</div>
+              <div class="text-sm font-semibold text-[var(--muted-foreground)]">${item.ipa}</div>
+            `}
+            <div class="text-lg font-bold">${VOCAB_HIDE_ZH && !VOCAB_SPELL_MODE ? '<span class="text-xs px-3 py-1 rounded-lg border border-dashed border-[var(--primary)] text-[var(--primary)]">（心里说出中文，再点上方显中文核对！）</span>' : item.zh}</div>
+            <div class="text-xs sm:text-sm text-[var(--muted-foreground)] italic">${hideWord ? '（点下方按钮听读音，在输入框拼写出这个英文单词！）' : `“${item.ex}”`}</div>
+
+            <div class="flex flex-wrap justify-center gap-2 pt-1">
+              <button onclick="speakCurrentVocab(false)" class="btn-primary px-4 py-2 text-xs sm:text-sm">🔊 标准朗读+例句</button>
+              <button onclick="speakCurrentVocab(true)" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">🐢 慢速跟读</button>
+            </div>
+
+            ${VOCAB_SPELL_MODE ? `
+              <div class="max-w-sm mx-auto pt-2 space-y-2">
+                <div class="flex gap-2">
+                  <input id="vocab-spell-input" type="text" value="${escHtml(VOCAB_SPELL_VAL)}" oninput="VOCAB_SPELL_VAL=this.value"
+                    onkeydown="if(event.key==='Enter') checkVocabSpell()"
+                    placeholder="输入英文拼写（按回车核对）"
+                    class="flex-1 px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm font-bold text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+                  <button onclick="checkVocabSpell()" class="btn-primary px-4 py-2 text-xs shrink-0">核对拼写</button>
+                </div>
+                ${VOCAB_SPELL_RES === 'ok' ? `<div class="text-xs font-bold text-[var(--success)]">🎉 拼写全对！已自动打卡掌握「${item.w}」！</div>` : VOCAB_SPELL_RES === 'err' ? `<div class="text-xs font-bold text-[var(--error)]">💡 差一点点！正确拼写是：<strong>${item.w}</strong>（快再拼一遍！）</div>` : ''}
+              </div>
+            ` : ''}
+
+            <div class="flex flex-wrap justify-center gap-2 pt-2 border-t border-[var(--card-border)]">
+              <button onclick="markVocabDone(true)" class="btn-primary px-4 py-2 text-xs">✅ 已会读会写（过关+下一词）</button>
+              <button onclick="markVocabDone(false)" class="btn-secondary px-4 py-2 text-xs">📌 还不熟，继续练（下一词）</button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-1">
+            <button onclick="stepVocab(-1)" class="btn-secondary px-3 py-1.5 text-xs">← 上一词</button>
+            <button onclick="stepVocab(1)" class="btn-secondary px-3 py-1.5 text-xs">下一词 →</button>
+          </div>
+        </section>
+      `;
+    }
+
+    function nextSpeedEnItem() {
+      const target = VOCAB_DATA[randInt(0, VOCAB_DATA.length - 1)];
+      const others = VOCAB_DATA.filter(v => v.w !== target.w).sort(() => Math.random() - 0.5).slice(0, 3);
+      const opts = [target, ...others].sort(() => Math.random() - 0.5);
+      const ans = opts.findIndex(x => x.w === target.w);
+      return { target, opts, ans };
+    }
+
+    function speakSpeedTarget() {
+      if (SPEED_EN.cur && SPEED_EN.cur.target) speakEn(SPEED_EN.cur.target.w, 0.88);
+    }
+
+    function renderSpeedEnSub() {
+      const s = SPEED_EN;
+      if (!s.running && !s.finished) {
+        return `
+          <section class="surface-card p-6 text-center space-y-4 max-w-xl mx-auto">
+            <div class="text-4xl">⚡</div>
+            <h3 class="text-lg font-bold">60秒 人教PEP全册词汇听音闪电战</h3>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">系统自动读出英文并显示词义提示，快速点击对应英文单词！练出期末听力 1 秒反应速度！历史最高：<strong class="math-num text-[var(--primary)]">${STATE.speedBest}</strong> 题。</p>
+            <button onclick="startSpeedEn()" class="btn-primary px-6 py-2.5 text-sm">🚀 开始 60 秒挑战</button>
+          </section>
+        `;
+      }
+      if (s.finished) {
+        const acc = s.total ? Math.round((s.score / s.total) * 100) : 0;
+        return `
+          <section class="surface-card p-6 text-center space-y-4 max-w-xl mx-auto view-enter">
+            <div class="text-4xl">${s.score >= 15 ? '🏆' : '🌟'}</div>
+            <h3 class="text-xl font-black">闪电战绩：<span class="text-[var(--primary)] math-num">${s.score}</span> 词全对（正确率 ${acc}%）</h3>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">历史最高纪录：<strong class="math-num">${STATE.speedBest}</strong> 词。</p>
+            <div class="flex justify-center gap-2">
+              <button onclick="startSpeedEn()" class="btn-primary px-5 py-2 text-sm">再来一轮</button>
+              <button onclick="setVocabSub('cards')" class="btn-secondary px-4 py-2 text-sm">回到词汇闪卡</button>
+            </div>
+          </section>
+        `;
+      }
+      const cur = s.cur;
+      return `
+        <section class="surface-card p-5 space-y-4 max-w-xl mx-auto">
+          <div class="flex items-center justify-between text-xs font-bold math-num">
+            <span class="px-2.5 py-1 rounded-lg border soft-warning">⏱️ 剩余 ${s.timeLeft}s</span>
+            <span class="px-2.5 py-1 rounded-lg border soft-success">已命中 ${s.score} 词</span>
+            <button onclick="stopSpeedEn();SPEED_EN.finished=true;renderApp();" class="btn-secondary px-2.5 py-1 text-xs">结束</button>
+          </div>
+          <div class="inset-panel p-5 text-center space-y-4">
+            <div class="text-4xl">${cur.target.emoji}</div>
+            <div class="text-lg font-black">${cur.target.zh} <button onclick="speakSpeedTarget()" class="btn-secondary px-2.5 py-1 text-xs ml-2">🔊 重听读音</button></div>
+            <div class="grid grid-cols-2 gap-3">
+              ${cur.opts.map((o, i) => `
+                <button onclick="answerSpeedEn(${i})" class="opt-btn p-4 text-center font-black text-base">${o.w}</button>
+              `).join('')}
+            </div>
+            ${s.lastFeedback ? `<div class="text-xs font-semibold text-[var(--muted-foreground)]">${s.lastFeedback}</div>` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    function resetVocabSpell() { VOCAB_SPELL_VAL = ''; VOCAB_SPELL_RES = null; }
+    function toggleVocabSpellMode() { VOCAB_SPELL_MODE = !VOCAB_SPELL_MODE; resetVocabSpell(); renderApp(); }
+    function checkVocabSpell() {
+      const pool = getVocabPool();
+      const item = pool[VOCAB_IDX] || VOCAB_DATA[0];
+      if (normalizeEn(VOCAB_SPELL_VAL) === normalizeEn(item.w)) {
+        VOCAB_SPELL_RES = 'ok';
+        STATE.vocabMastered[vocabKey(item)] = true;
+        saveState(); playTone('ok');
+      } else {
+        VOCAB_SPELL_RES = 'err';
+        playTone('err');
+      }
+      renderApp();
+    }
+    function setVocabSub(sub) { if (SPEED_EN.running && sub !== 'speed') stopSpeedEn(); VOCAB_SUB = sub; renderApp(); }
+    function setVocabUnit(u) { VOCAB_UNIT = u; VOCAB_IDX = 0; resetVocabSpell(); renderApp(); }
+    function markVocabDone(ok) {
+      const pool = getVocabPool();
+      const item = pool[VOCAB_IDX] || VOCAB_DATA[0];
+      if (ok) { STATE.vocabMastered[vocabKey(item)] = true; playTone('ok'); } else { delete STATE.vocabMastered[vocabKey(item)]; }
+      saveState(); stepVocab(1);
+    }
+    function stepVocab(d) {
+      const pool = getVocabPool();
+      VOCAB_IDX = (VOCAB_IDX + d + pool.length) % pool.length;
+      resetVocabSpell();
+      renderApp();
+    }
+    function stopSpeedEn() { if (SPEED_EN.timer) { clearInterval(SPEED_EN.timer); SPEED_EN.timer = null; } SPEED_EN.running = false; }
+    function startSpeedEn() {
+      stopSpeedEn();
+      const first = nextSpeedEnItem();
+      SPEED_EN = { running: true, finished: false, timeLeft: 60, score: 0, total: 0, cur: first, lastFeedback: '听读音、看中文，秒选英文！', timer: null };
+      speakEn(first.target.w, 0.9);
+      SPEED_EN.timer = setInterval(() => {
+        SPEED_EN.timeLeft--;
+        if (SPEED_EN.timeLeft <= 0) {
+          stopSpeedEn(); SPEED_EN.finished = true;
+          if (SPEED_EN.score > STATE.speedBest) { STATE.speedBest = SPEED_EN.score; saveState(); }
+          playTone('win');
+        }
+        renderApp();
+      }, 1000);
+      renderApp();
+    }
+    function answerSpeedEn(idx) {
+      if (!SPEED_EN.running) return;
+      const cur = SPEED_EN.cur;
+      SPEED_EN.total++;
+      if (idx === cur.ans) {
+        SPEED_EN.score++;
+        SPEED_EN.lastFeedback = `✅ Nice! ${cur.target.w} = ${cur.target.zh}`;
+        STATE.vocabMastered[vocabKey(cur.target)] = true;
+        playTone('ok');
+      } else {
+        SPEED_EN.lastFeedback = `❌ 记住：${cur.target.zh} 是 ${cur.target.w}！`;
+        playTone('err');
+      }
+      if (SPEED_EN.score > STATE.speedBest) STATE.speedBest = SPEED_EN.score;
+      saveState();
+      SPEED_EN.cur = nextSpeedEnItem();
+      speakEn(SPEED_EN.cur.target.w, 0.9);
+      renderApp();
+    }
+
+    // =========================================================================
+    // 11. TAB 4: ⚔️ 三阶闯关题库 (含交互式连词成句 Word-Tile Scramble + 听力按钮)
+    // =========================================================================
+    function getFilteredPracticePool() {
+      return STATIC_QUESTIONS.filter(q =>
+        (PRAC_UNIT === 'all' || q.unit === PRAC_UNIT) &&
+        (PRAC_LEVEL === 0 || q.level === PRAC_LEVEL)
+      );
+    }
+
+    function pickNextPracticeQuestion(forceDynamic = false) {
+      PRAC_SELECTED = null; PRAC_SCRAMBLE_IDXS = []; PRAC_SHOW_HINT = false; PRAC_SUBMITTED = false; PRAC_IS_CORRECT = false;
+      if (forceDynamic) {
+        PRAC_CUR_Q = generateDynamicEnQuestion(PRAC_UNIT);
+        return;
+      }
+      const pool = getFilteredPracticePool();
+      if (!pool.length) { PRAC_CUR_Q = STATIC_QUESTIONS[0]; return; }
+      const unseen = pool.filter(q => STATE.questionStatus[q.id] !== 'mastered' && (!PRAC_CUR_Q || q.id !== PRAC_CUR_Q.id));
+      const src = unseen.length ? unseen : pool.filter(q => !PRAC_CUR_Q || q.id !== PRAC_CUR_Q.id);
+      PRAC_CUR_Q = (src.length ? src : pool)[randInt(0, (src.length ? src : pool).length - 1)];
+    }
+
+    function setPracticeFilter(unit, lvl) {
+      if (unit !== null) PRAC_UNIT = unit;
+      if (lvl !== null) PRAC_LEVEL = lvl;
+      pickNextPracticeQuestion();
+      renderApp();
+    }
+
+    function renderPracticeView() {
+      if (!PRAC_CUR_Q) pickNextPracticeQuestion();
+      const q = PRAC_CUR_Q;
+      const pool = getFilteredPracticePool();
+      const masteredInPool = pool.filter(x => STATE.questionStatus[x.id] === 'mastered').length;
+      const uInfo = UNIT_MAP[q.unit];
+      const lvlLabel = q.level === 1 ? 'Lv.1 固本稳分' : q.level === 2 ? 'Lv.2 高频排雷' : 'Lv.3 清北拔高';
+      const lvlCls = q.level === 1 ? 'soft-success' : q.level === 2 ? 'soft-warning' : 'soft-error';
+
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="setPracticeFilter('all', null)" class="nav-tab px-2.5 py-1 text-xs ${PRAC_UNIT === 'all' ? 'active' : ''}">全册综合 (${STATIC_QUESTIONS.length}题)</button>
+                ${UNITS.map(u => `<button onclick="setPracticeFilter('${u.id}', null)" class="nav-tab px-2.5 py-1 text-xs ${PRAC_UNIT === u.id ? 'active' : ''}">${u.short}</button>`).join('')}
+              </div>
+              <div class="flex items-center gap-1.5">
+                ${[0, 1, 2, 3].map(lv => `
+                  <button onclick="setPracticeFilter(null, ${lv})" class="px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer ${PRAC_LEVEL === lv ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent' : 'bg-[var(--content)] border-[var(--border)] text-[var(--muted-foreground)]'}">
+                    ${lv === 0 ? '全部难度' : lv === 1 ? 'Lv.1固本' : lv === 2 ? 'Lv.2排雷' : 'Lv.3拔高'}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+              <span>当前筛选已掌握：<strong class="math-num text-[var(--foreground)]">${masteredInPool} / ${pool.length}</strong> 题</span>
+              <button onclick="pickNextPracticeQuestion(true);renderApp();" class="btn-secondary px-2.5 py-1 text-xs">🎧 随机生成听音辨词变式题</button>
+            </div>
+          </section>
+
+          <section class="surface-card p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${uInfo.code}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${lvlCls}">${lvlLabel}</span>
+                <span class="text-xs text-[var(--muted-foreground)] font-semibold">${q.tag}</span>
+              </div>
+              <button onclick="PRAC_SHOW_HINT=!PRAC_SHOW_HINT;renderApp();" class="btn-secondary px-3 py-1 text-xs">
+                💡 ${PRAC_SHOW_HINT ? '隐藏思路提示' : '名师思路提示（不泄答案）'}
+              </button>
+            </div>
+
+            ${q.audioText ? `
+              <div class="flex flex-wrap gap-2">
+                <button onclick="speakQuestionAudio('${q.id}', 0.9)" class="btn-primary px-4 py-2 text-xs sm:text-sm">🔊 播放英文听力原音</button>
+                <button onclick="speakQuestionAudio('${q.id}', 0.68)" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">🐢 慢速再听一遍</button>
+              </div>
+            ` : ''}
+
+            <div class="text-base sm:text-lg font-bold leading-relaxed">${q.prompt}</div>
+
+            ${PRAC_SHOW_HINT ? `
+              <div class="p-3 rounded-xl border soft-warning text-xs sm:text-sm view-enter">
+                <strong>🧭 启发提示：</strong>${q.hint}
+              </div>
+            ` : ''}
+
+            ${q.type === 'choice' ? `
+              <div class="grid grid-cols-1 gap-2.5">
+                ${q.options.map((opt, idx) => {
+                  const letter = String.fromCharCode(65 + idx);
+                  let cls = '';
+                  if (PRAC_SUBMITTED) {
+                    if (idx === q.answer) cls = 'correct';
+                    else if (idx === PRAC_SELECTED) cls = 'wrong';
+                  } else if (idx === PRAC_SELECTED) {
+                    cls = 'selected';
+                  }
+                  return `
+                    <button ${PRAC_SUBMITTED ? 'disabled' : ''} onclick="PRAC_SELECTED=${idx};renderApp();" class="opt-btn p-3.5 text-sm font-medium flex items-start gap-2.5 ${cls}">
+                      <span class="w-6 h-6 rounded-full border border-[var(--border)] flex items-center justify-center text-xs font-bold shrink-0 bg-[var(--card)]">${letter}</span>
+                      <span>${opt}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            ` : `
+              <!-- Interactive Word-Tile Scramble -->
+              <div class="space-y-3">
+                <div class="inset-panel p-4 min-h-[60px] flex flex-wrap items-center gap-2">
+                  ${PRAC_SCRAMBLE_IDXS.length === 0
+                    ? `<span class="text-xs text-[var(--muted-foreground)]">👇 点击下方单词卡片，按顺序拼成完整英文句子（点击已选词卡可撤销）：</span>`
+                    : PRAC_SCRAMBLE_IDXS.map((ti, pos) => `
+                        <button ${PRAC_SUBMITTED ? 'disabled' : ''} onclick="removePracScramble(${pos})" class="word-tile picked">${q.tiles[ti]}</button>
+                      `).join('')
+                  }
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  ${q.tiles.map((t, ti) => {
+                    const used = PRAC_SCRAMBLE_IDXS.includes(ti);
+                    return `<button ${PRAC_SUBMITTED || used ? 'disabled' : ''} onclick="addPracScramble(${ti})" class="word-tile ${used ? 'used' : ''}">${t}</button>`;
+                  }).join('')}
+                  ${!PRAC_SUBMITTED && PRAC_SCRAMBLE_IDXS.length ? `<button onclick="PRAC_SCRAMBLE_IDXS=[];renderApp();" class="btn-secondary px-3 py-1.5 text-xs">🔄 重排</button>` : ''}
+                </div>
+              </div>
+            `}
+
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              ${!PRAC_SUBMITTED ? `
+                <button onclick="submitPracticeAnswer()" class="btn-primary px-5 py-2.5 text-sm">提交答案</button>
+                <button onclick="pickNextPracticeQuestion();renderApp();" class="btn-secondary px-4 py-2.5 text-sm">换一题</button>
+              ` : `
+                <button onclick="pickNextPracticeQuestion();renderApp();" class="btn-primary px-5 py-2.5 text-sm">下一题 →</button>
+              `}
+            </div>
+
+            ${PRAC_SUBMITTED ? renderTeacherBreakdown(q, PRAC_IS_CORRECT) : ''}
+          </section>
+        </div>
+      `;
+    }
+
+    function speakQuestionAudio(qid, rate) {
+      const q = (PRAC_CUR_Q && PRAC_CUR_Q.id === qid) ? PRAC_CUR_Q : getQuestionById(qid);
+      if (q && q.audioText) speakEn(q.audioText, rate);
+    }
+    function addPracScramble(ti) { if (!PRAC_SCRAMBLE_IDXS.includes(ti)) { PRAC_SCRAMBLE_IDXS.push(ti); playTone('ok'); renderApp(); } }
+    function removePracScramble(pos) { PRAC_SCRAMBLE_IDXS.splice(pos, 1); renderApp(); }
+
+    function renderTeacherBreakdown(q, isCorrect) {
+      const correctDisplay = q.type === 'choice'
+        ? `${String.fromCharCode(65 + q.answer)}. ${q.options[q.answer]}`
+        : q.answer;
+      return `
+        <div class="inset-panel p-4 space-y-3 view-enter border-2" style="border-color:${isCorrect ? 'var(--success)' : 'var(--error)'};">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="text-sm font-black ${isCorrect ? 'text-[var(--success)]' : 'text-[var(--error)]'}">
+              ${isCorrect ? '🎉 Excellent! 回答正确，掌握度已提升！' : '❌ 差一点点！已自动收入【错题歼灭本】'}
+            </div>
+            <span class="px-2.5 py-0.5 rounded-lg text-xs font-bold border soft-success">标准答案：${correctDisplay}</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--card-border)] space-y-1">
+              <div class="font-bold text-[var(--primary)]">🎯 考点精析与步骤</div>
+              <div class="text-[var(--muted-foreground)]">${q.tip}</div>
+              ${q.steps.map(s => `<div>${s}</div>`).join('')}
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--card-border)] space-y-1.5">
+              <div><strong class="text-[var(--error)]">⚠️ 高频易错坑：</strong>${q.trap}</div>
+              <div class="p-2 rounded-md soft-primary font-bold">🎵 考场速记口诀：${q.chant}</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function submitPracticeAnswer() {
+      const q = PRAC_CUR_Q;
+      if (!q || PRAC_SUBMITTED) return;
+      let userVal, myText;
+      if (q.type === 'choice') {
+        if (PRAC_SELECTED === null) { showToast('请先选择一个选项哦！'); return; }
+        userVal = PRAC_SELECTED;
+        myText = q.options[PRAC_SELECTED];
+      } else {
+        if (PRAC_SCRAMBLE_IDXS.length < q.tiles.length) { showToast('请把所有单词卡片都点选排完哦！'); return; }
+        userVal = PRAC_SCRAMBLE_IDXS.map(i => q.tiles[i]).join(' ');
+        myText = userVal;
+      }
+      PRAC_IS_CORRECT = checkQuestionAnswer(q, userVal);
+      PRAC_SUBMITTED = true;
+      recordOutcome(q, PRAC_IS_CORRECT, myText);
+      if (PRAC_IS_CORRECT) {
+        playTone('ok');
+        if (q.type === 'scramble') speakEn(q.answer, 0.9);
+        if (STATE.streak > 0 && STATE.streak % 5 === 0) { fireConfetti(); showToast(`🔥 连续答对 ${STATE.streak} 题！Awesome!`); }
+      } else {
+        playTone('err');
+      }
+      renderApp();
+    }
+
+    // =========================================================================
+    // 12. TAB 5: 📝 100分英语仿真考场 (支持选择 + 听力原音 + 交互连词成句!)
+    // =========================================================================
+    function stopExamTimer() { if (EXAM_STATE.timer) { clearInterval(EXAM_STATE.timer); EXAM_STATE.timer = null; } }
+
+    function buildAdaptivePaperItems() {
+      const missedIds = Object.keys(STATE.mistakes);
+      const sortedUnits = [...UNITS].sort((a, b) => getUnitStats(a.id).pct - getUnitStats(b.id).pct).map(u => u.id);
+      const picked = [];
+      const seen = new Set();
+      const pushId = (id) => { if (!seen.has(id) && QUESTION_MAP[id]) { seen.add(id); picked.push(id); } };
+
+      missedIds.forEach(pushId);
+      for (const uId of sortedUnits) {
+        STATIC_QUESTIONS.filter(q => q.unit === uId && q.level <= 2).forEach(q => {
+          if (picked.length < 20) pushId(q.id);
+        });
+      }
+      STATIC_QUESTIONS.forEach(q => { if (picked.length < 20) pushId(q.id); });
+      const main = picked.slice(0, 20).map(id => ({ id, pts: 5, isBonus: false }));
+      const bonus = STATIC_QUESTIONS.filter(q => q.level === 3 && !seen.has(q.id)).slice(0, 2).map(q => ({ id: q.id, pts: 5, isBonus: true }));
+      return [...main, ...bonus];
+    }
+
+    function startDiagnosticExam() { switchTab('exam'); startExam('diag'); }
+
+    function startExam(typeId) {
+      stopExamTimer();
+      let title = '', duration = 1800, items = [];
+      if (typeId === 'paperC') {
+        title = '智能靶向弱项卷（千人千面 · 100+10）';
+        duration = 1800;
+        items = buildAdaptivePaperItems();
+      } else {
+        const bp = EXAM_BLUEPRINTS[typeId];
+        if (!bp) return;
+        title = bp.title;
+        duration = bp.durationSec;
+        items = [
+          ...bp.main.map(x => ({ id: x.id, pts: x.pts, isBonus: false })),
+          ...bp.bonus.map(x => ({ id: x.id, pts: x.pts, isBonus: true }))
+        ];
+      }
+      EXAM_STATE = {
+        active: true, finished: false, blueprintId: typeId, title,
+        items, answers: {}, scrambleMap: {}, timeLeft: duration, timer: null, submitArmed: false, report: null
+      };
+      EXAM_STATE.timer = setInterval(() => {
+        EXAM_STATE.timeLeft--;
+        const tEl = document.getElementById('exam-timer-txt');
+        if (tEl) tEl.textContent = formatSec(EXAM_STATE.timeLeft);
+        if (EXAM_STATE.timeLeft <= 0) finishExam();
+      }, 1000);
+      renderApp();
+    }
+
+    function formatSec(sec) {
+      const s = Math.max(0, sec);
+      return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+    }
+
+    function setExamChoice(qid, oi) {
+      EXAM_STATE.answers[qid] = oi;
+      EXAM_STATE.submitArmed = false;
+      renderApp();
+    }
+
+    function addExamScramble(qid, ti) {
+      const q = getQuestionById(qid);
+      if (!q) return;
+      if (!EXAM_STATE.scrambleMap[qid]) EXAM_STATE.scrambleMap[qid] = [];
+      if (!EXAM_STATE.scrambleMap[qid].includes(ti)) {
+        EXAM_STATE.scrambleMap[qid].push(ti);
+        EXAM_STATE.answers[qid] = EXAM_STATE.scrambleMap[qid].map(i => q.tiles[i]).join(' ');
+        EXAM_STATE.submitArmed = false;
+        playTone('ok');
+        renderApp();
+      }
+    }
+
+    function removeExamScramble(qid, pos) {
+      const q = getQuestionById(qid);
+      if (!q || !EXAM_STATE.scrambleMap[qid]) return;
+      EXAM_STATE.scrambleMap[qid].splice(pos, 1);
+      EXAM_STATE.answers[qid] = EXAM_STATE.scrambleMap[qid].map(i => q.tiles[i]).join(' ');
+      if (!EXAM_STATE.answers[qid]) delete EXAM_STATE.answers[qid];
+      renderApp();
+    }
+
+    function resetExamScramble(qid) {
+      EXAM_STATE.scrambleMap[qid] = [];
+      delete EXAM_STATE.answers[qid];
+      renderApp();
+    }
+
+    function armSubmitExam() {
+      const answeredCount = EXAM_STATE.items.filter(it => {
+        const v = EXAM_STATE.answers[it.id];
+        return v !== undefined && v !== null && String(v).trim() !== '';
+      }).length;
+      if (answeredCount < EXAM_STATE.items.length && !EXAM_STATE.submitArmed) {
+        EXAM_STATE.submitArmed = true;
+        renderApp();
+        return;
+      }
+      finishExam();
+    }
+
+    function finishExam() {
+      stopExamTimer();
+      let mainScore = 0, bonusScore = 0, correctCount = 0;
+      const details = EXAM_STATE.items.map(it => {
+        const q = getQuestionById(it.id);
+        const rawAns = EXAM_STATE.answers[it.id];
+        const hasAns = rawAns !== undefined && rawAns !== null && String(rawAns).trim() !== '';
+        const ok = hasAns ? checkQuestionAnswer(q, rawAns) : false;
+        const myText = !hasAns ? '（未作答）' : q.type === 'choice' ? q.options[Number(rawAns)] : String(rawAns).trim();
+        if (ok) {
+          correctCount++;
+          if (it.isBonus) bonusScore += it.pts; else mainScore += it.pts;
+        }
+        recordOutcome(q, ok, myText);
+        return { it, q, ok, myText };
+      });
+      STATE.examsHistory.unshift({ type: EXAM_STATE.blueprintId, title: EXAM_STATE.title, mainScore, bonusScore, ts: Date.now() });
+      if (STATE.examsHistory.length > 10) STATE.examsHistory.pop();
+      saveState();
+      EXAM_STATE.active = false;
+      EXAM_STATE.finished = true;
+      EXAM_STATE.report = { mainScore, bonusScore, correctCount, total: EXAM_STATE.items.length, details };
+      if (mainScore >= 90) { playTone('win'); fireConfetti(); } else { playTone('ok'); }
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderExamView() {
+      if (EXAM_STATE.active) return renderExamActive();
+      if (EXAM_STATE.finished && EXAM_STATE.report) return renderExamReport();
+      const cards = [
+        EXAM_BLUEPRINTS.diag,
+        EXAM_BLUEPRINTS.paperA,
+        EXAM_BLUEPRINTS.paperB,
+        {
+          id: 'paperC', title: '智能靶向弱项卷 · 千人千面', badge: '🎯 精准提分', durationSec: 1800,
+          desc: '自动抓取错题本与最弱单元组卷（100分主卷 + 10分清北附加题），哪里薄弱打哪里！'
+        }
+      ];
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 sm:p-5 space-y-1">
+            <h2 class="text-base sm:text-lg font-bold">📝 100分英语仿真考场（含听力原音 + 交互连词成句 + 交卷即出诊断）</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">全面覆盖 2024/2026 新版 PEP 三上期末真卷所有题型，错题自动收入歼灭本！</p>
+          </section>
+
+          <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${cards.map(c => `
+              <div class="surface-card p-5 flex flex-col justify-between gap-3">
+                <div class="space-y-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${c.badge}</span>
+                    <span class="text-xs font-semibold text-[var(--muted-foreground)] math-num">⏱️ ${Math.round(c.durationSec / 60)} 分钟</span>
+                  </div>
+                  <h3 class="text-base font-bold">${c.title}</h3>
+                  <p class="text-xs text-[var(--muted-foreground)]">${c.desc}</p>
+                </div>
+                <button onclick="startExam('${c.id}')" class="btn-primary w-full py-2.5 text-sm">开始计时作答</button>
+              </div>
+            `).join('')}
+          </section>
+
+          ${STATE.examsHistory.length ? `
+            <section class="surface-card p-4 space-y-2.5">
+              <h3 class="text-sm font-bold">📈 历次英语模考战绩</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                ${STATE.examsHistory.slice(0, 6).map(h => `
+                  <div class="inset-panel p-3 flex items-center justify-between text-xs">
+                    <div class="min-w-0 pr-2">
+                      <div class="font-bold truncate">${h.title}</div>
+                      <div class="text-[var(--muted-foreground)]">${new Date(h.ts).toLocaleDateString()}</div>
+                    </div>
+                    <div class="text-right shrink-0 math-num font-black text-base text-[var(--primary)]">
+                      ${h.mainScore}${h.bonusScore ? `<span class="text-xs text-[var(--warning)]">+${h.bonusScore}</span>` : ''}分
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </section>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function renderExamActive() {
+      const answeredCount = EXAM_STATE.items.filter(it => {
+        const v = EXAM_STATE.answers[it.id];
+        return v !== undefined && v !== null && String(v).trim() !== '';
+      }).length;
+      return `
+        <div class="view-enter space-y-4">
+          <div class="surface-card p-3.5 sticky top-[108px] z-20 flex flex-wrap items-center justify-between gap-2">
+            <div class="font-bold text-sm truncate">${EXAM_STATE.title}</div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-lg border soft-primary text-xs font-bold math-num">已答 ${answeredCount}/${EXAM_STATE.items.length}</span>
+              <span class="px-2.5 py-1 rounded-lg border soft-warning text-xs font-bold math-num">⏱️ <span id="exam-timer-txt">${formatSec(EXAM_STATE.timeLeft)}</span></span>
+              ${EXAM_STATE.submitArmed ? `
+                <button onclick="finishExam()" class="btn-danger-confirm px-3 py-1.5 text-xs">还有未答题目，确认交卷</button>
+                <button onclick="EXAM_STATE.submitArmed=false;renderApp();" class="btn-secondary px-2.5 py-1.5 text-xs">继续检查</button>
+              ` : `
+                <button onclick="armSubmitExam()" class="btn-primary px-4 py-1.5 text-xs">交卷评分</button>
+              `}
+            </div>
+          </div>
+
+          <div class="space-y-3.5">
+            ${EXAM_STATE.items.map((it, idx) => {
+              const q = getQuestionById(it.id);
+              const val = EXAM_STATE.answers[it.id];
+              const scIdxs = EXAM_STATE.scrambleMap[it.id] || [];
+              return `
+                <div class="surface-card p-4 sm:p-5 space-y-3">
+                  <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <div class="flex items-center gap-2">
+                      <span class="px-2 py-0.5 rounded-md text-xs font-bold math-num ${it.isBonus ? 'soft-warning border' : 'soft-primary border'}">
+                        ${it.isBonus ? `附加题 +${it.pts}分` : `第 ${idx + 1} 题 · ${it.pts}分`}
+                      </span>
+                      <span class="text-xs text-[var(--muted-foreground)]">${UNIT_MAP[q.unit].code} · ${q.tag}</span>
+                    </div>
+                    ${q.audioText ? `<button onclick="speakQuestionAudio('${it.id}', 0.88)" class="btn-secondary px-2.5 py-1 text-xs">🔊 播放听力</button>` : ''}
+                  </div>
+                  <div class="text-sm sm:text-base font-bold leading-relaxed">${q.prompt}</div>
+                  ${q.type === 'choice' ? `
+                    <div class="grid grid-cols-1 gap-2">
+                      ${q.options.map((opt, oi) => `
+                        <button onclick="setExamChoice('${it.id}', ${oi})" class="opt-btn p-3 text-xs sm:text-sm flex items-start gap-2 ${Number(val) === oi && val !== undefined ? 'selected' : ''}">
+                          <span class="font-bold">${String.fromCharCode(65 + oi)}.</span>
+                          <span>${opt}</span>
+                        </button>
+                      `).join('')}
+                    </div>
+                  ` : `
+                    <div class="space-y-2.5">
+                      <div class="inset-panel p-3 min-h-[48px] flex flex-wrap items-center gap-1.5">
+                        ${scIdxs.length === 0
+                          ? `<span class="text-xs text-[var(--muted-foreground)]">点击下方单词卡按顺序组成句子：</span>`
+                          : scIdxs.map((ti, pos) => `<button onclick="removeExamScramble('${it.id}', ${pos})" class="word-tile picked">${q.tiles[ti]}</button>`).join('')
+                        }
+                      </div>
+                      <div class="flex flex-wrap gap-1.5">
+                        ${q.tiles.map((t, ti) => {
+                          const used = scIdxs.includes(ti);
+                          return `<button ${used ? 'disabled' : ''} onclick="addExamScramble('${it.id}', ${ti})" class="word-tile ${used ? 'used' : ''}">${t}</button>`;
+                        }).join('')}
+                        ${scIdxs.length ? `<button onclick="resetExamScramble('${it.id}')" class="btn-secondary px-2.5 py-1 text-xs">🔄 重排</button>` : ''}
+                      </div>
+                    </div>
+                  `}
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <div class="flex justify-center pb-6">
+            ${EXAM_STATE.submitArmed ? `
+              <div class="flex gap-2">
+                <button onclick="finishExam()" class="btn-danger-confirm px-6 py-2.5 text-sm">确认现在交卷并评分</button>
+                <button onclick="EXAM_STATE.submitArmed=false;renderApp();" class="btn-secondary px-4 py-2.5 text-sm">回去补答</button>
+              </div>
+            ` : `
+              <button onclick="armSubmitExam()" class="btn-primary px-8 py-3 text-sm">✅ 全部检查完毕，交卷评分</button>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderExamReport() {
+      const r = EXAM_STATE.report;
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-6 text-center space-y-3">
+            <div class="inline-block px-4 py-1 rounded-full border-2 text-xs font-black stamp-anim ${r.mainScore >= 95 ? 'soft-success' : r.mainScore >= 85 ? 'soft-primary' : 'soft-warning'}">
+              ${r.mainScore >= 95 ? '🏆 状元满分线 · Excellent!' : r.mainScore >= 85 ? '🌟 Great Job · 稳冲100' : '🚀 精准查漏 · 立刻涨分'}
+            </div>
+            <h2 class="text-lg font-bold">${EXAM_STATE.title} · 成绩单</h2>
+            <div class="text-5xl font-black math-num text-[var(--primary)]">
+              ${r.mainScore}<span class="text-xl text-[var(--muted-foreground)]"> / 100分</span>
+              ${r.bonusScore ? `<span class="text-2xl text-[var(--warning)] ml-2">+ ${r.bonusScore} 附加分</span>` : ''}
+            </div>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+              共答对 <strong class="math-num text-[var(--foreground)]">${r.correctCount} / ${r.total}</strong> 题，错题已全部自动收入【错题歼灭本】！
+            </p>
+            <div class="flex flex-wrap justify-center gap-2 pt-2">
+              <button onclick="EXAM_STATE.finished=false;renderApp();" class="btn-secondary px-4 py-2 text-xs sm:text-sm">返回考场大厅</button>
+              <button onclick="switchTab('mistakes')" class="btn-primary px-4 py-2 text-xs sm:text-sm">📕 立刻去歼灭错题涨分</button>
+              <button onclick="switchTab('dashboard')" class="btn-secondary px-4 py-2 text-xs sm:text-sm">🎯 查看最新雷达图</button>
+            </div>
+          </section>
+
+          <section class="space-y-3">
+            <h3 class="text-sm sm:text-base font-bold">📋 逐题名师批阅与口诀</h3>
+            ${r.details.map((d, i) => `
+              <div class="surface-card p-4 space-y-2 border-l-4" style="border-left-color:${d.ok ? 'var(--success)' : 'var(--error)'};">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span class="font-bold">${d.it.isBonus ? '附加题' : `第 ${i + 1} 题`}（${UNIT_MAP[d.q.unit].code} · ${d.it.pts}分）</span>
+                  <span class="font-bold ${d.ok ? 'text-[var(--success)]' : 'text-[var(--error)]'}">${d.ok ? '✅ 正确' : `❌ 错误 · 你的答案：${d.myText}`}</span>
+                </div>
+                <div class="text-sm font-semibold">${d.q.prompt}</div>
+                <div class="text-xs text-[var(--muted-foreground)]">
+                  <strong class="text-[var(--success)]">标答：</strong>${d.q.type === 'choice' ? `${String.fromCharCode(65 + d.q.answer)}. ${d.q.options[d.q.answer]}` : d.q.answer} ｜
+                  <strong class="text-[var(--primary)]">口诀：</strong>${d.q.chant}
+                </div>
+              </div>
+            `).join('')}
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 13. TAB 6: 📕 错题歼灭本 (原题重做 · 消错即刻涨分)
+    // =========================================================================
+    function renderMistakesView() {
+      const list = Object.values(STATE.mistakes)
+        .map(m => ({ meta: m, q: getQuestionById(m.id) }))
+        .filter(x => !!x.q)
+        .sort((a, b) => b.meta.lastWrong - a.meta.lastWrong);
+
+      if (!list.length) {
+        return `
+          <div class="view-enter surface-card p-8 text-center space-y-3 max-w-xl mx-auto">
+            <div class="text-5xl">🎉</div>
+            <h2 class="text-xl font-black">Awesome! 英语错题本已全部清零！</h2>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">错题清零就是期末满分的底气！快去挑战名校提优B卷吧！</p>
+            <div class="flex justify-center gap-2 pt-2">
+              <button onclick="switchTab('exam')" class="btn-primary px-5 py-2 text-sm">📝 挑战名校提优B卷</button>
+              <button onclick="switchTab('practice')" class="btn-secondary px-4 py-2 text-sm">⚔️ 继续三阶闯关</button>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">📕 英语错题歼灭本（共 <span class="math-num text-[var(--error)]">${list.length}</span> 道待清零 · 消错即涨分！）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">点击“原题重做”，答对即刻移出错题本并拉升对应单元掌握度与预估总分！</p>
+            </div>
+            <button onclick="window.print()" class="btn-secondary px-3.5 py-2 text-xs no-print">🖨️ 打印英语错题单</button>
+          </section>
+
+          <div class="space-y-3">
+            ${list.map(({ meta, q }) => {
+              const isRedoing = MISTAKE_REDO_ID === q.id;
+              return `
+                <div class="surface-card p-4 sm:p-5 space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-primary">${UNIT_MAP[q.unit].code}</span>
+                      <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-error math-num">错 ${meta.count} 次</span>
+                      <span class="text-xs text-[var(--muted-foreground)]">${q.tag}</span>
+                    </div>
+                    <button onclick="toggleMistakeRedo('${q.id}')" class="btn-primary px-3 py-1.5 text-xs no-print">
+                      ${isRedoing ? '收起作答' : '⚔️ 原题重做歼灭'}
+                    </button>
+                  </div>
+                  ${q.audioText ? `<button onclick="speakQuestionAudio('${q.id}', 0.88)" class="btn-secondary px-2.5 py-1 text-xs no-print">🔊 播放听力</button>` : ''}
+                  <div class="text-sm sm:text-base font-bold">${q.prompt}</div>
+
+                  ${isRedoing ? `
+                    <div class="inset-panel p-4 space-y-3 view-enter no-print">
+                      ${q.type === 'choice' ? `
+                        <div class="grid grid-cols-1 gap-2">
+                          ${q.options.map((opt, oi) => `
+                            <button onclick="submitMistakeRedo('${q.id}', ${oi})" class="opt-btn p-3 text-xs sm:text-sm text-left">
+                              <strong>${String.fromCharCode(65 + oi)}.</strong> ${opt}
+                            </button>
+                          `).join('')}
+                        </div>
+                      ` : `
+                        <div class="space-y-2.5">
+                          <div class="p-3 rounded-xl bg-[var(--card)] border border-[var(--border)] min-h-[44px] flex flex-wrap gap-1.5">
+                            ${MISTAKE_SCRAMBLE_IDXS.length === 0
+                              ? `<span class="text-xs text-[var(--muted-foreground)]">点下方单词卡重新排成正确句子：</span>`
+                              : MISTAKE_SCRAMBLE_IDXS.map((ti, pos) => `<button onclick="MISTAKE_SCRAMBLE_IDXS.splice(${pos},1);renderApp();" class="word-tile picked">${q.tiles[ti]}</button>`).join('')
+                            }
+                          </div>
+                          <div class="flex flex-wrap gap-1.5">
+                            ${q.tiles.map((t, ti) => {
+                              const used = MISTAKE_SCRAMBLE_IDXS.includes(ti);
+                              return `<button ${used ? 'disabled' : ''} onclick="MISTAKE_SCRAMBLE_IDXS.push(${ti});renderApp();" class="word-tile ${used ? 'used' : ''}">${t}</button>`;
+                            }).join('')}
+                          </div>
+                          <button onclick="submitMistakeScramble('${q.id}')" class="btn-primary px-4 py-1.5 text-xs">提交歼灭</button>
+                        </div>
+                      `}
+                      ${MISTAKE_REDO_ERR ? `<div class="text-xs font-bold text-[var(--error)]">💡 再看一遍口诀：${q.chant}</div>` : ''}
+                    </div>
+                  ` : `
+                    <div class="text-xs text-[var(--muted-foreground)] space-y-1">
+                      <div>上次误答：${meta.myAns || '未填'} ｜ <strong class="text-[var(--error)]">避坑：</strong>${q.trap}</div>
+                      <div class="text-[var(--primary)] font-semibold">🎵 口诀：${q.chant}</div>
+                    </div>
+                  `}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleMistakeRedo(qid) {
+      MISTAKE_REDO_ID = MISTAKE_REDO_ID === qid ? null : qid;
+      MISTAKE_SCRAMBLE_IDXS = []; MISTAKE_REDO_ERR = false;
+      renderApp();
+    }
+
+    function submitMistakeScramble(qid) {
+      const q = getQuestionById(qid);
+      if (!q) return;
+      const str = MISTAKE_SCRAMBLE_IDXS.map(i => q.tiles[i]).join(' ');
+      submitMistakeRedo(qid, str);
+    }
+
+    function submitMistakeRedo(qid, val) {
+      const q = getQuestionById(qid);
+      if (!q) return;
+      const before = getEstimatedScore();
+      if (checkQuestionAnswer(q, val)) {
+        delete STATE.mistakes[qid];
+        STATE.questionStatus[qid] = 'mastered';
+        STATE.streak++;
+        if (STATE.streak > STATE.bestStreak) STATE.bestStreak = STATE.streak;
+        saveState();
+        const after = getEstimatedScore();
+        const delta = after - before;
+        MISTAKE_REDO_ID = null; MISTAKE_SCRAMBLE_IDXS = []; MISTAKE_REDO_ERR = false;
+        playTone('win');
+        showToast(delta > 0 ? `🎉 错题已歼灭！预估分立刻上涨 +${delta} 分！` : '🎉 错题已彻底歼灭！离满分又近一步！');
+        if (Object.keys(STATE.mistakes).length === 0) fireConfetti();
+      } else {
+        MISTAKE_REDO_ERR = true;
+        playTone('err');
+      }
+      renderApp();
+    }
+
+    // =========================================================================
+    // 14. TAB 7: 📖 考前必背口诀卡 & 26字母四线格速查总表 (一键打印!)
+    // =========================================================================
+    const DIALOGUE_PAIRS = [
+      { u: 'U1', q: 'Hello! I\'m Mike Black. / Nice to meet you.', a: 'Hi! My name is Wu Binbin. / Nice to meet you too.' },
+      { u: 'U1', q: 'Oh no! (忘带物品/分享)', a: 'It\'s OK. We can share. → Thank you!' },
+      { u: 'U2', q: 'Is this your sister? / Is that your brother?', a: 'Yes, it is. / No, it isn\'t. It\'s my cousin.' },
+      { u: 'U3', q: 'Do you have a pet? / What\'s this(that)?', a: 'Yes, I do. (No, I don\'t.) / It\'s a fox (an elephant).' },
+      { u: 'U4', q: 'Do you like apples? / How can we help?', a: 'Yes, I do. / We can water the flowers and plant new trees.' },
+      { u: 'U5', q: 'What colour is it? / What colours do you like?', a: 'It\'s orange (green/purple). / I like red and pink.' },
+      { u: 'U6', q: 'How old are you? / How many apples?', a: 'I\'m five years old. (Me too!) / Two.' },
+      { u: 'U6', q: 'That\'s ten yuan, please. / Happy birthday!', a: 'Here you are. / Thank you!' }
+    ];
+
+    function renderGuideView() {
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">📖 考前 10 分钟必背口诀总表（进考场前必看一页纸）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">涵盖 26 字母占格铁律 + 5 大元音 + 6 单元黄金问答对 + 5 大语法口诀。</p>
+            </div>
+            <button onclick="window.print()" class="btn-primary px-4 py-2 text-xs no-print">🖨️ 打印考前秘籍一页纸</button>
+          </section>
+
+          <!-- 26 Letters Occupancy Summary -->
+          <section class="surface-card p-5 space-y-3">
+            <h3 class="font-bold text-sm sm:text-base">✍️ 26 个英文字母「四线三格」终极占格规律（零丢分秘诀）</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+              <div class="inset-panel p-3.5 space-y-1">
+                <div class="font-black text-[var(--primary)]">① 所有大写字母 (26个)</div>
+                <div class="text-base font-black">A – Z</div>
+                <div class="text-[var(--muted-foreground)]">100% 全部稳占<strong>上、中两格</strong>，下格永远空！</div>
+              </div>
+              <div class="inset-panel p-3.5 space-y-1">
+                <div class="font-black text-[var(--success)]">② 小写只占中格 (13个)</div>
+                <div class="text-sm font-black tracking-wide">a c e m n o r s u v w x z</div>
+                <div class="text-[var(--muted-foreground)]">占满中间一格，上下都不出头！</div>
+              </div>
+              <div class="inset-panel p-3.5 space-y-1">
+                <div class="font-black text-[var(--warning)]">③ 小写占上中 / 中下</div>
+                <div class="text-sm font-bold">上中(7个): <strong>b d h i k l t</strong></div>
+                <div class="text-sm font-bold">中下(4个): <strong>g p q y</strong></div>
+              </div>
+              <div class="inset-panel p-3.5 space-y-1 border-2" style="border-color:color-mix(in srgb, var(--error) 45%, var(--border));">
+                <div class="font-black text-[var(--error)]">④ 小写占全三格 (仅2个!)</div>
+                <div class="text-xl font-black text-[var(--error)]">f , j</div>
+                <div class="text-[var(--muted-foreground)]">5大元音字母：<strong>Aa, Ee, Ii, Oo, Uu</strong>！</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Golden Dialogue Pairs -->
+          <section class="surface-card p-5 space-y-3">
+            <h3 class="font-bold text-sm sm:text-base">💬 全册 6 单元期末必考“问句 → 答句”黄金配对</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              ${DIALOGUE_PAIRS.map((d, idx) => `
+                <div class="inset-panel p-3 space-y-1 text-xs">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2 py-0.5 rounded-md font-bold soft-primary border">${d.u}</span>
+                    <button onclick="speakDialoguePair(${idx})" class="btn-secondary px-2 py-0.5 text-xs no-print">🔊 朗读</button>
+                  </div>
+                  <div class="font-bold text-[var(--foreground)]">问：${d.q}</div>
+                  <div class="font-bold text-[var(--primary)]">答：${d.a}</div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- 6 Grammar Chants -->
+          <section class="surface-card p-5 space-y-2.5">
+            <h3 class="font-bold text-sm sm:text-base">🎵 清北名师六大语法排雷终极口诀</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+              ${GRAMMAR_TRAPS.map((g, i) => `
+                <div class="inset-panel p-3 space-y-1">
+                  <div class="font-bold text-[var(--error)]">${i + 1}. ${g.title}</div>
+                  <div class="font-semibold text-[var(--foreground)]">👉 ${g.chant}</div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // Bootstrap
+    renderApp();
+  
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./sw.js").then(function() {
+          var badge = document.getElementById("pwa-offline-badge");
+          if (badge) badge.textContent = "✅ 已开启离线缓存 · 断网/飞行模式也能用";
+        }).catch(function() {});
+      });
+    }
+
+  </script>
+</body>
+</html>

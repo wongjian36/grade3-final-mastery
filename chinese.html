@@ -1,0 +1,3550 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="三上100分" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <title>清北名师 · 统编版三上语文冲刺100分实验室</title>
+  <meta name="description" content="紧扣2025/2026最新统编版小学语文三年级上册教材：整合听写纠错、古诗文点译、病句手术台、阅读公式、习作积木工厂与100分仿真考场，每天20分钟高效查缺补漏冲满分。" />
+  <style>
+
+:root {
+  --background: #f7f8fa;
+  --content: #f1f3f7;
+  --card: #ffffff;
+  --border: #dde2ec;
+  --card-border: #e6eaf2;
+  --foreground: #182032;
+  --muted-foreground: #5a657d;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1f2937;
+  --success: #15803d;
+  --warning: #d97706;
+  --error: #dc2626;
+  --chart-1: #2563eb;
+  --chart-2: #0d9488;
+  --chart-3: #d97706;
+  --chart-4: #7c3aed;
+  --chart-5: #db2777;
+  --chart-6: #16a34a;
+}
+[data-theme="dark"] {
+  --background: #0f1420;
+  --content: #171e2e;
+  --card: #1d263b;
+  --border: #2e3b56;
+  --card-border: #28344d;
+  --foreground: #eef2fa;
+  --muted-foreground: #9ca8c2;
+  --primary: #60a5fa;
+  --primary-foreground: #0b1120;
+  --secondary: #24304a;
+  --secondary-foreground: #e5ecf9;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --error: #f87171;
+  --chart-1: #60a5fa;
+  --chart-2: #2dd4bf;
+  --chart-3: #fbbf24;
+  --chart-4: #a78bfa;
+  --chart-5: #f472b6;
+  --chart-6: #4ade80;
+}
+/* Minimal Preflight for consistent Safari / Chrome / Edge / iPad rendering */
+*, *::before, *::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: var(--border); }
+html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif; }
+body { margin: 0; font-family: inherit; }
+h1, h2, h3, h4, p, figure, blockquote, ul, ol { margin: 0; }
+ul, ol { list-style: none; padding: 0; }
+button, input, select, textarea { font-family: inherit; font-size: 100%; color: inherit; margin: 0; padding: 0; background: transparent; }
+button { cursor: pointer; }
+img, svg, canvas { display: block; max-width: 100%; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.92em; padding: 1px 5px; border-radius: 5px; background: color-mix(in srgb, var(--foreground) 7%, transparent); }
+a { color: inherit; text-decoration: none; }
+
+/* Compiled Offline Tailwind Utilities (0 External Dependencies) */
+.-translate-x-1\/2{transform:translateX(-50%);}
+.accent-\[var\(--foreground\)\]{accent-color:var(--foreground);}
+.accent-\[var\(--primary\)\]{accent-color:var(--primary);}
+.accent-\[var\(--success\)\]{accent-color:var(--success);}
+.backdrop-blur-sm{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);}
+.bg-\[var\(--background\)\]{background-color:var(--background);}
+.bg-\[var\(--background\)\]\/95{background-color:color-mix(in srgb, var(--background) 95%, transparent);}
+.bg-\[var\(--card\)\]{background-color:var(--card);}
+.bg-\[var\(--content\)\]{background-color:var(--content);}
+.bg-\[var\(--error\)\]{background-color:var(--error);}
+.bg-\[var\(--foreground\)\]{background-color:var(--foreground);}
+.bg-\[var\(--primary\)\]{background-color:var(--primary);}
+.bg-\[var\(--success\)\]{background-color:var(--success);}
+.bg-transparent{background-color:transparent;}
+.block{display:block;}
+.border{border-width:1px;}
+.border-0{border-width:0px;}
+.border-2{border-width:2px;}
+.border-\[var\(--border\)\]{border-color:var(--border);}
+.border-\[var\(--card-border\)\]{border-color:var(--card-border);}
+.border-\[var\(--error\)\]{border-color:var(--error);}
+.border-\[var\(--primary\)\]{border-color:var(--primary);}
+.border-\[var\(--success\)\]{border-color:var(--success);}
+.border-\[var\(--warning\)\]{border-color:var(--warning);}
+.border-b{border-bottom-width:1px;}
+.border-dashed{border-style:dashed;}
+.border-l-4{border-left-width:4px;}
+.border-t{border-top-width:1px;}
+.border-transparent{border-color:transparent;}
+.bottom-3{bottom:0.75rem;}
+.bottom-4{bottom:1rem;}
+.col-span-3{grid-column:span 3 / span 3;}
+.cursor-pointer{cursor:pointer;}
+.disabled\:opacity-40:disabled{opacity:0.4;}
+.duration-1000{transition-duration:1000ms;}
+.duration-200{transition-duration:200ms;}
+.duration-300{transition-duration:300ms;}
+.fixed{position:fixed;}
+.flex{display:flex;}
+.flex-1{flex:1 1 0%;}
+.flex-col{flex-direction:column;}
+.flex-wrap{flex-wrap:wrap;}
+.focus\:border-\[var\(--primary\)\]:focus{border-color:var(--primary);}
+.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px;}
+.font-black{font-weight:900;}
+.font-bold{font-weight:700;}
+.font-extrabold{font-weight:800;}
+.font-medium{font-weight:500;}
+.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+.font-normal{font-weight:400;}
+.font-semibold{font-weight:600;}
+.gap-1{gap:0.25rem;}
+.gap-1\.5{gap:0.375rem;}
+.gap-2{gap:0.5rem;}
+.gap-2\.5{gap:0.625rem;}
+.gap-3{gap:0.75rem;}
+.gap-3\.5{gap:0.875rem;}
+.gap-4{gap:1rem;}
+.gap-5{gap:1.25rem;}
+.grid{display:grid;}
+.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr));}
+.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+.grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr));}
+.grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr));}
+.h-10{height:2.5rem;}
+.h-11{height:2.75rem;}
+.h-12{height:3rem;}
+.h-2{height:0.5rem;}
+.h-20{height:5rem;}
+.h-28{height:7rem;}
+.h-32{height:8rem;}
+.h-44{height:11rem;}
+.h-6{height:1.5rem;}
+.h-7{height:1.75rem;}
+.h-9{height:2.25rem;}
+.h-auto{height:auto;}
+.h-fit{height:fit-content;}
+.h-full{height:100%;}
+.hidden{display:none;}
+.hover\:border-\[var\(--primary\)\]:hover{border-color:var(--primary);}
+.hover\:underline:hover{text-decoration-line:underline;}
+.indent-7{text-indent:1.75rem;}
+.inline-block{display:inline-block;}
+.inline-flex{display:inline-flex;}
+.inset-0{inset:0px;}
+.italic{font-style:italic;}
+.items-baseline{align-items:baseline;}
+.items-center{align-items:center;}
+.items-start{align-items:flex-start;}
+.justify-between{justify-content:space-between;}
+.justify-center{justify-content:center;}
+.leading-none{line-height:1;}
+.leading-relaxed{line-height:1.625;}
+.leading-snug{line-height:1.375;}
+.left-1\/2{left:50%;}
+.max-w-2xl{max-width:42rem;}
+.max-w-6xl{max-width:72rem;}
+.max-w-\[220px\]{max-width:220px;}
+.max-w-\[300px\]{max-width:300px;}
+.max-w-\[360px\]{max-width:360px;}
+.max-w-lg{max-width:32rem;}
+.max-w-md{max-width:28rem;}
+.max-w-sm{max-width:24rem;}
+.max-w-xl{max-width:36rem;}
+.max-w-xs{max-width:20rem;}
+.mb-1{margin-bottom:0.25rem;}
+.mb-2{margin-bottom:0.5rem;}
+.min-h-\[44px\]{min-height:44px;}
+.min-h-\[48px\]{min-height:48px;}
+.min-h-\[60px\]{min-height:60px;}
+.min-w-0{min-width:0px;}
+.min-w-\[200px\]{min-width:200px;}
+.min-w-\[280px\]{min-width:280px;}
+.min-w-\[330px\]{min-width:330px;}
+.ml-1{margin-left:0.25rem;}
+.ml-2{margin-left:0.5rem;}
+.mt-0\.5{margin-top:0.125rem;}
+.mt-1{margin-top:0.25rem;}
+.mt-1\.5{margin-top:0.375rem;}
+.mt-2{margin-top:0.5rem;}
+.mt-2\.5{margin-top:0.625rem;}
+.mt-3{margin-top:0.75rem;}
+.mt-4{margin-top:1rem;}
+.mt-5{margin-top:1.25rem;}
+.mx-auto{margin-left:auto;margin-right:auto;}
+.my-1{margin-top:0.25rem;margin-bottom:0.25rem;}
+.my-2{margin-top:0.5rem;margin-bottom:0.5rem;}
+.my-3{margin-top:0.75rem;margin-bottom:0.75rem;}
+.opacity-0{opacity:0;}
+.opacity-55{opacity:0.55;}
+.opacity-90{opacity:0.9;}
+.outline-none{outline:2px solid transparent;outline-offset:2px;}
+.overflow-hidden{overflow:hidden;}
+.overflow-x-auto{overflow-x:auto;}
+.p-0{padding:0px;}
+.p-10{padding:2.5rem;}
+.p-2{padding:0.5rem;}
+.p-2\.5{padding:0.625rem;}
+.p-3{padding:0.75rem;}
+.p-3\.5{padding:0.875rem;}
+.p-4{padding:1rem;}
+.p-5{padding:1.25rem;}
+.p-6{padding:1.5rem;}
+.p-8{padding:2rem;}
+.pb-0\.5{padding-bottom:0.125rem;}
+.pb-1{padding-bottom:0.25rem;}
+.pb-2\.5{padding-bottom:0.625rem;}
+.pb-3{padding-bottom:0.75rem;}
+.pb-6{padding-bottom:1.5rem;}
+.pointer-events-none{pointer-events:none;}
+.pr-2{padding-right:0.5rem;}
+.pt-0\.5{padding-top:0.125rem;}
+.pt-1{padding-top:0.25rem;}
+.pt-2{padding-top:0.5rem;}
+.pt-2\.5{padding-top:0.625rem;}
+.pt-3{padding-top:0.75rem;}
+.px-1\.5{padding-left:0.375rem;padding-right:0.375rem;}
+.px-2{padding-left:0.5rem;padding-right:0.5rem;}
+.px-2\.5{padding-left:0.625rem;padding-right:0.625rem;}
+.px-3{padding-left:0.75rem;padding-right:0.75rem;}
+.px-3\.5{padding-left:0.875rem;padding-right:0.875rem;}
+.px-4{padding-left:1rem;padding-right:1rem;}
+.px-5{padding-left:1.25rem;padding-right:1.25rem;}
+.px-6{padding-left:1.5rem;padding-right:1.5rem;}
+.px-7{padding-left:1.75rem;padding-right:1.75rem;}
+.px-8{padding-left:2rem;padding-right:2rem;}
+.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem;}
+.py-1{padding-top:0.25rem;padding-bottom:0.25rem;}
+.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem;}
+.py-2{padding-top:0.5rem;padding-bottom:0.5rem;}
+.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem;}
+.py-3{padding-top:0.75rem;padding-bottom:0.75rem;}
+.py-4{padding-top:1rem;padding-bottom:1rem;}
+.py-5{padding-top:1.25rem;padding-bottom:1.25rem;}
+.py-6{padding-top:1.5rem;padding-bottom:1.5rem;}
+.relative{position:relative;}
+.right-3{right:0.75rem;}
+.rounded{border-radius:0.25rem;}
+.rounded-2xl{border-radius:1rem;}
+.rounded-full{border-radius:9999px;}
+.rounded-lg{border-radius:0.5rem;}
+.rounded-md{border-radius:0.375rem;}
+.rounded-xl{border-radius:0.75rem;}
+.select-none{user-select:none;-webkit-user-select:none;}
+.shadow-lg{box-shadow:0 10px 15px -3px rgba(0,0,0,0.12),0 4px 6px -4px rgba(0,0,0,0.08);}
+.shadow-xl{box-shadow:0 20px 25px -5px rgba(0,0,0,0.14),0 8px 10px -6px rgba(0,0,0,0.08);}
+.shrink-0{flex-shrink:0;}
+.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.125rem;}
+.space-y-1 > :not([hidden]) ~ :not([hidden]){margin-top:0.25rem;}
+.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.375rem;}
+.space-y-2 > :not([hidden]) ~ :not([hidden]){margin-top:0.5rem;}
+.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.625rem;}
+.space-y-3 > :not([hidden]) ~ :not([hidden]){margin-top:0.75rem;}
+.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){margin-top:0.875rem;}
+.space-y-4 > :not([hidden]) ~ :not([hidden]){margin-top:1rem;}
+.space-y-5 > :not([hidden]) ~ :not([hidden]){margin-top:1.25rem;}
+.space-y-6 > :not([hidden]) ~ :not([hidden]){margin-top:1.5rem;}
+.sticky{position:sticky;}
+.text-2xl{font-size:1.5rem;line-height:2rem;}
+.text-3xl{font-size:1.875rem;line-height:2.25rem;}
+.text-4xl{font-size:2.25rem;line-height:2.5rem;}
+.text-5xl{font-size:3rem;line-height:1.1;}
+.text-\[var\(--background\)\]{color:var(--background);}
+.text-\[var\(--error\)\]{color:var(--error);}
+.text-\[var\(--foreground\)\]{color:var(--foreground);}
+.text-\[var\(--muted-foreground\)\]{color:var(--muted-foreground);}
+.text-\[var\(--primary\)\]{color:var(--primary);}
+.text-\[var\(--primary-foreground\)\]{color:var(--primary-foreground);}
+.text-\[var\(--success\)\]{color:var(--success);}
+.text-\[var\(--warning\)\]{color:var(--warning);}
+.text-base{font-size:1rem;line-height:1.5rem;}
+.text-center{text-align:center;}
+.text-left{text-align:left;}
+.text-lg{font-size:1.125rem;line-height:1.75rem;}
+.text-right{text-align:right;}
+.text-sm{font-size:0.875rem;line-height:1.25rem;}
+.text-xl{font-size:1.25rem;line-height:1.75rem;}
+.text-xs{font-size:0.75rem;line-height:1rem;}
+.top-0{top:0px;}
+.top-\[108px\]{top:108px;}
+.tracking-tight{letter-spacing:-0.025em;}
+.tracking-wide{letter-spacing:0.025em;}
+.tracking-wider{letter-spacing:0.05em;}
+.tracking-widest{letter-spacing:0.1em;}
+.transition{transition-property:color,background-color,border-color,transform,opacity;transition-duration:150ms;transition-timing-function:ease;}
+.transition-all{transition-property:all;transition-duration:150ms;transition-timing-function:ease;}
+.transition-colors{transition-property:color,background-color,border-color;transition-duration:150ms;transition-timing-function:ease;}
+.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.w-10{width:2.5rem;}
+.w-11{width:2.75rem;}
+.w-12{width:3rem;}
+.w-16{width:4rem;}
+.w-20{width:5rem;}
+.w-24{width:6rem;}
+.w-28{width:7rem;}
+.w-32{width:8rem;}
+.w-44{width:11rem;}
+.w-48{width:12rem;}
+.w-56{width:14rem;}
+.w-6{width:1.5rem;}
+.w-64{width:16rem;}
+.w-7{width:1.75rem;}
+.w-8{width:2rem;}
+.w-9{width:2.25rem;}
+.w-\[min\(94vw\,420px\)\]{width:min(94vw,420px);}
+.w-full{width:100%;}
+.whitespace-pre-line{white-space:pre-line;}
+.z-20{z-index:20;}
+.z-30{z-index:30;}
+.z-40{z-index:40;}
+.z-50{z-index:50;}
+@media (min-width: 640px) {
+.sm\:col-span-1{grid-column:span 1 / span 1;}
+.sm\:col-span-5{grid-column:span 5 / span 5;}
+.sm\:flex-row{flex-direction:row;}
+.sm\:gap-2{gap:0.5rem;}
+.sm\:gap-3{gap:0.75rem;}
+.sm\:grid-cols-11{grid-template-columns:repeat(11,minmax(0,1fr));}
+.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr));}
+.sm\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr));}
+.sm\:grid-cols-9{grid-template-columns:repeat(9,minmax(0,1fr));}
+.sm\:h-14{height:3.5rem;}
+.sm\:p-5{padding:1.25rem;}
+.sm\:p-6{padding:1.5rem;}
+.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem;}
+.sm\:py-6{padding-top:1.5rem;padding-bottom:1.5rem;}
+.sm\:text-2xl{font-size:1.5rem;line-height:2rem;}
+.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem;}
+.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem;}
+.sm\:text-5xl{font-size:3rem;line-height:1.1;}
+.sm\:text-base{font-size:1rem;line-height:1.5rem;}
+.sm\:text-lg{font-size:1.125rem;line-height:1.75rem;}
+.sm\:text-sm{font-size:0.875rem;line-height:1.25rem;}
+.sm\:text-xl{font-size:1.25rem;line-height:1.75rem;}
+.sm\:w-14{width:3.5rem;}
+.sm\:w-auto{width:auto;}
+}
+@media (min-width: 768px) {
+.md\:col-span-6{grid-column:span 6 / span 6;}
+.md\:flex{display:flex;}
+.md\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr));}
+.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.md\:grid-cols-\[repeat\(13\,minmax\(0\,1fr\)\)\]{grid-template-columns:repeat(13,minmax(0,1fr));}
+}
+@media (min-width: 1024px) {
+.lg\:col-span-4{grid-column:span 4 / span 4;}
+.lg\:col-span-5{grid-column:span 5 / span 5;}
+.lg\:col-span-6{grid-column:span 6 / span 6;}
+.lg\:col-span-7{grid-column:span 7 / span 7;}
+.lg\:col-span-8{grid-column:span 8 / span 8;}
+.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr));}
+.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+}
+  </style>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background: var(--background);
+      color: var(--foreground);
+      margin: 0;
+      padding: 0;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .math-num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+    .kw {
+      display: inline;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-weight: 800;
+      background: color-mix(in srgb, var(--warning) 20%, transparent);
+      color: var(--foreground);
+      border-bottom: 2px solid var(--warning);
+    }
+    .soft-primary { background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); border-color: color-mix(in srgb, var(--primary) 28%, transparent); }
+    .soft-success { background: color-mix(in srgb, var(--success) 13%, transparent); color: var(--success); border-color: color-mix(in srgb, var(--success) 30%, transparent); }
+    .soft-warning { background: color-mix(in srgb, var(--warning) 14%, transparent); color: var(--warning); border-color: color-mix(in srgb, var(--warning) 32%, transparent); }
+    .soft-error { background: color-mix(in srgb, var(--error) 13%, transparent); color: var(--error); border-color: color-mix(in srgb, var(--error) 30%, transparent); }
+
+    .surface-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 1px 2px color-mix(in srgb, var(--foreground) 5%, transparent);
+    }
+    .inset-panel {
+      background: var(--content);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+    }
+    .btn-primary {
+      background: var(--primary); color: var(--primary-foreground);
+      border: 1px solid transparent; border-radius: 12px; font-weight: 600;
+      transition: transform 0.14s ease, opacity 0.14s ease; cursor: pointer;
+    }
+    .btn-primary:hover:not(:disabled) { opacity: 0.92; transform: translateY(-1px); }
+    .btn-secondary {
+      background: var(--secondary); color: var(--secondary-foreground);
+      border: 1px solid var(--border); border-radius: 12px; font-weight: 600;
+      transition: border-color 0.14s ease, transform 0.14s ease; cursor: pointer;
+    }
+    .btn-secondary:hover:not(:disabled) { border-color: color-mix(in srgb, var(--primary) 55%, var(--border)); transform: translateY(-1px); }
+    .btn-danger-confirm {
+      background: var(--error); color: var(--primary-foreground);
+      border: 1px solid transparent; border-radius: 12px; font-weight: 700; cursor: pointer;
+    }
+
+    .opt-btn {
+      background: var(--content); border: 1.5px solid var(--border); border-radius: 12px;
+      transition: all 0.15s ease; cursor: pointer; text-align: left;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 6%, var(--content)); }
+    .opt-btn.selected { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 13%, var(--content)); }
+    .opt-btn.correct { border-color: var(--success); background: color-mix(in srgb, var(--success) 13%, var(--content)); }
+    .opt-btn.wrong { border-color: var(--error); background: color-mix(in srgb, var(--error) 12%, var(--content)); }
+
+    .tab-strip { scrollbar-width: none; -ms-overflow-style: none; }
+    .tab-strip::-webkit-scrollbar { display: none; }
+    .nav-tab { border-radius: 10px; font-weight: 600; white-space: nowrap; transition: all 0.15s ease; cursor: pointer; border: 1px solid transparent; }
+    .nav-tab.active { background: var(--primary); color: var(--primary-foreground); }
+    .nav-tab:not(.active) { color: var(--muted-foreground); background: transparent; }
+    .nav-tab:not(.active):hover { color: var(--foreground); background: color-mix(in srgb, var(--foreground) 6%, transparent); }
+
+    /* Traditional Tianzige (田字格) for Chinese Character Mastery */
+    .tianzige {
+      width: 68px; height: 68px; position: relative;
+      border: 2px solid var(--error); border-radius: 6px;
+      background: var(--card); display: inline-flex;
+      align-items: center; justify-content: center;
+      font-size: 38px; font-weight: 800; line-height: 1;
+      user-select: none;
+    }
+    .tianzige::before {
+      content: ""; position: absolute; left: 50%; top: 0; bottom: 0;
+      border-left: 1px dashed color-mix(in srgb, var(--error) 45%, transparent);
+    }
+    .tianzige::after {
+      content: ""; position: absolute; top: 50%; left: 0; right: 0;
+      border-top: 1px dashed color-mix(in srgb, var(--error) 45%, transparent);
+    }
+    .tianzige > span { position: relative; z-index: 1; }
+
+    /* Clickable glossary word inside classical poems & 司马光 */
+    .gloss-word {
+      display: inline-block; padding: 0 3px; border-radius: 5px;
+      border-bottom: 2px dotted var(--error);
+      color: var(--error); font-weight: 800; cursor: pointer;
+      transition: background 0.12s ease;
+    }
+    .gloss-word:hover, .gloss-word.active {
+      background: color-mix(in srgb, var(--error) 16%, transparent);
+    }
+
+    /* Essay writing paper lines */
+    .essay-paper {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      line-height: 1.9;
+    }
+
+    @keyframes fadeSlideIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .view-enter { animation: fadeSlideIn 0.2s ease-out; }
+    @keyframes stampPop { 0% { transform: scale(1.6) rotate(-14deg); opacity: 0; } 100% { transform: scale(1) rotate(-8deg); opacity: 1; } }
+    .stamp-anim { animation: stampPop 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards; }
+
+    @media print {
+      .no-print { display: none !important; }
+      .surface-card { box-shadow: none !important; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] min-w-0">
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50" style="display:none;"></canvas>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--background)]/95 backdrop-blur-sm no-print">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center font-black text-sm shrink-0 bg-[var(--primary)] text-[var(--primary-foreground)]">
+            语
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-sm sm:text-base font-bold tracking-tight truncate">清北名师 · 三上语文冲刺100分实验室</h1>
+            <p class="text-xs text-[var(--muted-foreground)] truncate">2025/2026最新统编版 · 二八提分法 · 每天20分钟全打通</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <a href="./index.html" class="btn-secondary px-2 py-1.5 text-xs" title="返回三科总目录">🏠</a>
+          <button id="btn-theme-toggle" onclick="toggleOfflineTheme()" class="btn-secondary px-2 py-1.5 text-xs" title="切换护眼浅色/深色模式">🌙</button>
+          <button id="btn-sound-toggle" onclick="toggleSound()" class="btn-secondary px-2 py-1.5 text-xs" title="开启/关闭音效与朗读">🔊</button>
+          <div class="px-2.5 py-1 rounded-lg border text-xs font-bold math-num soft-primary flex items-center gap-1">
+            <span>预估</span><span id="hdr-est-score" class="text-sm">64</span><span>分</span>
+          </div>
+          <div class="hidden md:flex px-2 py-1 rounded-lg border text-xs font-semibold math-num soft-warning items-center gap-1">
+            <span>🔥</span><span id="hdr-streak">0</span>
+          </div>
+          <button onclick="startDiagnosticExam()" class="btn-primary px-3 py-1.5 text-xs">⚡ 10分钟摸底</button>
+        </div>
+      </div>
+
+      <nav class="mt-2.5 flex items-center gap-1 overflow-x-auto tab-strip pb-0.5" aria-label="语文主导航">
+        <button class="nav-tab active px-3 py-1.5 text-xs sm:text-sm" data-tab="dashboard" onclick="switchTab('dashboard')">🎯 全景诊断</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="dictation" onclick="switchTab('dictation')">🔊 听写与字词</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="classics" onclick="switchTab('classics')">📜 古诗文精研</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="workshop" onclick="switchTab('workshop')">🛠️ 病句·阅读·习作</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="practice" onclick="switchTab('practice')">⚔️ 三阶闯关</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm" data-tab="exam" onclick="switchTab('exam')">📝 100分模考</button>
+        <button class="nav-tab px-3 py-1.5 text-xs sm:text-sm flex items-center gap-1" data-tab="mistakes" onclick="switchTab('mistakes')">
+          <span>📕 错题歼灭</span>
+          <span id="nav-mistake-badge" class="px-1.5 rounded-full text-xs math-num soft-error hidden">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-root" class="max-w-6xl mx-auto px-3 sm:px-5 py-4 sm:py-6 space-y-5 min-w-0"></main>
+  <div id="toast-box" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl text-xs font-semibold shadow-lg border transition-all duration-200 opacity-0 pointer-events-none bg-[var(--card)] border-[var(--border)] text-[var(--foreground)]"></div>
+
+  <script>
+
+    (function initOfflineTheme() {
+      try {
+        var saved = localStorage.getItem('g3_offline_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+    function toggleOfflineTheme() {
+      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('g3_offline_theme', next); } catch (e) {}
+      var btn = document.getElementById('btn-theme-toggle');
+      if (btn) btn.textContent = next === 'dark' ? '☀️' : '🌙';
+      try { window.dispatchEvent(new Event('themechange')); } catch (e) {}
+      if (typeof showToast === 'function') showToast(next === 'dark' ? '已切换护眼深色模式' : '已切换护眼浅色模式');
+    }
+
+    // =========================================================================
+    // 0. AUDIO + CHINESE SPEECH SYNTHESIS (听写报幕 & 古诗朗读引擎)
+    // =========================================================================
+    let SOUND_ON = true;
+    let AUDIO_CTX = null;
+    function playTone(type) {
+      if (!SOUND_ON) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!AUDIO_CTX) AUDIO_CTX = new AC();
+        if (AUDIO_CTX.state === 'suspended') AUDIO_CTX.resume();
+        const now = AUDIO_CTX.currentTime;
+        const notes = type === 'win' ? [523.25, 659.25, 783.99, 1046.5] : type === 'ok' ? [587.33, 880] : [311.13, 261.63];
+        notes.forEach((f, i) => {
+          const o = AUDIO_CTX.createOscillator(), g = AUDIO_CTX.createGain();
+          o.type = type === 'err' ? 'triangle' : 'sine';
+          o.frequency.setValueAtTime(f, now + i * 0.075);
+          g.gain.setValueAtTime(0.001, now + i * 0.075);
+          g.gain.exponentialRampToValueAtTime(0.08, now + i * 0.075 + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.075 + 0.18);
+          o.connect(g); g.connect(AUDIO_CTX.destination);
+          o.start(now + i * 0.075); o.stop(now + i * 0.075 + 0.2);
+        });
+      } catch (e) {}
+    }
+
+    function speakZh(text, rate = 0.88) {
+      if (!SOUND_ON) { showToast('当前处于静音模式，点右上角 🔇 可开启语音！'); return; }
+      try {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = 'zh-CN'; u.rate = rate;
+          window.speechSynthesis.speak(u);
+          return;
+        }
+      } catch (e) {}
+      showToast('当前环境不支持语音朗读，请对照拼音练习！');
+    }
+
+    function toggleSound() {
+      SOUND_ON = !SOUND_ON;
+      const b = document.getElementById('btn-sound-toggle');
+      if (b) b.textContent = SOUND_ON ? '🔊' : '🔇';
+      showToast(SOUND_ON ? '已开启语音听写与鼓励音效' : '已切换静音模式');
+    }
+
+    function KW(t) { return `<span class="kw">${t}</span>`; }
+    function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+    function escHtml(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    // =========================================================================
+    // 1. 2025/2026统编版三上语文 · 6大核心考场得分板块（权重严格合计100分）
+    // =========================================================================
+    const MODULES = [
+      {
+        id: 'm1', code: '基础', name: '字音字形与听写', short: '字词基础',
+        weight: 22, weightLabel: '约占22分 · 绝不丢分项', colorVar: '--chart-1', targetTab: 'dictation',
+        desc: '看拼音写词语、易错笔顺笔画（融/戴/荒/暴/橙）、全册18组必考多音字、口字旁归类与成语积累',
+        keyPoints: ['32组高频易错词听写', '多音字据义定音', '口字旁3类字义', '身体/数字/秋景成语']
+      },
+      {
+        id: 'm2', code: '句子', name: '病句修改与标点', short: '病句标点',
+        weight: 14, weightLabel: '约占14分 · 最易提分项', colorVar: '--chart-2', targetTab: 'workshop',
+        desc: '语文园地三3大修改符号（改正/增补/删除）、语文园地四引号3种提示语位置、“得”字扩写与顶真句',
+        keyPoints: ['改正/增补/删除3符号', '提示语前冒/中逗/后句', '语义重复与归类不当', '“得”字生动补语']
+      },
+      {
+        id: 'm3', code: '古诗文', name: '古诗·《司马光》·日积月累', short: '古诗文积累',
+        weight: 18, weightLabel: '约占18分 · 理解性默写', colorVar: '--chart-3', targetTab: 'classics',
+        desc: '全册必背古诗9首（含2025修订《望洞庭》《鹿柴》）、小学首篇文言文《司马光》、说理/团结/仁爱名言',
+        keyPoints: ['《司马光》逐字实词', '情境理解性默写', '诗眼字义(坐/生/擎)', '说理·团结·仁爱名言']
+      },
+      {
+        id: 'm4', code: '课文', name: '课文理解与语文要素', short: '课文要素',
+        weight: 10, weightLabel: '约占10分 · 紧扣新教材', colorVar: '--chart-4', targetTab: 'practice',
+        desc: '8大单元核心课文主旨（含2025新增《犟龟》《宝葫芦的秘密》《香港，璀璨的明珠》）与新鲜感词句',
+        keyPoints: ['关注新鲜感词句', '童话想象与人物品质', '《秋天的雨》必背段', '祖国河山关键句']
+      },
+      {
+        id: 'm5', code: '阅读', name: '现代文阅读理解', short: '阅读理解',
+        weight: 16, weightLabel: '约占16分 · 核心拉分项', colorVar: '--chart-5', targetTab: 'workshop',
+        desc: '锁定三上3大阅读公式：多种方法解词义、顺着线索合理预测、找中心句概括段意、抓修辞赏析美句',
+        keyPoints: ['4招解难懂词语', '3步合理预测情节', '找中心句概段意', '修辞赏析答题模板']
+      },
+      {
+        id: 'm6', code: '习作', name: '高分习作与微练笔', short: '习作表达',
+        weight: 20, weightLabel: '约占20分 · 300字一类文', colorVar: '--chart-6', targetTab: 'workshop',
+        desc: '攻克三上4大必考母题（《猜猜他是谁》《这儿真美》《我来编童话》《那次玩得真高兴》），告别流水账',
+        keyPoints: ['五感放大镜扩写', '神仙开头与点题结尾', '1个特点+1件具体事', '日记与童话规范格式']
+      }
+    ];
+    const MOD_MAP = Object.fromEntries(MODULES.map(m => [m.id, m]));
+
+    // =========================================================================
+    // 2. HIGH-ROI DICTATION & ERROR-PRONE CHARACTER DATABASE (32词 + 12易错字解剖)
+    // =========================================================================
+    const DICTATION_WORDS = [
+      { w: '服装', py: 'fú zhuāng', u: '一单元', trap: '“服”右边是“卩+又”，不是“反”！', sentence: '同学们穿着鲜艳的民族服装来到学校。' },
+      { w: '打扮', py: 'dǎ bàn', u: '一单元', trap: '“扮”左边是提手旁“扌”，右边是“分”！', sentence: '那鲜艳的服装，把学校打扮得绚丽多彩。' },
+      { w: '荒野', py: 'huāng yě', u: '一单元', trap: '“荒”中间是“亡”，千万不要多加一点！', sentence: '湿润的东风走过荒野，在竹林中吹着口笛。' },
+      { w: '规则', py: 'guī zé', u: '二单元', trap: '“规”左边是“夫”，右边是“见”；“则”是立刀旁“刂”！', sentence: '梧桐树叶排列得并不规则，甚至有些凌乱。' },
+      { w: '凌乱', py: 'líng luàn', u: '二单元', trap: '“凌”左边是两点水“冫”，不是三点水“氵”！', sentence: '地上的落叶虽然凌乱，却增添了水泥道的美。' },
+      { w: '颜料', py: 'yán liào', u: '二单元', trap: '“颜”左边是“彦”（三撇整齐），右边是“页”！', sentence: '秋天的雨，有一盒五彩缤纷的颜料。' },
+      { w: '邮票', py: 'yóu piào', u: '二单元', trap: '“邮”左边是“由”不是“田”，“票”下面是“示”！', sentence: '一枚枚邮票飘哇飘哇，邮来了秋天的凉爽。' },
+      { w: '寒冷', py: 'hán lěng', u: '三单元', trap: '“寒”下面有两点，“冷”右边是“令”别少最后一点！', sentence: '寒冷的冬天就要来了，大家都在做准备。' },
+      { w: '蜡烛', py: 'là zhú', u: '三单元', trap: '“蜡”是虫字旁，“烛”是火字旁（右边是虫）！', sentence: '小女孩擦燃了火柴，看到温暖的蜡烛。' },
+      { w: '准备', py: 'zhǔn bèi', u: '四单元', trap: '“准”左边两点水“冫”，右边四横别少画！', sentence: '老屋低下头，准备安心睡觉了。' },
+      { w: '暴风雨', py: 'bào fēng yǔ', u: '四单元', trap: '“暴”下面是“氺”（竖钩+四点），不是“水”！', sentence: '今天晚上有暴风雨，老屋决定再站一个晚上。' },
+      { w: '漂亮', py: 'piào liang', u: '四单元', trap: '“漂”三点水+票；这里“亮”读轻声！', sentence: '小蜘蛛织了一张又大又漂亮的网。' },
+      { w: '翠绿', py: 'cuì lǜ', u: '五单元', trap: '“翠”上面是“羽”（无钩！），下面是“卒”！', sentence: '翠鸟的羽毛是翠绿的，翅膀带着一些蓝色。' },
+      { w: '观察', py: 'guān chá', u: '五单元', trap: '“察”中间左边是“夕”少一横多两点，下面是“示”！', sentence: '留心观察周围的事物，你会发现很多秘密。' },
+      { w: '盛开', py: 'shèng kāi', u: '五单元', trap: '“盛”上面是“成”，下面是皿字底，这里读 shèng！', sentence: '中午草地变成金色的，因为蒲公英盛开了。' },
+      { w: '风景优美', py: 'fēng jǐng yōu měi', u: '六单元', trap: '“优”右边是“尤”，千万别多加一撇写成“龙”！', sentence: '西沙群岛风景优美，物产丰富。' },
+      { w: '脑袋', py: 'nǎo dai', u: '六单元', trap: '“袋”上面是“代”（不要多加一撇！），下面是“衣”！', sentence: '小鹿在溪边欣赏自己可爱的脑袋。' },
+      { w: '演奏', py: 'yǎn zòu', u: '七单元', trap: '“奏”上面三横，下面“天”不要写成“夭”！', sentence: '风是大自然的音乐家，会在森林里演奏手风琴。' },
+      { w: '温柔', py: 'wēn róu', u: '七单元', trap: '“柔”上面是“矛”（别丢撇！），下面是“木”！', sentence: '微风拂过，那声音轻轻柔柔的，十分温柔。' },
+      { w: '翅膀', py: 'chì bǎng', u: '七单元', trap: '“翅”左下是“支”，右上是“羽”；“膀”月字旁+旁！', sentence: '小鸟抖动着翅膀，准备飞向蓝天。' },
+      { w: '庭院', py: 'tíng yuàn', u: '八单元', trap: '“庭”是广字头（无点不写成厂），里面是建字底+壬！', sentence: '群儿戏于庭，意思是孩子们在庭院里玩耍。' },
+      { w: '诚实', py: 'chéng shí', u: '八单元', trap: '“诚”言字旁+成，“实”宝盖头+头！', sentence: '做人要像列宁夸赞的男孩那样诚实守信。' },
+      { w: '热烈', py: 'rè liè', u: '八单元', trap: '两个字下面都是四点底“灬”，与火有关！', sentence: '教室里响起了热烈而持久的掌声。' },
+      { w: '融化', py: 'róng huà', u: '高频坑字', trap: '“融”左下框里是“点、撇、横、竖”，里面只有一横！', sentence: '春天来了，山上的积雪渐渐融化了。' }
+    ];
+
+    const TRICKY_CHARS = [
+      { ch: '荒', py: 'huāng', parts: '艹 + 亡 + 川', trap: '中间是“亡”，绝不能多加一点！', words: '荒野、荒凉' },
+      { ch: '暴', py: 'bào', parts: '日 + 共 + 氺', trap: '最下面是“氺”（竖钩配左右四点），不是“水”！', words: '暴风雨、暴雨' },
+      { ch: '翠', py: 'cuì', parts: '羽(无钩) + 卒', trap: '上面“羽”两竖折不要带钩！下面“卒”竖不出头！', words: '翠绿、翠鸟' },
+      { ch: '戴', py: 'dài', parts: '土+田+共 + 戈', trap: '半包围结构，与“带”区分：戴帽穿戴用“戴”，皮带带领用“带”！', words: '穿戴、爱戴' },
+      { ch: '融', py: 'róng', parts: '鬲 + 虫', trap: '左下框里仅有一横（不是两横），右边是“虫”！', words: '融化、融合' },
+      { ch: '橙', py: 'chéng', parts: '木 + 登', trap: '木字旁（果树），右边是“登”，不要漏写右上两撇！', words: '橙黄橘绿' },
+      { ch: '袋', py: 'dài', parts: '代 + 衣', trap: '上面“代”的斜钩上千万别多加一撇！', words: '脑袋、口袋' },
+      { ch: '舞', py: 'wǔ', parts: '𠂉 + 卌 + 夕 + 㐄', trap: '中间是四竖（4个小格），不是三竖！', words: '跳舞、舞蹈' },
+      { ch: '敲', py: 'qiāo', parts: '高 + 攴', trap: '右边是“攴”（两画+又），不是反文旁“攵”！', words: '敲打、敲门' },
+      { ch: '霜', py: 'shuāng', parts: '雨 + 相', trap: '雨字头扁宽，左下“木”捺改点，右下“目”里面两横！', words: '霜叶、傲霜枝' }
+    ];
+
+    // =========================================================================
+    // 3. CLASSICAL POEMS & 《司马光》 INTERACTIVE TAP-TO-TRANSLATE DATABASE
+    // =========================================================================
+    const CLASSICS_DATA = [
+      {
+        id: 'sima', title: '司马光（小学首篇文言文 · 必背必默）', author: '《宋史·司马光传》', tag: '八单元 · 重中之重',
+        lines: [
+          '群儿戏于【庭】，一儿登【瓮】，足跌【没】水中。',
+          '【众】【皆】【弃】去，光【持】石击瓮【破】之，水【迸】，儿【得】活。'
+        ],
+        glossary: {
+          '庭': '庭院（注意是广字头“庭”，不要写成“厅”！）',
+          '瓮': '口小肚大的陶器（读 wèng）',
+          '没': '淹没、沉下去（多音字！这里必须读 mò，不能读 méi！）',
+          '众': '其他的小孩子',
+          '皆': '全、都（高频文言实词，必考！）',
+          '弃': '放弃、抛下（指跑开）',
+          '持': '拿、握着',
+          '破': '砸破',
+          '迸': '涌出（读 bèng，形容水猛地冲出来）',
+          '得': '得以、能够'
+        },
+        translation: '一群孩子在庭院里玩耍，一个孩子爬上大瓮，失足跌落水中被淹没。其他孩子都吓得抛下他跑开了，只有司马光拿起石头把瓮砸破，水流涌出，落水的孩子得以获救。',
+        examPoint: '① 司马光的品质：沉着冷静、机智勇敢、爱护同伴；② 必考停顿：“群儿/戏于庭，一儿/登瓮，足跌/没水中。众/皆弃去，光/持石/击瓮/破之，水迸，儿/得活。”；③ “之”代指大瓮！'
+      },
+      {
+        id: 'shanxing', title: '山行', author: '[唐] 杜牧', tag: '二单元 · 秋景必背',
+        lines: [
+          '远上【寒山】石径【斜】，白云【生】处有人家。',
+          '停车【坐】爱枫林晚，【霜叶】红于二月花。'
+        ],
+        glossary: {
+          '寒山': '深秋时节的山',
+          '斜': '倾斜、曲折（读 xié）',
+          '生': '产生、生出（极易误写成“深”！白云生处指白云升腾的地方！）',
+          '坐': '因为！（全册古诗第1号高频必考字义，绝不是“坐下”！）',
+          '霜叶': '经霜打过的红枫叶'
+        },
+        translation: '沿着弯弯曲曲的小路上山，在那白云升腾的地方竟然还有几户人家。停下马车是因为喜爱这深秋傍晚的枫树林，经霜的枫叶比二月的春花还要红艳！',
+        examPoint: '情境默写：看到深秋火红的枫叶比春花更艳丽，立刻想起“停车坐爱枫林晚，霜叶红于二月花”！易错字：“生”别写“深”，“霜”别少画！'
+      },
+      {
+        id: 'dongting', title: '望洞庭（2025新版重点）', author: '[唐] 刘禹锡', tag: '古诗必背 · 比喻名篇',
+        lines: [
+          '湖光秋月两【相和】，潭面无风镜未【磨】。',
+          '遥望洞庭山水【翠】，白银盘里一【青螺】。'
+        ],
+        glossary: {
+          '相和': '相互和谐映衬（多音字！读 hé）',
+          '磨': '磨拭（古代用铜镜，未打磨时表面朦胧光滑，比喻无风的湖面）',
+          '翠': '苍翠、青绿色（注意上面“羽”无钩！）',
+          '青螺': '青绿色的田螺，比喻洞庭湖中的君山！'
+        },
+        translation: '秋夜洞庭湖水色与明月光辉交相融合，湖面风平浪静，宛如一面尚未打磨的铜镜。远远望去，洞庭湖山水一片翠绿，好像白银盘子里托着一枚小巧的青螺。',
+        examPoint: '双比喻修辞必考：① 把无风的洞庭湖面比作“未磨的铜镜”和“白银盘”；② 把湖中的君山比作“一青螺”！'
+      },
+      {
+        id: 'liujingwen', title: '赠刘景文', author: '[宋] 苏轼', tag: '秋景励志名篇',
+        lines: [
+          '荷尽已无【擎雨盖】，菊残犹有【傲霜枝】。',
+          '一年好景【君】须记，最是【橙黄橘绿】时。'
+        ],
+        glossary: {
+          '擎雨盖': '擎(qíng)举，把荷叶比作举起遮雨的伞盖',
+          '傲霜枝': '不怕寒冷秋霜的菊花枝干',
+          '君': '尊称对方，指诗人好友刘景文',
+          '橙黄橘绿': '橙子金黄、橘子青绿的深秋丰收时节'
+        },
+        translation: '荷花凋谢连那擎雨的荷叶也枯萎了，菊花虽残但还有不怕秋霜的枝干挺立。一年中最好的景致您一定要记住，那就是橙子金黄、橘子青绿的深秋时节啊！',
+        examPoint: '作者借深秋丰收之美勉励好友刘景文珍惜大好时光、乐观向上！易错字：“擎”“残”“橙”“橘”。'
+      },
+      {
+        id: 'yeshu', title: '夜书所见', author: '[宋] 叶绍翁', tag: '二单元 · 思乡诗',
+        lines: [
+          '【萧萧】梧叶送寒声，江上秋风动【客情】。',
+          '知有儿童【挑】【促织】，夜深【篱落】一灯明。'
+        ],
+        glossary: {
+          '萧萧': '风吹梧桐叶发出的沙沙声（草字头+肃）',
+          '客情': '游子在异乡思念家乡的感情',
+          '挑': '用细长物件拨弄（多音字！这里读 tiǎo！）',
+          '促织': '蟋蟀、蝈蝈',
+          '篱落': '篱笆'
+        },
+        translation: '萧萧秋风吹动梧桐叶送来阵阵寒意，江上的秋风勾起了游子思乡之情。料想是孩子们正在逗弄蟋蟀，因为夜深了篱笆旁边还亮着一盏灯。',
+        examPoint: '必考多音字“挑(tiǎo)促织”！前两句写思乡孤寂，后两句以儿童斗蟋蟀反衬怀念童年与故乡。'
+      },
+      {
+        id: 'tianmen', title: '望天门山', author: '[唐] 李白', tag: '六单元 · 祖国河山',
+        lines: [
+          '天门【中断】楚江开，碧水东流【至此回】。',
+          '两岸青山【相对出】，孤帆一片【日边】来。'
+        ],
+        glossary: {
+          '中断': '从中间断开（形容长江水势浩大劈开天门山）',
+          '至此回': '流到这里回旋奔涌（向北拐弯）',
+          '相对出': '两岸青山隔江对峙，随着行船仿佛迎面而来（动态美！）',
+          '日边': '太阳升起的天边水天相接处'
+        },
+        translation: '天门山被浩荡的长江从中间劈开，碧绿的江水向东奔流到这里激荡回旋。两岸青山隔江相望迎面而来，一叶孤舟从红日升起的天边悠然驶来。',
+        examPoint: '一个“开”字写尽长江磅礴气势，一个“出”字化静为动写出乘船观山的动态感！'
+      },
+      {
+        id: 'xihu', title: '饮湖上初晴后雨', author: '[宋] 苏轼', tag: '六单元 · 西湖绝唱',
+        lines: [
+          '水光【潋滟】晴方好，山色【空蒙】雨亦奇。',
+          '欲把西湖比【西子】，【淡妆浓抹】总相宜。'
+        ],
+        glossary: {
+          '潋滟': '波光闪动的样子（读 liàn yàn，全是三点水！）',
+          '空蒙': '云雾迷茫的样子',
+          '西子': '古代美女西施（把西湖比作西施，“西子湖”由此得名！）',
+          '淡妆浓抹': '淡雅的装扮（晴天/雨天）和浓艳的修饰都很合适'
+        },
+        translation: '晴天西湖水波荡漾、波光粼粼正显得美妙，雨天群山云雾缭绕也别有一番奇趣。若把西湖比作美人西施，无论淡妆还是浓抹都是那么相宜动人。',
+        examPoint: '必考比喻：把西湖比作“西子”（西施），赞美西湖无论晴雨都美不胜收！'
+      },
+      {
+        id: 'baidi', title: '早发白帝城', author: '[唐] 李白', tag: '日积月累六 · 必背',
+        lines: [
+          '【朝】【辞】白帝彩云间，千里江陵一日【还】。',
+          '两岸猿声啼不住，轻舟已过【万重山】。'
+        ],
+        glossary: {
+          '朝': '早晨（读 zhāo！）',
+          '辞': '告别、离开',
+          '还': '返回（读 huán！）',
+          '万重山': '层层叠叠的无数座山（“重”读 chóng！）'
+        },
+        translation: '清晨告别彩云缭绕的白帝城，千里之外的江陵一天就能返回。两岸猿猴的啼鸣声还在耳边不停回响，轻快的小船已经驶过了层层叠叠的万重高山！',
+        examPoint: '表达诗人遇赦后无比轻快、喜悦的心情，夸张与侧面烘托写出船行之快！注意“朝(zhāo)、还(huán)、重(chóng)”三个多音字！'
+      },
+      {
+        id: 'suojian', title: '所见', author: '[清] 袁枚', tag: '日积月累一 · 童趣',
+        lines: [
+          '牧童骑黄牛，歌声【振】【林樾】。',
+          '【意欲】捕鸣蝉，忽然【闭口立】。'
+        ],
+        glossary: {
+          '振': '震荡、回荡（提手旁“振”，不是“震”！）',
+          '林樾': '道旁成荫的树林（读 lín yuè）',
+          '意欲': '心里想要',
+          '闭口立': '闭上嘴、站住不动（怕惊跑树上的蝉）'
+        },
+        translation: '小牧童骑在黄牛背上，嘹亮的歌声在树林间回荡。他忽然想要捕捉树上鸣叫的知了，于是立刻停止唱歌，一声不吭地站在树下。',
+        examPoint: '必考易错字：“振”林樾（提手旁），“意欲”不要漏写“欲”的右边“欠”！体现牧童天真机灵！'
+      },
+      {
+        id: 'luzhai', title: '鹿柴（2025新版六单元）', author: '[唐] 王维', tag: '六单元 · 以声衬静',
+        lines: [
+          '空山不见人，【但】【闻】人语响。',
+          '【返景】入深林，【复】照青苔上。'
+        ],
+        glossary: {
+          '但': '只、仅仅（高频古诗字义！）',
+          '闻': '听见（绝不是用鼻子闻！）',
+          '返景': '傍晚夕阳西下时射入林中的阳光（“景”这里同“影”，读 yǐng！）',
+          '复': '又、再一次'
+        },
+        translation: '空寂的山谷里看不见人影，只听见隐隐约约有人说话的声音。夕阳的余晖斜射进幽深的树林，又照映在青绿色的苔藓上。',
+        examPoint: '2025修订新版重点！①“鹿柴”的“柴”读 zhài（栅栏）；② 写法：“以声衬静”（用人语响衬托山林之静）；③ “但闻”=只听见，“返景”=夕阳余晖！'
+      },
+      {
+        id: 'cailian', title: '采莲曲', author: '[唐] 王昌龄', tag: '日积月累七 · 荷塘诗韵',
+        lines: [
+          '荷叶【罗裙】一色【裁】，【芙蓉】向脸两边开。',
+          '乱入池中看不见，【闻歌】始觉有人来。'
+        ],
+        glossary: {
+          '罗裙': '用轻软丝绸做成的裙子',
+          '裁': '裁剪（形容采莲少女绿裙与荷叶浑然一色）',
+          '芙蓉': '荷花！（必考古典别称）',
+          '闻歌': '听见采莲少女的歌声'
+        },
+        translation: '采莲少女的绿色罗裙仿佛与荷叶一色裁剪而成，盛开的荷花映照在少女娇美的脸庞两边。少女隐入茂密的荷塘中难以分辨，直到听见清脆歌声才知道有人来了！',
+        examPoint: '① 芙蓉 = 荷花；② 用荷叶映衬绿裙、荷花映衬红颜，写出人与自然融为一体的明丽画面！'
+      }
+    ];
+
+    const QUOTES_BANK = [
+      { group: '园地三 · 说理3句（必默）', items: [
+        { a: '灯不拨不亮', b: '理不辩不明', trap: '“辩”中间是言字旁“讠”（辩论）！' },
+        { a: '有理走遍天下', b: '无理寸步难行', trap: '“寸步难行”指连一步都走不出去。' },
+        { a: '一时强弱在于力', b: '万古胜负在于理', trap: '“胜负”别写成“胜付”！' }
+      ]},
+      { group: '园地四 · 团结4谚语（必默）', items: [
+        { a: '人心齐', b: '泰山移', trap: '“泰”底部是“氺”不是“水”！' },
+        { a: '二人同心', b: '其利断金', trap: '“其利断金”指锋利能斩断金属，喻团结力量大。' },
+        { a: '三个臭皮匠', b: '顶个诸葛亮', trap: '“诸葛亮”三字别写错！' },
+        { a: '一个篱笆三个桩', b: '一个好汉三个帮', trap: '“篱笆”全是竹字头！' }
+      ]},
+      { group: '园地八 · 仁爱4名言（必背）', items: [
+        { a: '爱人若爱其身', b: '（《墨子》）', trap: '爱护别人就像爱护自己一样。' },
+        { a: '不迁怒', b: '不贰过', trap: '“贰”指第二次，即不犯同样的错误！' },
+        { a: '仁者爱人', b: '有礼者敬人', trap: '出自《孟子》：仁爱的人爱护别人，有礼貌的人尊敬别人。' },
+        { a: '与人善言，暖于布帛', b: '伤人以言，深于矛戟', trap: '出自《荀子》：善言温暖如丝绸，恶言伤人胜过矛戟！' }
+      ]},
+      { group: '园地二 · 秋景9成语（分类必背）', items: [
+        { a: '写秋天天气', b: '秋高气爽 · 天高云淡 · 秋风习习', trap: '常考按语境选填！' },
+        { a: '写秋天景物', b: '一叶知秋 · 金桂飘香 · 层林尽染', trap: '“染”上面是“氵+九”，不要多加一点！' },
+        { a: '写秋天丰收', b: '五谷丰登 · 果实累累 · 春华秋实', trap: '“果实累累”读 léi léi！' }
+      ]}
+    ];
+
+    // =========================================================================
+    // 4. INTERACTIVE WORKSHOPS DATA (病句手术台 + 引号诊所 + 阅读模板 + 习作积木)
+    // =========================================================================
+    const SICK_SENTENCES = [
+      {
+        id: 'ss1', orig: '李老师以经走了。', errType: '错别字（用词错误）', symbol: '改正符号',
+        fixed: '李老师已经走了。', explain: '把错别字“以”用【改正符号】改为“已”！记住“已经”的“已”半出头！'
+      },
+      {
+        id: 'ss2', orig: '他穿着一件灰色的上衣，一顶蓝色的帽子。', errType: '搭配不当 / 成分残缺', symbol: '增补符号',
+        fixed: '他穿着一件灰色的上衣，戴着一顶蓝色的帽子。', explain: '帽子不能“穿着”，只能“戴着”！在“一顶”前用【增补符号】加上“戴着”！'
+      },
+      {
+        id: 'ss3', orig: '菜园里种了很多蔬菜，有土豆、黄瓜、西瓜和西红柿。', errType: '归类不当', symbol: '删除符号',
+        fixed: '菜园里种了很多蔬菜，有土豆、黄瓜和西红柿。', explain: '“西瓜”是水果不是蔬菜！用【删除符号】把“、西瓜”删去！'
+      },
+      {
+        id: 'ss4', orig: '全班同学都参加了运动会，只有小明没有参加。', errType: '前后矛盾', symbol: '改正/删除符号',
+        fixed: '除了小明，全班同学都参加了运动会。', explain: '前面说“全班都参加”，后面又说“小明没参加”，前后矛盾！'
+      },
+      {
+        id: 'ss5', orig: '我估计他今天大概不会来公园玩了。', errType: '语义重复', symbol: '删除符号',
+        fixed: '我估计他今天不会来公园玩了。', explain: '“估计”和“大概”意思重复，用【删除符号】删掉其中一个！'
+      }
+    ];
+
+    const QUOTE_LAB_CASES = [
+      { pos: '提示语在前', raw: '蚂蚁队长说 照样要受处罚', fixed: '蚂蚁队长说：“照样要受处罚。”', rule: '提示语在前，后面打冒号（：），引用的话加双引号，句号放在后引号里面！' },
+      { pos: '提示语在中间', raw: '救命啊 救命啊 红头拼命地叫起来 谁来救救我', fixed: '“救命啊！救命啊！”红头拼命地叫起来，“谁来救救我？”', rule: '【头号易错点】提示语夹在两段话中间，提示语后面千万不能打冒号，必须打逗号（，）！' },
+      { pos: '提示语在末尾', raw: '不要紧 第一次能这样就很不错了 爸爸笑着说', fixed: '“不要紧，第一次能这样就很不错了。”爸爸笑着说。', rule: '提示语在最后，说话内容放前面，末尾提示语后直接打句号（。）！' }
+    ];
+
+    const READING_LAB_TEXT = {
+      title: '课内外阅读精炼 · 《秋天的银杏树》',
+      paragraphs: [
+        '① 校园角落里有一棵高大的银杏树，它像一位忠诚的卫士守护着我们。',
+        '② 深秋时节，银杏树披上了金黄的新装，美得令人陶醉。你看，每一片叶子都像一把小巧精致的金扇子，扇呀扇呀，扇走了夏天的炎热。微风拂过，无数把“小扇子”在阳光下翩翩起舞，有的轻轻打着转儿飘落下来，像一只只金色的蝴蝶飞进草坪；有的悄悄落在同学们的肩膀上，好像在和我们说悄悄话。',
+        '③ 踩在铺满银杏叶的小路上，发出“沙沙”的响声，那是秋天在为我们弹奏美妙的乐曲呢！'
+      ],
+      drills: [
+        { q: '第②自然段是围绕哪一句话（中心句）来写的？', a: '深秋时节，银杏树披上了金黄的新装，美得令人陶醉。', formula: '【找中心句公式】先看段首第1句和段尾最后1句！第②段后面所有句子都在写银杏叶多美，所以首句就是中心句（总起句）！' },
+        { q: '文中“翩翩起舞”是什么意思？你用了什么方法理解它？', a: '形容银杏叶随风轻快地飘动，就像优美地跳舞一样。方法：拆字法（翩翩=轻快，起舞=跳舞）+ 联系上下文“微风拂过、打着转儿飘落”。', formula: '【解词4大法宝】①拆字组词 ②找近义词 ③联系上下文 ④结合生活实际！考场写出“本义+文中指什么”必拿满分！' },
+        { q: '文中画线的“小扇子”指的是什么？这样写有什么好处？', a: '指的是银杏叶。运用了比喻的修辞手法，生动形象地写出了银杏叶的形状像扇子、颜色金黄的特点，表达了作者对银杏树的喜爱之情。', formula: '【赏析修辞万能公式】“运用了（比喻/拟人）修辞 + 把A比作B（把A当作人写） + 生动形象地写出了A的（形状/颜色/动态）特点 + 表达了作者的喜爱之情！”' }
+      ]
+    };
+
+    const ESSAY_TEMPLATES = [
+      {
+        id: 'e1', title: '《猜猜他是谁》（写人必考）', unit: '第一单元',
+        boring: '我的好朋友个子不高，戴着眼镜。他很爱看书，下课总在看书。他也很乐于助人，上次我忘带橡皮他借给了我。',
+        vivid: '他个子不算高，圆圆的鼻梁上架着一副黑框眼镜，笑起来眼睛眯成两道弯弯的月牙。他是个名副其实的“小书虫”！记得上周课间，教室里闹哄哄的，他却一动不动地趴在桌上，双手紧捧着《十万个为什么》，连我拍他肩膀都没听见，嘴里还小声嘀咕着：“原来企鹅不怕冷是因为羽毛呀！”不仅如此，他还特别热心肠……你猜出他是谁了吗？',
+        blocks: ['① 悬念开头：先抓1~2个最显眼的外貌特征（别从头发写到鞋子！）', '② 核心特长/性格：用“外号法”（小书虫/飞毛腿/开心果）点明特点', '③ 具体一件事：加入“动作 + 语言 + 神态”细节把画面写活！', '④ 互动结尾：绝不出现名字，用反问句“你能猜出他是谁吗？”收尾！'],
+        goldWords: ['炯炯有神', '名副其实', '津津有味', '聚精会神', '眉飞色舞', '热心肠']
+      },
+      {
+        id: 'e2', title: '《这儿真美》（写景必考）', unit: '第六单元',
+        boring: '秋天到了，公园很美。树叶黄了，落到地上。花也开了，很香。湖水很清，有很多人在玩。公园真美啊！',
+        vivid: '秋天的湿地公园，简直是一幅打翻了颜料盘的油画！走进大门，最引人注目的是那片金灿灿的银杏林。一阵秋风拂过，片片“金扇子”打着旋儿飘落，给小路铺上了一层松软的金色地毯，踩上去发出“沙沙”的轻响。不远处的菊花也不甘示弱，红的似火、黄的赛金，空气中弥漫着淡淡的清香，真让人流连忘返！',
+        blocks: ['① 中心句开头（直接套用第六单元语文要素！）：如“秋天的XX真是美极了！”', '② 按顺序游览：走进大门 → 抬头看树 → 低头看花草 → 远望湖水', '③ 五感放大镜：视觉(颜色/形状) + 听觉(沙沙/鸟鸣) + 嗅觉(清香) + 触觉(凉爽)', '④ 抒情结尾：呼应开头，“我爱这如画的XX！”'],
+        goldWords: ['五彩缤纷', '层林尽染', '金桂飘香', '波光粼粼', '流连忘返', '美不胜收']
+      },
+      {
+        id: 'e3', title: '《我来编童话》（想象必考）', unit: '第三/四单元',
+        boring: '森林里有一只小熊和一只小兔。有一天小熊生病了，小兔来看他，给他带了蜂蜜，小熊很开心，病好了。',
+        vivid: '在一个阳光明媚的清晨，爱睡懒觉的小熊胖胖突然打起了大喷嚏：“阿嚏！”原来他感冒了。好朋友小白兔跳跳拎着一篮刚采的野草莓急匆匆地赶来，关切地说：“胖胖，快盖好被子！”说完，跳跳不仅用蒲公英泡了热茶，还给胖胖讲了一个又一个搞笑的森林趣事。胖胖笑得前仰后合，神奇的是，他的感冒竟然好了一大半！',
+        blocks: ['① 设定主角+性格：给动物起可爱名字并贴标签（如“粗心的小猴”“热心的啄木鸟”）', '② 制造小麻烦（冲突）：迷路、生病、比赛输了、东西丢了', '③ 一波三折解决：至少写 2 次尝试 + 人物对话（用好引号标点！）', '④ 温暖道理结尾：学会分享 / 团结力量大 / 懂得坚持！'],
+        goldWords: ['阳光明媚', '急匆匆', '灵机一动', '垂头丧气', '欢呼雀跃', '恍然大悟']
+      },
+      {
+        id: 'e4', title: '《那次玩得真高兴》（记事必考）', unit: '第八单元',
+        boring: '星期天爸爸带我去放风筝。我拉着线跑，风筝飞起来了，飞得很高，我非常高兴。',
+        vivid: '上周日，碧空如洗，我和爸爸带着一只“大老鹰”风筝来到草坪。刚开始，我拼命往前跑，可风筝像个调皮的孩子，刚升起一米就“啪”地一头栽进草丛里！我急得满头大汗。爸爸笑着教我：“要逆风跑，一拉一放！”第二次，一阵微风吹来，我一边奔跑一边轻轻拽线，“大老鹰”呼地一下乘风直上，在蓝天白云间自由翱翔！我欢呼着跳了起来，心里像吃了蜜一样甜！',
+        blocks: ['① 交代时间地点人物 + 心情铺垫', '② 制造小波折：第一次失败（急得直跺脚/垂头丧气）让文章有起伏！', '③ 慢镜头写成功：把“怎么玩、动作、声音、笑声”拆成3个连续动作写！', '④ 真情收尾：点明为什么“真高兴”！'],
+        goldWords: ['碧空如洗', '迫不及待', '手忙脚乱', '全神贯注', '欢呼雀跃', '意犹未尽']
+      }
+    ];
+
+    // =========================================================================
+    // 5. CURATED 56-QUESTION MASTER BANK (Lv.1 固本 / Lv.2 排雷 / Lv.3 清北拔高)
+    // =========================================================================
+    const STATIC_QUESTIONS = [
+      // ---------------- M1: 字词基础 (12题) ----------------
+      {
+        id: 'c1_b1', mod: 'm1', level: 1, type: 'choice', tag: '多音字·放假',
+        prompt: `下列词语中，加点字“<strong>假</strong>”读音与“${KW('放假')}”完全相同的一项是（ ）。`,
+        hint: '提示：“放假”表示按规定休息的日子，读第四声 jià；看看哪个词也是休息/请假的意思？',
+        options: ['真假', '假装', '假期', '假如'], answer: 2,
+        tip: '据义定音：与“休假、请假”有关读 jià；表示“不真实、假设”读 jiǎ！',
+        steps: ['• 放假(jià)、假期(jià) — 休息日。', '• 真假、假装、假如均读 jiǎ。'],
+        trap: '“假扮、假山、假装”全是 jiǎ，只有跟放假相关的才读 jià！',
+        chant: '放假请假读四声(jià)，真假假装读三声(jiǎ)！'
+      },
+      {
+        id: 'c1_b2', mod: 'm1', level: 1, type: 'choice', tag: '多音字·背诵',
+        prompt: `在句子“孙中山把课文${KW('背')}得一字不漏，然后${KW('背')}起书包回家了”中，两个“背”的读音依次是（ ）。`,
+        hint: '提示：用“据义定音”！第一个“背”是“背诵”，第二个“背”是“用肩膀驮东西”，想一想它们的声调分别是几声？',
+        options: ['bēi，bèi', 'bèi，bēi', 'bèi，bèi', 'bēi，bēi'], answer: 1,
+        tip: '动作“用脊背驮”读第一声 bēi；“背诵、后背、背景”读第四声 bèi！',
+        steps: ['1. 背课文(背诵) = bèi。', '2. 背书包(用背驮) = bēi。'],
+        trap: '很容易把“背书包”错读成 bèi，记住“肩背重物用一声”！',
+        chant: '背书包背重物读一声(bēi)，背诵后背读四声(bèi)！'
+      },
+      {
+        id: 'c1_b3', mod: 'm1', level: 1, type: 'input', tag: '看拼音写词语',
+        prompt: '看拼音写词语（注意笔画别漏）：<code>fú zhuāng</code>（穿在身上的衣裳）',
+        hint: '提示：第一单元《大青树下的小学》高频词，第一个字是月字旁，第二个字上面是“壮”下面是“衣”！',
+        answer: '服装',
+        tip: '“服”字月字旁，“装”上面“壮”下面“衣”！',
+        steps: ['fú → 服，zhuāng → 装 ⇒ 服装。'],
+        trap: '千万别把“服装”写成“服壮”或把“服”写错边！',
+        chant: '壮字下面盖件衣，穿在身上是服装！'
+      },
+      {
+        id: 'c1_b4', mod: 'm1', level: 1, type: 'choice', tag: '口字旁归类·园地三',
+        prompt: `语文园地三学过很多“口”字旁的字。下面哪一组字全部表示${KW('吃的动作')}？`,
+        hint: '提示：做做动作体会一下——哪一组全部是用嘴巴吃东西？',
+        options: ['咬、叼、嚼、咽', '叫、喊、嚷、吼', '啪、哗、吱、嗡', '咬、喊、啪、吞'], answer: 0,
+        tip: '语文园地三必考！口字旁分三类：①吃的动作(咬叼嚼咽啃吞含)；②叫唤(叫喊嚷吼吵啼唤)；③拟声(啪哗吱嗡嘟嘀)！',
+        steps: ['A 全是吃的动作 ✓；B 全是叫唤；C 全是拟声词；D 混杂。'],
+        trap: '“啼、唤”属于叫唤，不是拟声词！',
+        chant: '口字旁分三大队：一吃二叫三拟声！'
+      },
+      {
+        id: 'c1_t1', mod: 'm1', level: 2, type: 'choice', tag: '易错字辨析',
+        prompt: `下面四组词语中，${KW('完全没有错别字')}的一组是（ ）。`,
+        hint: '提示：逐字揪错！查查“穿带/穿戴”“暴风雨/爆风雨”“脑袋/脑代”哪组全写对了！',
+        options: ['穿带、荒野、规则', '凌乱、颜料、暴风雨', '爆风雨、融化、翠绿', '优美、脑代、演奏'], answer: 1,
+        tip: '期末选择题头号易错点：专查同音形近字！',
+        steps: ['A.“穿带”应为“穿戴”；', 'B.凌乱、颜料、暴风雨 全部正确 ✓；', 'C.“爆风雨”应为“暴风雨”；', 'D.“脑代”应为“脑袋”。'],
+        trap: '“戴”用于穿戴/戴帽，“带”用于皮带/带领！',
+        chant: '穿戴用戴，暴风用暴，脑袋衣底不写代！'
+      },
+      {
+        id: 'c1_t2', mod: 'm1', level: 2, type: 'choice', tag: '多音字·中与处',
+        prompt: `下列加横线字读音${KW('全部正确')}的一项是（ ）。`,
+        hint: '提示：据义定音！“百发百中”指打中目标，“处罚/处理”是动词，“到处”是名词指地方，逐项排查！',
+        options: [
+          '百发百<u>中</u>(zhōng) 、 到<u>处</u>(chǔ)',
+          '百发百<u>中</u>(zhòng) 、 <u>处</u>罚(chǔ)',
+          '<u>中</u>弹(zhōng) 、 <u>处</u>理(chù)',
+          '茶<u>几</u>(jǐ) 、 <u>答</u>应(dá)'
+        ], answer: 1,
+        tip: '攻克三上最难多音字组合！',
+        steps: ['• 百发百中(zhòng，打中)、中弹(zhòng)；', '• 处罚(chǔ，动词)、处理(chǔ)、到处(chù，名词地方)；', '• 茶几(jī，小桌子)、答应(dā)！所以 B 全对 ✓！'],
+        trap: '“茶几、几乎”读 jī；“答应”读 dā ying，而“回答”读 dá！',
+        chant: '打中读zhòng，动词处理读chǔ，名词地方读chù，茶几几乎都读jī！'
+      },
+      {
+        id: 'c1_t3', mod: 'm1', level: 2, type: 'choice', tag: '成语分类·园地一/二/四',
+        prompt: `“摇头晃脑、张牙舞爪、提心吊胆”这组词语的共同特点是（ ）。`,
+        hint: '提示：圈出每个词里的第 1 个字和第 3 个字：头、脑、牙、爪、心、胆！',
+        options: ['都描写秋天景色', '都含有数字', '都含有身体部位名称', '都是表示声音的词'], answer: 2,
+        tip: '语文园地一必考词串：含身体部位的四字词（且常与人的动作或心理状态有关）！',
+        steps: ['头、脑、牙、爪、心、胆全是人或动物的身体部位！'],
+        trap: '考场常考仿写：再背 2 个——面红耳赤、手忙脚乱、眼疾手快、口干舌燥！',
+        chant: '园地一记身体词：面红耳赤手忙脚乱，提心吊胆眼疾手快！'
+      },
+      {
+        id: 'c1_t4', mod: 'm1', level: 2, type: 'input', tag: '看拼音写高频易错词',
+        prompt: '看拼音写词语（注意第一个字是两点水偏旁）：<code>líng luàn</code>（不整齐、没有秩序）',
+        hint: '提示：第二单元《铺满金色巴掌的水泥道》重点词，形容梧桐树叶排列不整齐，第一个字左边是两点水“冫”！',
+        answer: '凌乱',
+        tip: '“凌”两点水+土+八+夂，不要写成三点水！',
+        steps: ['líng → 凌，luàn → 乱 ⇒ 凌乱。'],
+        trap: '和“冷、凉、冰、准、凝”一样，全是两点水家族！',
+        chant: '凌乱寒冷与准备，两点水家族手拉手！'
+      },
+      {
+        id: 'c1_t5', mod: 'm1', level: 2, type: 'choice', tag: '多音字·骨与参与兴',
+        prompt: `给下列加标红字选正确读音：一${KW('骨')}碌、海${KW('参')}、${KW('兴')}高采烈。依次是（ ）。`,
+        hint: '提示：“一骨碌”读一声，“海参”是一种海鲜珍品（不是参加），“兴高采烈”指高兴（和“兴奋”声调相反）！',
+        options: ['gū，cān，xīng', 'gū，shēn，xìng', 'gǔ，shēn，xìng', 'gǔ，cān，xīng'], answer: 1,
+        tip: '三大高失分多音字打包通关！',
+        steps: ['1. 一骨碌(gū lu)；2. 海参/人参(shēn)；3. 兴高采烈/高兴(xìng，注意兴奋读 xīng！)。'],
+        trap: '“兴奋”读 xīng，而“高兴、兴高采烈”读 xìng，考场最易混！',
+        chant: '海参人参读shēn，高兴读xìng，兴奋读xīng！'
+      },
+      {
+        id: 'c1_p1', mod: 'm1', level: 3, type: 'choice', tag: '清北拔高·语境选成语',
+        prompt: `填入横线最恰当的一组词语是：金秋十月，果园里（ ），稻田里（ ），远山枫叶（ ），真是丰收的好季节！`,
+        hint: '提示：果园结满果子、稻田粮食丰收、远山枫树像染红了一样，对应哪三个秋景成语？',
+        options: [
+          '果实累累、五谷丰登、层林尽染',
+          '天高云淡、秋风习习、一叶知秋',
+          '百发百中、四通八达、七上八下',
+          '春暖花开、骄阳似火、冰天雪地'
+        ], answer: 0,
+        tip: '语文园地二 9 个秋景成语活学活用：按“天气—景物—丰收”精准匹配语境！',
+        steps: ['• 果园 ⇒ 果实累累；• 稻田 ⇒ 五谷丰登；• 远山红叶 ⇒ 层林尽染！'],
+        trap: '注意“果实累累”的“累”读 léi（不是 lèi 也不是 lěi）！',
+        chant: '天气高淡习，景物叶桂染，丰收五谷累累实！'
+      },
+      {
+        id: 'c1_p2', mod: 'm1', level: 3, type: 'choice', tag: '清北拔高·词义辨析',
+        prompt: `下列句子中，“<strong>新鲜</strong>”一词的意思与“${KW('有新鲜感的词语')}”中“新鲜”意思相同的是（ ）。`,
+        hint: '提示：“新鲜感”不是指食物没变质，也不是指空气清新，而是指“少见、新奇、引人注意”！',
+        options: [
+          '妈妈从菜市场买回来很多新鲜的青菜。',
+          '清晨，公园里的空气十分新鲜。',
+          '在乡下奶奶家，城里孩子觉得什么事儿都很新鲜。',
+          '这条鱼刚捞上来，非常新鲜。'
+        ], answer: 2,
+        tip: '一词多义高频拔高题！区分“食物未变质 / 空气清新 / 少见新奇”三种义项！',
+        steps: ['A/D 指食物没变质；B 指空气清净；C 指少见、新奇，与“新鲜感”完全一致 ✓！'],
+        trap: '绝不能只凭第一印象乱选，要把三种义项代入句子检验！',
+        chant: '一词多义放句读，换词代入最靠谱！'
+      },
+      {
+        id: 'c1_p3', mod: 'm1', level: 3, type: 'input', tag: '清北拔高·易错词默写',
+        prompt: '看拼音写词语（注意第一个字底部是“氺”不是“水”，也别写成火字旁）：<code>bào fēng yǔ</code>',
+        hint: '提示：第四单元《总也倒不了的老屋》高频听写易错词，小猫请求老屋再站一个晚上，就是为了躲避这种猛烈的恶劣天气！',
+        answer: '暴风雨',
+        tip: '“暴”上面日+共，下面氺（竖钩+左两点+右两点）！',
+        steps: ['bào → 暴，fēng → 风，yǔ → 雨 ⇒ 暴风雨。'],
+        trap: '常被写成同音错字“爆风雨”！狂风暴雨是“暴”，爆炸鞭炮才是火字旁“爆”！',
+        chant: '太阳底下共淋雨，暴风骤雨不用火！'
+      },
+
+      // ---------------- M2: 病句修改与标点 (9题) ----------------
+      {
+        id: 'c2_b1', mod: 'm2', level: 1, type: 'choice', tag: '三大修改符号',
+        prompt: '在修改病句“菜园里有土豆、黄瓜、西瓜和西红柿”时，要把不属于蔬菜的“西瓜”去掉，应该使用哪种修改符号？',
+        hint: '提示：把多余或不该出现的内容去掉，对应哪一个符号的名字？',
+        options: ['改正符号', '增补符号', '删除符号', '对调符号'], answer: 2,
+        tip: '语文园地三必背 3 大修改符号：错字/错词用【改正】、缺字用【增补】、多余/归类错用【删除】！',
+        steps: ['“西瓜”是水果不是蔬菜，属于归类不当，直接用【删除符号】删去“、西瓜”。'],
+        trap: '别把“删除符号”和“改正符号”搞混！删掉不换新词用删除，替换新词才用改正！',
+        chant: '错字用改正，漏字用增补，多余归类错，统统用删除！'
+      },
+      {
+        id: 'c2_b2', mod: 'm2', level: 1, type: 'choice', tag: '引号标点·提示语在前',
+        prompt: `给下面的句子加上标点，完全正确的是（ ）。<br><code>蚂蚁队长说 照样要受处罚</code>`,
+        hint: '提示：提示语“蚂蚁队长说”在最前面，后面要打冒号和前引号！',
+        options: [
+          '蚂蚁队长说，“照样要受处罚。”',
+          '蚂蚁队长说：“照样要受处罚。”',
+          '蚂蚁队长说：“照样要受处罚”。',
+          '“蚂蚁队长说：照样要受处罚。”'
+        ], answer: 1,
+        tip: '提示语在前：“说”后面打冒号（：），引语完整独立，句号放后引号里面！',
+        steps: ['蚂蚁队长说：“照样要受处罚。” ✓'],
+        trap: '注意 C 选项把句号放到引号外面了，完整独立引用时句末标点必须在后引号里面！',
+        chant: '提示在前冒号引，句末标点进引号！'
+      },
+      {
+        id: 'c2_t1', mod: 'm2', level: 2, type: 'choice', tag: '引号标点·提示语在中(必考坑)',
+        prompt: `下面句子中，标点符号使用${KW('完全正确')}的是（ ）。`,
+        hint: '提示：重点检查“提示语在中间”时，提示语后面该打冒号还是逗号？',
+        options: [
+          '“救命啊！”红头拼命地叫起来：“谁来救救我？”',
+          '“救命啊！”红头拼命地叫起来，“谁来救救我？”',
+          '“救命啊！”红头拼命地叫起来。“谁来救救我？”',
+          '“不要紧，”爸爸笑着说：“下次加油！”'
+        ], answer: 1,
+        tip: '语文园地四头号扣分王！提示语夹在说话中间，提示语后面必须用逗号（，），绝不能用冒号！',
+        steps: ['A/D 错在中间用了冒号；C 错用了句号；B 用了逗号，完全正确 ✓！'],
+        trap: '90% 的孩子习惯一见“说/叫”就打冒号！记住口诀：“前冒、中逗、后句”！',
+        chant: '提示语站位口诀：在前打冒号，在中打逗号，在后打句号！'
+      },
+      {
+        id: 'c2_t2', mod: 'm2', level: 2, type: 'choice', tag: '病句诊断·搭配不当',
+        prompt: `病句“他穿着一件灰色的上衣，一顶蓝色的帽子”的主要病因和改法是（ ）。`,
+        hint: '提示：上衣可以“穿着”，那帽子能“穿着”吗？',
+        options: [
+          '用词重复，删去“蓝色的”',
+          '搭配不当/成分残缺，在“一顶”前增补“戴着”',
+          '词序颠倒，把上衣和帽子调换位置',
+          '没有病句，非常通顺'
+        ], answer: 1,
+        tip: '语文园地三课本原题！检查动宾搭配：“穿”不能搭配“帽子”！',
+        steps: ['在“一顶”前用增补符号加上“戴着” ⇒ 他穿着一件灰色的上衣，戴着一顶蓝色的帽子。'],
+        trap: '注意“戴着”的“戴”别写成“带”！',
+        chant: '穿衣戴帽不混搭，漏掉动词快增补！'
+      },
+      {
+        id: 'c2_t3', mod: 'm2', level: 2, type: 'choice', tag: '病句诊断·语义重复',
+        prompt: `下列句子中，${KW('没有语病')}的一项是（ ）。`,
+        hint: '提示：排查“估计/大概”重复、“水果/黄瓜”归类错、“全部/只有”前后矛盾！',
+        options: [
+          '我估计他今天大概不会来了。',
+          '超市里摆着苹果、香蕉、橘子和黄瓜等水果。',
+          '全班同学都交了作业，只有乐乐忘记交了。',
+          '微风吹过，金黄的稻穗轻轻摇摆起来。'
+        ], answer: 3,
+        tip: '三大必考病句一次排雷：语义重复、归类不当、前后矛盾！',
+        steps: ['A “估计/大概”重复；B “黄瓜”是蔬菜不是水果；C “都/只有”矛盾；D 通顺优美 ✓！'],
+        trap: '读病句最好的方法是在心里默读一遍，顺着逻辑找“打架”或“啰嗦”的词！',
+        chant: '查病句三板斧：一查啰嗦重复，二查归类错位，三查前后打架！'
+      },
+      {
+        id: 'c2_t4', mod: 'm2', level: 2, type: 'choice', tag: '园地七·“得”字短语',
+        prompt: `下面使用“<strong>得</strong>”字描写人物或事物状态的句子，最生动恰当的是（ ）。`,
+        hint: '提示：“得”字后面用来补充说明前面动作/状态的程度有多厉害！',
+        options: [
+          '王老师急得直跺脚。',
+          '王老师得急直跺脚。',
+          '王老师急的直跺脚。',
+          '小家伙摔地满身是泥。'
+        ], answer: 0,
+        tip: '语文园地七必考！形容词/动词 + “得” + 程度描写（如：跑得像兔子一样快、急得直跺脚、笑得前仰后合）！',
+        steps: ['“急”是状态，后面用双人旁“得”连接程度描写“直跺脚” ✓！'],
+        trap: '区分“的/地/得”：白勺“的”连名词，土也“地”连动词前，双人“得”连动词/形容词后！',
+        chant: '名词前面白勺的，动词前面土也地，动词后面双人得！'
+      },
+      {
+        id: 'c2_p1', mod: 'm2', level: 3, type: 'choice', tag: '清北拔高·顶真修辞仿写',
+        prompt: `语文园地七：“小溪淙淙，流向河流；河流潺潺，流向大海；大海哗哗，汹涌澎湃。”下面哪一句运用了完全相同的${KW('顶真')}写法？`,
+        hint: '提示：观察上一句的结尾词是不是正好成了下一句的开头词（河流→河流，大海→大海）？',
+        options: [
+          '秋天来了，树叶黄了，大雁南飞了。',
+          '遥远的夜空有一个弯弯的月亮，弯弯的月亮下面是那弯弯的小桥，弯弯的小桥旁边有一条弯弯的小船。',
+          '西沙群岛的鱼有的全身布满彩色的条纹，有的头上长着一簇红缨。',
+          '风一吹，柳树就跳起了优美的舞蹈。'
+        ], answer: 1,
+        tip: '“顶真”（首尾相连）是语文园地七的压轴仿写考点！前句尾词作后句首词，读起来一气呵成！',
+        steps: ['B 中“弯弯的月亮→弯弯的月亮”“弯弯的小桥→弯弯的小桥”首尾紧扣，正是顶真 ✓！'],
+        trap: '别和排比（A/C）或拟人（D）混淆！',
+        chant: '前句尾巴变后头，首尾相接叫顶真！'
+      },
+      {
+        id: 'c2_p2', mod: 'm2', level: 3, type: 'choice', tag: '清北拔高·修改病段',
+        prompt: `下面这段话共有几处语病？<br><code>今天早晨，我背着书包和红领巾去上学。在路上，我碰见了以经很久不见的好朋友小明。</code>`,
+        hint: '提示：细心找两处：①红领巾能“背着”吗？②“以经”的“以”对吗？',
+        options: ['1 处', '2 处', '3 处', '没有语病'], answer: 1,
+        tip: '病段修改逐句扫描：先查错别字，再查搭配与逻辑！',
+        steps: ['第1处：红领巾应是“戴着”不是“背着”（搭配不当，增补“戴着”）；', '第2处：“以经”是错别字，应改为“已经”！共 2 处。'],
+        trap: '病段题一定要一个词一个词拿笔指着读，绝不放过隐藏错别字！',
+        chant: '修改病段慢慢扫，一查错字二查搭，三查标点漏没漏！'
+      },
+      {
+        id: 'c2_p3', mod: 'm2', level: 3, type: 'choice', tag: '清北拔高·提示语在后',
+        prompt: `把“<code>妈妈温柔地说：“天冷了，记得多穿件外套。”</code>”改为${KW('提示语在末尾')}，标点完全正确的是（ ）。`,
+        hint: '提示：说话内容移到最前面，末尾“妈妈温柔地说”后面直接打句号！',
+        options: [
+          '“天冷了，记得多穿件外套。”妈妈温柔地说。',
+          '“天冷了，记得多穿件外套”，妈妈温柔地说。',
+          '“天冷了，记得多穿件外套。”妈妈温柔地说：',
+          '“天冷了，记得多穿件外套，”妈妈温柔地说。'
+        ], answer: 0,
+        tip: '提示语在末尾：前引号内完整说话打句号，末尾提示语后直接打句号！',
+        steps: ['“天冷了，记得多穿件外套。”妈妈温柔地说。 ✓'],
+        trap: '切忌把引号里的句号漏掉或改成逗号！',
+        chant: '前冒中逗后打句，提示在尾句号收！'
+      },
+
+      // ---------------- M3: 古诗·《司马光》·日积月累 (12题) ----------------
+      {
+        id: 'c3_b1', mod: 'm3', level: 1, type: 'choice', tag: '古诗名句字义·必考',
+        prompt: `杜牧《山行》“停车${KW('坐')}爱枫林晚，霜叶红于二月花”中，“<strong>坐</strong>”的意思是（ ）。`,
+        hint: '提示：诗人停下马车，是“因为”喜爱傍晚的枫树林！',
+        options: ['坐下休息', '因为', '座位', '乘车'], answer: 1,
+        tip: '三年级上册古诗第 1 高频字义考点：“坐” = 因为！',
+        steps: ['停车坐爱枫林晚 = 停下马车是因为喜爱傍晚的枫树林！'],
+        trap: '千万别按现代汉语理解为“坐下来”！',
+        chant: '停车坐爱枫林晚，“坐”是“因为”记心间！'
+      },
+      {
+        id: 'c3_b2', mod: 'm3', level: 1, type: 'input', tag: '古诗情境默写·山行',
+        prompt: '情境默写：深秋傍晚，满山经霜的红枫叶比二月春花还要艳丽，正如杜牧在《山行》中所写：“停车坐爱枫林晚，__________。”（填下句7字，不带标点）',
+        hint: '提示：经霜打过的枫叶比二月的花还要红……',
+        answer: '霜叶红于二月花',
+        tip: '默写务必查易错字：“霜”是雨字头+相，“于”不是“与”！',
+        steps: ['停车坐爱枫林晚，霜叶红于二月花。'],
+        trap: '最易把“红于”写成“红与”，把“霜”写漏笔画！',
+        chant: '白云生处有人家，霜叶红于二月花！'
+      },
+      {
+        id: 'c3_b3', mod: 'm3', level: 1, type: 'choice', tag: '文言文《司马光》实词',
+        prompt: `文言文《司马光》中，“众${KW('皆')}弃去”的“<strong>皆</strong>”和“足跌${KW('没')}水中”的“<strong>没</strong>”分别是什么意思？`,
+        hint: '提示：“皆”是全、都；“没(mò)”是淹没！',
+        options: ['大家；没有', '全、都；淹没', '立刻；没有', '全、都；没落'], answer: 1,
+        tip: '《司马光》全文仅 30 字，每个实词都必须倒背如流！',
+        steps: ['• 皆 = 全、都（其他孩子全都抛下他跑了）；', '• 没(mò) = 淹没（失足跌落水中被淹没）。'],
+        trap: '“没”在这里读 mò（淹没），不能读 méi（没有）！',
+        chant: '众皆弃去皆是全，足跌没水读mò淹！'
+      },
+      {
+        id: 'c3_b4', mod: 'm3', level: 1, type: 'input', tag: '日积月累·说理名言',
+        prompt: '情境填空：遇事讲道理才能分清是非，正如谚语所说：“灯不拨不亮，__________。”（填下句5字，不带标点）',
+        hint: '提示：道理不经过辩论就弄不明白……',
+        answer: '理不辩不明',
+        tip: '语文园地三必背说理名言！注意“辩”中间是言字旁“讠”（用语言辩论）！',
+        steps: ['灯不拨不亮，理不辩不明。'],
+        trap: '头号错别字坑：把“辩”写成“辨”（中间两点一撇）或“瓣”！记住“用嘴辩论中间言”！',
+        chant: '言辩论、刀分辨、瓜花瓣，理不辩不明中间言！'
+      },
+      {
+        id: 'c3_t1', mod: 'm3', level: 2, type: 'choice', tag: '古诗易错字辨析',
+        prompt: `下列古诗名句中，${KW('没有错别字')}的一项是（ ）。`,
+        hint: '提示：查查“白云深处/生处”“歌声震/振林樾”“荷尽已无晴/擎雨盖”！',
+        options: [
+          '远上寒山石径斜，白云深处有人家。',
+          '牧童骑黄牛，歌声震林樾。',
+          '荷尽已无晴雨盖，菊残犹有傲霜枝。',
+          '两岸青山相对出，孤帆一片日边来。'
+        ], answer: 3,
+        tip: '把全册最爱考的三大古诗错字陷阱一网打尽！',
+        steps: ['A.“深处”应为“生处”；', 'B.“震林樾”应为“振林樾”；', 'C.“晴雨盖”应为“擎雨盖”；', 'D.完全正确 ✓！'],
+        trap: '这三处错别字在期末卷默写里几乎年年“收割”半个班！',
+        chant: '白云生处不是深，歌声振林提手振，擎雨盖举手擎！'
+      },
+      {
+        id: 'c3_t2', mod: 'm3', level: 2, type: 'input', tag: '日积月累·团结谚语',
+        prompt: '拔河比赛前，班长用一句谚语鼓励大家齐心协力克服困难：“__________，泰山移。”（填前3字）',
+        hint: '提示：大家的心团结一致，连泰山都能移动！',
+        answer: '人心齐',
+        tip: '语文园地四团结谚语全集：人心齐，泰山移 / 二人同心，其利断金 / 三个臭皮匠，顶个诸葛亮 / 一个篱笆三个桩，一个好汉三个帮！',
+        steps: ['人心齐，泰山移。'],
+        trap: '不要把“泰山”的“泰”下面“氺”写成“水”！',
+        chant: '人心齐泰山移，二人同心其利断金！'
+      },
+      {
+        id: 'c3_t3', mod: 'm3', level: 2, type: 'choice', tag: '文言文《司马光》断句',
+        prompt: `朗读文言文《司马光》时，下面停顿节奏${KW('最恰当')}的是（ ）。`,
+        hint: '提示：按意思停顿——“司马光 / 拿着石头 / 砸大瓮 / 砸破了它”！',
+        options: [
+          '光持 / 石击 / 瓮破之',
+          '光 / 持石 / 击瓮 / 破之',
+          '光持石击 / 瓮破 / 之',
+          '光持石 / 击瓮破 / 之'
+        ], answer: 1,
+        tip: '文言文停顿秘诀：谁（主语） / 做什么（动作1） / 做什么（动作2） / 结果！',
+        steps: ['光(主语) / 持石(拿石) / 击瓮(砸瓮) / 破之(砸破它) ✓！'],
+        trap: '不能把动宾词组“持石”“击瓮”“破之”拦腰切开！',
+        chant: '文言断句按意思，主语动作分清楚！'
+      },
+      {
+        id: 'c3_t4', mod: 'm3', level: 2, type: 'choice', tag: '古诗比喻赏析·望洞庭',
+        prompt: `刘禹锡《望洞庭》“遥望洞庭山水翠，白银盘里一青螺”中，“<strong>白银盘</strong>”和“<strong>青螺</strong>”分别比喻（ ）。`,
+        hint: '提示：银白色平静的水面像银盘，里面托着的翠绿小山像青螺！',
+        options: [
+          '月亮；渔船',
+          '洞庭湖水面；洞庭湖中的君山',
+          '白云；青蛙',
+          '雪山；荷叶'
+        ], answer: 1,
+        tip: '2025新版三上必考名句赏析！',
+        steps: ['白银盘 = 月色下平静银白的洞庭湖面；青螺 = 湖中翠绿小巧的君山！'],
+        trap: '牢记《望洞庭》里有两个绝妙比喻：①未磨铜镜(湖面)；②白银盘(湖面)与一青螺(君山)！',
+        chant: '白银盘是洞庭水，青螺就是湖中君山！'
+      },
+      {
+        id: 'c3_t5', mod: 'm3', level: 2, type: 'choice', tag: '日积月累·仁爱名言',
+        prompt: `告诉我们要用友善温暖的话语待人、绝不能出言伤害别人的名言是（ ）。`,
+        hint: '提示：想想《荀子》里把“善言”比作暖和的布帛，把“恶言”比作尖锐矛戟的名句！',
+        options: [
+          '有理走遍天下，无理寸步难行。',
+          '与人善言，暖于布帛；伤人以言，深于矛戟。',
+          '一时强弱在于力，万古胜负在于理。',
+          '一个篱笆三个桩，一个好汉三个帮。'
+        ], answer: 1,
+        tip: '第八单元日积月累仁爱四句必背：爱人若爱其身 / 不迁怒，不贰过 / 仁者爱人，有礼者敬人 / 与人善言，暖于布帛；伤人以言，深于矛戟！',
+        steps: ['善言如布帛温暖，恶言如矛戟伤人，完美对应题干 ✓！'],
+        trap: '注意“不迁怒，不贰过”的意思是：不把怒气发泄到别人身上，不犯同样的错误！',
+        chant: '善言暖布帛，伤言深矛戟，不迁怒不贰过！'
+      },
+      {
+        id: 'c3_p1', mod: 'm3', level: 3, type: 'input', tag: '清北拔高·情境默写西湖',
+        prompt: '情境默写：来到杭州西湖，无论晴天波光粼粼还是雨天山色朦胧都美极了，难怪苏轼赞叹：“欲把西湖比西子，__________。”（填下句7字，不带标点）',
+        hint: '提示：无论是淡雅的装扮还是浓艳的修饰，都非常相宜……',
+        answer: '淡妆浓抹总相宜',
+        tip: '写景名句考场高频默写！',
+        steps: ['欲把西湖比西子，淡妆浓抹总相宜。'],
+        trap: '易错字：“妆”左边两点一竖+女，“抹”提手旁+末（上横长下横短）！',
+        chant: '水光潋滟山空蒙，淡妆浓抹总相宜！'
+      },
+      {
+        id: 'c3_p2', mod: 'm3', level: 3, type: 'choice', tag: '清北拔高·诗情对比',
+        prompt: `同样是李白写长江的诗，《早发白帝城》“两岸猿声啼不住，轻舟已过万重山”主要表现了诗人当时怎样的心情？`,
+        hint: '提示：诗人刚刚遇赦重获自由，顺江东下，小船飞快穿过万重山，心情是悲伤还是无比轻快喜悦？',
+        options: ['依依不舍、悲伤忧愁', '遇赦归来的无比轻快与喜悦', '对旅途危险的恐惧害怕', '思念故乡的孤寂凄凉'], answer: 1,
+        tip: '借景抒情必考！“轻舟”不仅写船轻快，更写诗人心情轻松愉悦！',
+        steps: ['用猿声未停、轻舟已过万重山的夸张速度，烘托李白遇赦后的畅快喜悦！'],
+        trap: '别看到“猿声”就误判为悲伤，要结合“轻舟、彩云间、一日还”的明快基调！',
+        chant: '彩云轻舟一日还，满诗都是畅快欢！'
+      },
+      {
+        id: 'c3_p3', mod: 'm3', level: 3, type: 'choice', tag: '清北拔高·文言代词',
+        prompt: `《司马光》中“光持石击瓮破${KW('之')}”的“<strong>之</strong>”字指代的是什么？`,
+        hint: '提示：想想司马光用石头砸破了什么东西，水才涌出来？',
+        options: ['石头', '落水的小孩', '大瓮', '其他小朋友'], answer: 2,
+        tip: '小学文言文代词“之”的首次重磅考查！',
+        steps: ['击瓮破之 = 砸打大瓮并砸破了它（大瓮）！'],
+        trap: '不能乱猜是落水的小孩或石头，顺着前面紧挨着的名词“瓮”就能秒定！',
+        chant: '文言“之”字像指针，回头紧找前名词！'
+      },
+
+      // ---------------- M4: 课文与语文要素 (8题) ----------------
+      {
+        id: 'c4_b1', mod: 'm4', level: 1, type: 'choice', tag: '课内名篇·秋天的雨',
+        prompt: `《秋天的雨》把秋雨比作一把“钥匙”，它打开了秋天的大门。课文是从哪三个方面写秋天的？（ ）`,
+        hint: '提示：回忆第2、3、4自然段开头中心句：五彩缤纷的颜料、非常好闻的气味、金色的小喇叭！',
+        options: [
+          '秋天的颜色、秋天的气味、动植物准备过冬',
+          '秋天的温度、秋天的农忙、秋天的夜晚',
+          '秋天的风声、秋天的雨声、秋天的落叶',
+          '秋天的水果、秋天的花朵、秋天的天空'
+        ], answer: 0,
+        tip: '紧扣中心句梳理课文脉络！',
+        steps: ['第2段：五彩缤纷的颜色；第3段：香甜的气味；第4段：小喇叭告诉动植物准备过冬！'],
+        trap: '《秋天的雨》第 2 自然段是全册必背段落，一定要滚瓜烂熟！',
+        chant: '秋雨钥匙开秋门：一写颜色二写香，三吹喇叭备过冬！'
+      },
+      {
+        id: 'c4_b2', mod: 'm4', level: 1, type: 'choice', tag: '课文人物品质',
+        prompt: `《不懂就要问》中，孙中山明知背不出书或者多问可能会挨打，却仍然壮着胆子请先生讲清书里的意思。这体现了他怎样的学习精神？`,
+        hint: '提示：为了弄懂书里的道理，不怕挨打也要发问！',
+        options: ['顽皮淘气、不守纪律', '勤学好问、不怕困难、追求真知', '死记硬背、糊里糊涂', '骄傲自大、爱出风头'], answer: 1,
+        tip: '名句牢记：“学问学问，不懂就要问。为了弄清楚道理，就是挨打也值得。”',
+        steps: ['体现了孙中山勤学好问、追求真理的可贵精神 ✓！'],
+        trap: '常考结合课文谈启发，记住“学问学问，不懂就要问”！',
+        chant: '学问学问不懂就问，孙中山勤学好问！'
+      },
+      {
+        id: 'c4_b3', mod: 'm4', level: 1, type: 'choice', tag: '五单元·留心观察',
+        prompt: `《金色的草地》中，作者发现草地在早晨和傍晚是绿色的，中午却变成金色的，真正的原因是（ ）。`,
+        hint: '提示：蒲公英的花瓣像我们的手掌，中午张开露出金色花瓣，早晚合拢包住金色！',
+        options: [
+          '阳光太强把绿草晒黄了',
+          '蒲公英的花瓣早晚合拢（绿色），中午张开（金色）',
+          '有人中午在草地上铺了金色地毯',
+          '草地上的花中午全凋谢了'
+        ], answer: 1,
+        tip: '第五单元习作单元核心：留心观察 + 持续观察，就能发现事物奇妙的变化！',
+        steps: ['蒲公英花像手掌：张开时露金色，合拢时被绿色萼片包住变绿色！'],
+        trap: '写观察类作文或阅读题时，记得学习作者“按时间顺序（早—中—晚）”观察！',
+        chant: '蒲公英花像手掌，早晚合拢绿、中午张开金！'
+      },
+      {
+        id: 'c4_t1', mod: 'm4', level: 2, type: 'choice', tag: '六单元·找关键句',
+        prompt: `《海滨小城》中写小城庭院：“小城里每一个庭院都栽了很多树。有桉树、椰子树、橄榄树、凤凰树，还有别的许多亚热带树木……”这段话的关键语句（中心句）是（ ）。`,
+        hint: '提示：整段话都在围着哪一句话说明庭院里树种类多、叶子香、花热闹？',
+        options: [
+          '有桉树、椰子树、橄榄树、凤凰树',
+          '小城里每一个庭院都栽了很多树。',
+          '凤凰树开了花，开得那么热闹',
+          '初夏，桉树叶子散发出来的香味'
+        ], answer: 1,
+        tip: '第六单元核心语文要素：借助关键语句理解一段话的意思！',
+        steps: ['第 1 句总括全段内容，后面树种、香味、花开全是具体展开，故首句为中心句 ✓！'],
+        trap: '中心句有时在段首（总—分），有时在段尾（分—总），阅读时先看首尾两句！',
+        chant: '借助关键句读段意，先找段首再看段尾！'
+      },
+      {
+        id: 'c4_t2', mod: 'm4', level: 2, type: 'choice', tag: '2025新版·童话《犟龟》',
+        prompt: `（2025新教材重点童话）《犟龟》一文中，小乌龟陶陶一路上遇到蜘蛛、蜗牛、壁虎等动物的劝阻和嘲笑，却依然坚持往前走，最终赶上了狮王二十九世的婚礼。这个故事告诉我们（ ）。`,
+        hint: '提示：陶陶虽然走得慢、困难多，但认准目标绝不放弃！',
+        options: [
+          '做事要固执己见，完全不听别人意见',
+          '认准正确的目标，不畏嘲笑与艰难，坚持不懈终能收获成功',
+          '乌龟爬得太慢，不适合参加婚礼',
+          '只有跑得最快的人才能成功'
+        ], answer: 1,
+        tip: '2025秋统编版三上新增经典童话《犟龟》！',
+        steps: ['“犟”在文中是贬词褒用，赞美陶陶目标坚定、百折不挠、坚持到底的精神！'],
+        trap: '注意不要选 A（完全不听意见）——陶陶不是盲目倔强，而是认准梦想后坚持不懈！',
+        chant: '小乌龟陶陶不轻言放弃，认准目标坚持到底！'
+      },
+      {
+        id: 'c4_t3', mod: 'm4', level: 2, type: 'choice', tag: '三单元·童话人物',
+        prompt: `《在牛肚子里旅行》中，青头能够成功救出被大黄牛吞进肚子里的红头，靠的是（ ）。`,
+        hint: '提示：青头利用了自己知道的“牛有四个胃、会反刍”的科学知识，并沉着指挥红头！',
+        options: [
+          '力气很大，打败了大黄牛',
+          '沉着冷静、关爱朋友，并巧用“牛反刍”的科学知识指导红头脱险',
+          '找来猎人救出了红头',
+          '红头自己顺着牛尾巴爬了出来'
+        ], answer: 1,
+        tip: '科学童话：既考故事细节（牛前三个胃贮藏食物，第四个胃管消化，会反刍），又考人物品质（青头机智勇敢、重视友谊）！',
+        steps: ['青头不顾危险蹦到牛鼻子上蹭痒，让牛打喷嚏把反刍到嘴里的红头喷出来！'],
+        trap: '记住关键科普知识：牛有 4 个胃，只有第 4 个胃才真正消化食物！',
+        chant: '青头冷静懂反刍，智救红头真友情！'
+      },
+      {
+        id: 'c4_p1', mod: 'm4', level: 3, type: 'choice', tag: '清北拔高·新鲜感词句赏析',
+        prompt: `泰戈尔《花的学校》写：“当雷云在天上轰响，六月的阵雨落下的时候，湿润的东风走过荒野，在竹林中吹着口笛。”这句话充满“新鲜感”，是因为（ ）。`,
+        hint: '提示：“走过荒野、吹着口笛”把本来没有生命的东风写成了像谁一样？',
+        options: [
+          '用数字准确说明了雨水的大小',
+          '把东风当作活泼的孩子来写（拟人），赋予风人的动作，画面生动童趣',
+          '详细介绍了荒野和竹林的地理位置',
+          '说明六月一定每天都下雨'
+        ], answer: 1,
+        tip: '第一单元核心要素“关注有新鲜感的词句”的拔高赏析模板！',
+        steps: ['“走过”“吹着口笛”运用拟人，把东风写活了，极具儿童想象力与画面感！'],
+        trap: '在阅读理解赏析题中，直接答出“拟人修辞 + 生动形象地写出…… + 充满童趣”必拿满分！',
+        chant: '新鲜词句细品读，拟人想象画面足！'
+      },
+      {
+        id: 'c4_p2', mod: 'm4', level: 3, type: 'choice', tag: '清北拔高·预测策略',
+        prompt: `阅读第四单元预测策略课文《总也倒不了的老屋》时，下面哪一种“预测方法”是${KW('不科学')}的？`,
+        hint: '提示：预测不是漫无边际地胡思乱想，必须要有依据！',
+        options: [
+          '根据题目《总也倒不了的老屋》猜想老屋一定发生了许多让它站住的事',
+          '根据前文小猫、老母鸡求助老屋都答应的情节，预测后面小蜘蛛求助老屋也会答应',
+          '完全不看文章内容和插图，随便乱猜一个毫无关系的结局',
+          '结合生活中“乐于助人的人很受大家欢迎”的经验来预测故事走向'
+        ], answer: 2,
+        tip: '第四单元预测单元核心：预测要有依据（文章题目、插图、前文线索、生活经验）！',
+        steps: ['A/B/D 都是课本强调的科学预测依据；C 毫无依据瞎猜是不科学的 ✓！'],
+        trap: '考场预测题注意：即使你的预测和作者原文结局不一样也没关系，只要“依据合理”照样拿满分！',
+        chant: '边读边猜有依据：题目插图前文理，加上生活小经验！'
+      },
+
+      // ---------------- M5: 现代文阅读理解 (8题) ----------------
+      {
+        id: 'c5_b1', mod: 'm5', level: 1, type: 'choice', tag: '阅读方法·解词技巧',
+        prompt: `阅读课外短文遇到不理解的词语“<strong>憧憬</strong>”，下面哪一种方法在考场上（不能查字典时）最有效？`,
+        hint: '提示：考场不能带字典，读一读这个词前后两句话以及它的偏旁（竖心旁“忄”与心理有关）！',
+        options: [
+          '直接跳过不管，胡乱写一个答案',
+          '联系上下文语境 + 观察偏旁部首（“忄”与心情想法有关）推测词义',
+          '只看笔画有多少就猜意思',
+          '举手问监考老师'
+        ], answer: 1,
+        tip: '第二单元语文要素“运用多种方法理解难懂的词语”考场实战版！',
+        steps: ['考场不能查字典，最核心的两招就是“联系上下文”和“拆字/看偏旁猜义”！'],
+        trap: '记住答词义题结构：先写词的本义，再写“在文中指……”！',
+        chant: '考场解词不用慌，联系上下看偏旁！'
+      },
+      {
+        id: 'c5_b2', mod: 'm5', level: 1, type: 'choice', tag: '阅读实战·找中心句',
+        prompt: `读短文片段：“<strong>①夏天的荷塘真热闹啊！②青蛙在荷叶上‘呱呱’唱着歌。③蜻蜓停在花苞上跳芭蕾。④小鱼在荷叶下捉迷藏。</strong>”这段话的中心句是第（ ）句。`,
+        hint: '提示：第②③④句分别写青蛙、蜻蜓、小鱼多热闹，哪一句总起概括了它们？',
+        options: ['第①句', '第②句', '第③句', '第④句'], answer: 0,
+        tip: '典型“总—分”结构，首句概括全段，后三句分述！',
+        steps: ['第①句“夏天的荷塘真热闹啊！”总领全段，正是中心句 ✓！'],
+        trap: '千万别抄成某一个具体小动物的句子！',
+        chant: '总分结构首句总，分总结构尾句收！'
+      },
+      {
+        id: 'c5_t1', mod: 'm5', level: 2, type: 'choice', tag: '阅读实战·比喻赏析',
+        prompt: `短文写：“<strong>秋天，银杏树叶像一把把小巧的金扇子，扇走了夏天的炎热。</strong>”对这句话理解最全面准确的是（ ）。`,
+        hint: '提示：抓住修辞手法（比喻）+ 写出了银杏叶的什么形状与颜色特点！',
+        options: [
+          '说明银杏树叶真的是用金子做成的扇子',
+          '运用比喻，生动形象地写出银杏叶金黄的颜色和扇子般的形状，富有画面感',
+          '说明银杏叶可以拿来卖钱',
+          '运用夸张，说明秋天非常炎热'
+        ], answer: 1,
+        tip: '套用清北阅读赏析万能公式：修辞 + 特点 + 情感！',
+        steps: ['把银杏叶比作“金扇子”⇒ 既写出“金黄”颜色，又写出“扇形”样子！'],
+        trap: '阅读题问“这样写有什么好处”，切忌只答“很美、很生动”，必须点出具体写出了事物的什么特点！',
+        chant: '修辞手法点出来，具体特点别漏掉，最后加上作者情！'
+      },
+      {
+        id: 'c5_t2', mod: 'm5', level: 2, type: 'choice', tag: '阅读实战·联系上下文解词',
+        prompt: `读句子：“小猫看着桌上的鲜鱼，眼睛瞪得圆圆的，口水都快流下来了，真让人<strong>垂涎三尺</strong>。”联系上下文，“垂涎三尺”在文中形容（ ）。`,
+        hint: '提示：前面说“口水都快流下来了”，正好解释了后面这个成语！',
+        options: ['小猫非常困倦想睡觉', '小猫非常馋、极其想吃桌上的鲜鱼', '小猫害怕大狗', '桌上的鱼有三尺长'], answer: 1,
+        tip: '前文“口水都快流下来”就是作者悄悄藏在句子里的“免费注释”！',
+        steps: ['联系前文“口水都快流下来” ⇒ 垂涎三尺形容极其嘴馋、特别想吃！'],
+        trap: '绝不能望文生义选 D（鱼有三尺长）！',
+        chant: '难懂成语别发愁，答案就藏前后句！'
+      },
+      {
+        id: 'c5_t3', mod: 'm5', level: 2, type: 'choice', tag: '阅读实战·信息提取',
+        prompt: `读片段：“变色龙变色不只是为了隐藏自己，有时也是在表达情绪：生气时身体会变深红色，开心安静时则变成柔和的浅绿色。”根据片段，下列说法${KW('错误')}的是（ ）。`,
+        hint: '提示：仔细核对“不只是为了隐藏自己”和两种颜色对应的情绪！',
+        options: [
+          '变色龙变色有时是为了隐藏自己',
+          '变色龙生气时身体会变成深红色',
+          '变色龙变色唯一的作用就是隐藏自己',
+          '开心安静时变色龙会变成浅绿色'
+        ], answer: 2,
+        tip: '信息提取题必杀技：“找原句、圈绝对词（唯一/一定/全部）”！',
+        steps: ['原文明确说“不只是为了隐藏自己”，C 项说“唯一的作用”与原文矛盾，故选 C ✓！'],
+        trap: '阅读判断错题里，90% 错在把“有时/不只是”偷换成了“唯一/全都”！',
+        chant: '选项出现“全/唯一”，立刻回文逐字比！'
+      },
+      {
+        id: 'c5_t4', mod: 'm5', level: 2, type: 'choice', tag: '阅读实战·动作描写体会',
+        prompt: `读句子：“小刺猬把身子一缩，滚成一个圆滚滚的刺球，滴溜溜地滚进灌木丛里。”句中一连串动词“缩、滚”的好处是（ ）。`,
+        hint: '提示：想想一连串精准的动词让你脑海里浮现出小刺猬怎样的样子？',
+        options: [
+          '写出了小刺猬动作缓慢笨重',
+          '准确生动地写出了小刺猬躲避危险时的敏捷机灵、可爱有趣',
+          '写出了灌木丛很大',
+          '没有什么特别作用'
+        ], answer: 1,
+        tip: '抓动词品人物/动物特点，是三年级阅读拉分关键！',
+        steps: ['“缩、滚”精准刻画出小刺猬反应快、机灵可爱的动态画面 ✓！'],
+        trap: '做题时把动词圈出来，在脑中演一遍动画片！',
+        chant: '精准动词演动画，写出机灵与生动！'
+      },
+      {
+        id: 'c5_p1', mod: 'm5', level: 3, type: 'choice', tag: '清北拔高·合情理预测',
+        prompt: `童话片段：“小松鼠忘记存过冬粮食，大雪纷飞的早晨饿得直发抖。这时门外响起敲门声，原来是秋天曾受过小松鼠帮助的小刺猬和小白兔……”请你合理预测接下来的情节（ ）。`,
+        hint: '提示：抓住前文伏笔“秋天曾受过小松鼠帮助”，想想懂感恩的朋友们来敲门会做什么？',
+        options: [
+          '小刺猬和小白兔是来嘲笑小松鼠的',
+          '小刺猬和小白兔带着松果和胡萝卜来和小松鼠分享，帮它渡过寒冬',
+          '大灰狼突然闯进来把房子拆了',
+          '太阳突然把所有大雪晒化变成了夏天'
+        ], answer: 1,
+        tip: '高分预测 = 紧扣前文伏笔（感恩互助）+ 符合童话真善美主题！',
+        steps: ['伏笔“曾受过帮助” ⇒ 朋友来报恩送粮分享，情理兼备 ✓！'],
+        trap: '预测题不能脱离前文伏笔天马行空乱编！',
+        chant: '寻找前文小伏笔，顺藤摸瓜合理猜！'
+      },
+      {
+        id: 'c5_p2', mod: 'm5', level: 3, type: 'choice', tag: '清北拔高·归纳短文主旨',
+        prompt: `一篇记叙文写“我第一次学骑自行车摔了三次想放弃，但在妈妈鼓励下坚持练习终于学会了”。如果要给短文加一个最贴切的题目，最好选（ ）。`,
+        hint: '提示：好的文章题目既要概括主要事件，又能吸引读者或点明成长收获！',
+        options: ['我的妈妈', '一辆红色的自行车', '难忘的一次学骑车', '星期天的早晨'], answer: 2,
+        tip: '给短文拟题口诀：紧扣“核心事件 + 情感/收获”！',
+        steps: ['全文核心事件是“学骑车”及过程中的坚持与成长，“难忘的一次学骑车”最准确 ✓！'],
+        trap: 'A 偏题成写妈妈，B 偏题成写物品，D 只写了时间！',
+        chant: '短文拟题看主角，核心事件别跑偏！'
+      },
+
+      // ---------------- M6: 习作表达与微练笔 (7题) ----------------
+      {
+        id: 'c6_b1', mod: 'm6', level: 1, type: 'choice', tag: '日记格式·二单元习作',
+        prompt: `写一篇规范的日记，第一行居中（或靠左顶格）必须写清楚哪三项信息？`,
+        hint: '提示：回想一下第二单元习作《写日记》的课本范例第一行！',
+        options: [
+          '姓名、班级、学号',
+          '日期、星期、天气',
+          '标题、作者、字数',
+          '地点、人物、时间'
+        ], answer: 1,
+        tip: '日记格式铁律：第一行写“X月X日 星期X 晴/雨”（如 `10月15日 星期日 晴`），正文每段开头空两格！',
+        steps: ['第一行：日期 + 星期 + 天气 ✓！'],
+        trap: '考场写日记漏写星期或天气直接扣 2 分格式分，千万白白别丢！',
+        chant: '日记首行记三样：日期星期和天气，正文开头空两格！'
+      },
+      {
+        id: 'c6_b2', mod: 'm6', level: 1, type: 'choice', tag: '写人习作·猜猜他是谁',
+        prompt: `写第一单元习作《猜猜他是谁》时，下面哪一项做法是${KW('违反要求')}的？`,
+        hint: '提示：既然题目叫“猜猜他是谁”，那文里能直接把他的大名写出来吗？',
+        options: [
+          '先描写他最有特点的外貌',
+          '重点写一件体现他性格或爱好的具体事例',
+          '文章第一句就写出“他叫张小明，是我的同桌”',
+          '结尾用“你猜出他是谁了吗？”留悬念'
+        ], answer: 2,
+        tip: '《猜猜他是谁》绝对禁区：全文不能出现人物名字！',
+        steps: ['C 直接报出大名，失去了“猜”的乐趣，违反审题要求 ✓！'],
+        trap: '审题第一关：看清习作要求里“不能写什么”！',
+        chant: '猜猜他是谁，藏住大名留悬念，一貌一事最出彩！'
+      },
+      {
+        id: 'c6_t1', mod: 'm6', level: 2, type: 'choice', tag: '告别流水账·五感扩写',
+        prompt: `要把干巴巴的流水账“<code>秋天的果园真美，有很多水果</code>”改写成一类文佳句，下面哪一句写得最生动？`,
+        hint: '提示：看看哪一句调动了视觉（颜色形状）、比喻拟人和嗅觉，让人如临其境？',
+        options: [
+          '秋天的果园真美，有苹果、梨、橘子、葡萄，好多好多水果。',
+          '走进秋天的果园，红彤彤的苹果像灯笼挂满枝头，黄澄澄的梨子你挤我碰，微风吹来阵阵甜香，真诱人！',
+          '秋天到了，我去了果园，看到很多水果，我吃了两个苹果很开心。',
+          '果园里的水果真多啊，多得数也数不清。'
+        ], answer: 1,
+        tip: '把句子变一类文的“五感+修辞放大镜”：颜色 + 形状(比喻) + 动作(拟人) + 气味(嗅觉)！',
+        steps: ['B 句同时运用颜色词(红彤彤/黄澄澄)、比喻(像灯笼)、拟人(你挤我碰)、嗅觉(阵阵甜香)，画面瞬间立体 ✓！'],
+        trap: 'A 和 D 只是空喊“好多好多”，没有画面感！',
+        chant: '告别空喊“真美真多”，颜色比喻拟人香，一幅画卷跃纸上！'
+      },
+      {
+        id: 'c6_t2', mod: 'm6', level: 2, type: 'choice', tag: '写景习作·围绕中心句',
+        prompt: `写《这儿真美》时，如果一段话的开头是“<code>清晨的公园真热闹啊！</code>”，下面哪一句${KW('不适合')}写在这一段里？`,
+        hint: '提示：中心句强调的是“热闹”，找出一句写“安静/冷清”的跑题句子！',
+        options: [
+          '老爷爷们在空地上打太极拳，一招一式十分起劲。',
+          '小朋友们在草坪上追逐嬉戏，笑声传出老远。',
+          '树枝上小鸟叽叽喳喳，仿佛在开早间音乐会。',
+          '夜深人静，公园里空无一人，静悄悄的。'
+        ], answer: 3,
+        tip: '紧扣中心句选材是三年级习作不跑题的铁律！',
+        steps: ['D 写的是深夜安静，既偏离时间“清晨”，又偏离中心“热闹” ✓！'],
+        trap: '每写完一段回头看第一句中心句，检查后面的句子是不是都在为它服务！',
+        chant: '中心句是大队长，后面句子齐步跟！'
+      },
+      {
+        id: 'c6_t3', mod: 'm6', level: 2, type: 'choice', tag: '习作标点与分段',
+        prompt: `三年级期末作文（300字左右）要想拿高分，在卷面分段和标点上最合理的做法是（ ）。`,
+        hint: '提示：千万别把 300 字写成密密麻麻一整大段！',
+        options: [
+          '从头到尾只写 1 大段，一逗到底最后打一个句号',
+          '清晰分成 3~4 个自然段（开头点题 + 中间1~2段详写 + 结尾呼应），每段开头空两格，标点占一格',
+          '每写一句话就换一行分段',
+          '字数越多越好，跑题也没关系'
+        ], answer: 1,
+        tip: '阅卷老师 3 秒看卷面：结构清晰（凤头-猪肚-豹尾）+ 标点规范直接加印象分！',
+        steps: ['3~4 段黄金结构，段首空两格，标点不顶格排在行首 ✓！'],
+        trap: '特别提醒：句号、逗号、问号、叹号不能写在每行的第一格！',
+        chant: '三四段最清爽，段首空两格，标点不站行头岗！'
+      },
+      {
+        id: 'c6_p1', mod: 'm6', level: 3, type: 'choice', tag: '清北拔高·童话一波三折',
+        prompt: `编童话《小狐狸开面包店》时，怎样安排情节最能让阅卷老师眼前一亮、打出高分？`,
+        hint: '提示：好故事最怕平铺直叙！加入“遇到小困难 → 动脑筋想办法 → 温暖结局”！',
+        options: [
+          '第一天开门，大家来买面包，卖完了，小狐狸很开心。',
+          '刚开始面包烤糊了没人买，小狐狸虚心向熊大叔请教，加进野果做成香甜果酱面包，还送给独居的刺猬奶奶，小店大受欢迎！',
+          '只写面包店有多大、有多少张桌子，不写任何故事。',
+          '照抄课本《卖火柴的小女孩》的故事。'
+        ], answer: 1,
+        tip: '清北一类童话秘诀：“小波折 + 成长改变 + 温暖主题”！',
+        steps: ['B 有起伏（烤糊→请教→创新）、有品质（虚心、善良），远远胜过流水账 ✓！'],
+        trap: '写童话绝不能只写“去了—买了—开心了”三句结束！',
+        chant: '平铺直叙没味道，加个波折更精彩，结尾温暖点主题！'
+      },
+      {
+        id: 'c6_p2', mod: 'm6', level: 3, type: 'choice', tag: '清北拔高·神仙开头法',
+        prompt: `写记事作文《那次玩得真高兴》，下面哪一个开头最符合一类文“先声夺人 / 画面引入”的高分技巧？`,
+        hint: '提示：比一比哪个开头一上来就用声音和动作把读者拉进快乐现场！',
+        options: [
+          '今天天气很好，我要写一件我玩得很高兴的事。',
+          '“哈哈，抓到你啦！”伴随着清脆的笑声，我和小伙伴们在海边沙滩上正展开一场激烈的“抓螃蟹大赛”！',
+          '我玩过很多次游戏，有老鹰捉小鸡、捉迷藏、丢手绢，都很好玩。',
+          '大家好，我今年九岁了，今天我很高兴。'
+        ], answer: 1,
+        tip: '一类文三大神仙开头：①声音引入法（“哈哈……”）；②修辞景物法；③悬念提问法！',
+        steps: ['B 直接以欢呼声切入高潮场景，1秒抓住阅卷老师眼球 ✓！'],
+        trap: '告别“今天天气晴朗，万里无云”“今天我要写……”这类千篇一律的套话开头！',
+        chant: '声音画面直接进，告别天气老套路！'
+      }
+    ];
+
+    // =========================================================================
+    // 6. 60-SECOND RAPID-FIRE POLYPHONIC / IDIOM / CHAR TRAP SPRINT POOL
+    // =========================================================================
+    const SPEED_ZH_POOL = [
+      { q: '“放假”的“假”读音是？', opts: ['jià', 'jiǎ'], ans: 0, note: '休假/请假读 jià！' },
+      { q: '“百发百中”的“中”读音是？', opts: ['zhōng', 'zhòng'], ans: 1, note: '打中目标读 zhòng！' },
+      { q: '“到处”的“处”读音是？', opts: ['chǔ', 'chù'], ans: 1, note: '名词地方读 chù，处理/处罚读 chǔ！' },
+      { q: '“茶几”的“几”读音是？', opts: ['jī', 'jǐ'], ans: 0, note: '茶几、几乎都读一声 jī！' },
+      { q: '“答应”的“答”读音是？', opts: ['dā', 'dá'], ans: 0, note: '答应读 dā，回答读 dá！' },
+      { q: '“海参”的“参”读音是？', opts: ['cān', 'shēn'], ans: 1, note: '海参、人参读 shēn！' },
+      { q: '“兴奋”的“兴”读音是？', opts: ['xīng', 'xìng'], ans: 0, note: '兴奋读 xīng，高兴/兴高采烈读 xìng！' },
+      { q: '“挑战 / 挑促织”的“挑”读音是？', opts: ['tiāo', 'tiǎo'], ans: 1, note: '拨弄、挑起读三声 tiǎo！' },
+      { q: '“足跌没水中”的“没”读音是？', opts: ['méi', 'mò'], ans: 1, note: '淹没读 mò！' },
+      { q: '“果实累累”的“累”读音是？', opts: ['léi', 'lèi'], ans: 0, note: '果实串串相连读 léi！' },
+      { q: '“穿___整齐”应填哪个字？', opts: ['戴', '带'], ans: 0, note: '穿戴、戴帽用“戴”！' },
+      { q: '“___风雨”应填哪个字？', opts: ['暴', '爆'], ans: 0, note: '暴风雨用“暴”，爆炸才用火字旁“爆”！' },
+      { q: '“白云___处有人家”应填？', opts: ['生', '深'], ans: 0, note: '白云生处（升腾的地方）！' },
+      { q: '“灯不拨不亮，理不___不明”应填？', opts: ['辩', '辨'], ans: 0, note: '用嘴辩论，中间言字旁“辩”！' },
+      { q: '“歌声___林樾”应填哪个字？', opts: ['振', '震'], ans: 0, note: '提手旁“振”！' },
+      { q: '“___乱”的偏旁是？', opts: ['两点水 冫(凌)', '三点水 氵'], ans: 0, note: '凌乱、寒冷、准备都是两点水！' },
+      { q: '提示语在说话中间，后面应打？', opts: ['逗号（，）', '冒号（：）'], ans: 0, note: '前冒、中逗、后句！' },
+      { q: '“菜园有土豆、黄瓜、西瓜”用什么符号改？', opts: ['删除符号', '增补符号'], ans: 0, note: '归类不当，删去西瓜！' },
+      { q: '“他穿着上衣，一顶帽子”用什么符号改？', opts: ['增补符号', '删除符号'], ans: 0, note: '在“一顶”前增补“戴着”！' },
+      { q: '“停车坐爱枫林晚”的“坐”意思是？', opts: ['因为', '坐下'], ans: 0, note: '坐 = 因为，全册第一高频！' },
+      { q: '“众皆弃去”的“皆”意思是？', opts: ['全、都', '大家'], ans: 0, note: '皆 = 全、都！' },
+      { q: '“朝辞白帝彩云间”的“朝”读音是？', opts: ['zhāo', 'cháo'], ans: 0, note: '早晨读 zhāo！' }
+    ];
+
+    const QUESTION_MAP = Object.fromEntries(STATIC_QUESTIONS.map(q => [q.id, q]));
+
+    function getQuestionById(id) {
+      return QUESTION_MAP[id] || null;
+    }
+
+    // Dynamic fresh-practice generator (look-at-pinyin dictation + poem next-line)
+    function generateDynamicZhQuestion(modId) {
+      if (modId === 'm1') {
+        const w = DICTATION_WORDS[randInt(0, DICTATION_WORDS.length - 1)];
+        return {
+          id: `dyn_m1_${w.w}_${Date.now()}`, mod: 'm1', level: 2, type: 'input', tag: '随机听写变式', isDynamic: true,
+          prompt: `听写看拼音写词语（${w.u}高频词）：<code>${w.py}</code><br><span class="text-xs text-[var(--muted-foreground)]">例句：${w.sentence.replaceAll(w.w, '（____）')}</span>`,
+          hint: `提示：${w.trap}`,
+          answer: w.w,
+          tip: `来自${w.u}必考听写表，注意易错笔画！`,
+          steps: [`${w.py} ⇒ ${w.w}`, `完整例句：${w.sentence}`],
+          trap: w.trap,
+          chant: '读准拼音想意思，写完回查易错笔！'
+        };
+      }
+      if (modId === 'm3') {
+        const poems = CLASSICS_DATA.filter(c => c.id !== 'sima');
+        const p = poems[randInt(0, poems.length - 1)];
+        const rawLine = p.lines[randInt(0, p.lines.length - 1)].replaceAll('【', '').replaceAll('】', '');
+        const parts = rawLine.replace(/[。！？]$/, '').split('，');
+        if (parts.length === 2) {
+          return {
+            id: `dyn_m3_${p.id}_${Date.now()}`, mod: 'm3', level: 2, type: 'input', tag: '随机古诗默写变式', isDynamic: true,
+            prompt: `古诗默写（${p.author}《${p.title.replace(/（.*）/, '')}》）：<br>「${parts[0]}，__________。」（填下句，不带标点）`,
+            hint: `提示：想想这句写的是什么画面——${p.translation.slice(0, 26)}…`,
+            answer: parts[1],
+            tip: `出自《${p.title}》，务必一字不差！`,
+            steps: [`完整诗句：${parts[0]}，${parts[1]}。`],
+            trap: p.examPoint,
+            chant: '背熟更要写得对，默完逐字查偏旁！'
+          };
+        }
+      }
+      const pool = STATIC_QUESTIONS.filter(q => !modId || q.mod === modId);
+      return pool[randInt(0, pool.length - 1)];
+    }
+
+    // =========================================================================
+    // 7. STATE ENGINE + “消错即涨分” SCORING MODEL (LocalStorage Persisted)
+    // =========================================================================
+    const STORAGE_KEY = 'g3_pep_2025_zh100_v1';
+    const DEFAULT_STATE = () => ({
+      questionStatus: {},     // { qid: 'mastered' | 'missed' }
+      dictationPassed: {},    // { word: true }
+      poemsMemorized: {},     // { poemId: true }
+      workshopDone: {},       // { id: true }
+      dayPlanChecked: {},     // { d1..d7: true }
+      mistakes: {},           // { qid: { id, count, lastWrong, myAns } }
+      examsHistory: [],       // [{ type, title, mainScore, bonusScore, ts }]
+      streak: 0,
+      bestStreak: 0,
+      speedBest: 0,
+      totalAnswered: 0,
+      essayDraft: '',
+      essayChecks: {}
+    });
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return DEFAULT_STATE();
+        return Object.assign(DEFAULT_STATE(), JSON.parse(raw));
+      } catch (e) {
+        return DEFAULT_STATE();
+      }
+    }
+    let STATE = loadState();
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(STATE)); } catch (e) {}
+    }
+
+    function normalizeZhAnswer(str) {
+      return String(str || '')
+        .trim()
+        .replace(/[\s，。！？、；：“”‘’""''.,!?;:（）()《》]/g, '');
+    }
+
+    function checkQuestionAnswer(q, userVal) {
+      if (q.type === 'choice') return Number(userVal) === q.answer;
+      return normalizeZhAnswer(userVal) === normalizeZhAnswer(q.answer);
+    }
+
+    function getModuleStats(modId) {
+      const qs = STATIC_QUESTIONS.filter(q => q.mod === modId);
+      let mastered = 0, missed = 0;
+      qs.forEach(q => {
+        const st = STATE.questionStatus[q.id];
+        if (st === 'mastered') mastered++;
+        else if (st === 'missed') missed++;
+      });
+      const attempted = mastered + missed;
+      // Base rate starts conservatively at 0.64 (realistic 64-pt baseline) and scales smoothly toward 100%
+      let bonus = 0;
+      if (modId === 'm1') {
+        const dCount = Object.keys(STATE.dictationPassed).length;
+        bonus = (dCount / DICTATION_WORDS.length) * 0.16;
+      } else if (modId === 'm3') {
+        const pCount = Object.keys(STATE.poemsMemorized).length;
+        bonus = (pCount / CLASSICS_DATA.length) * 0.18;
+      } else if (modId === 'm2' || modId === 'm5' || modId === 'm6') {
+        const wKeys = Object.keys(STATE.workshopDone).filter(k => k.startsWith(modId + '_')).length;
+        bonus = Math.min(0.12, wKeys * 0.04);
+      }
+
+      let rate;
+      if (attempted === 0) {
+        rate = Math.min(0.95, 0.64 + bonus);
+      } else {
+        const coverage = attempted / Math.max(1, qs.length);
+        const accuracy = mastered / attempted;
+        // Blend baseline (for unseen questions) with actual mastery (eliminating mistakes boosts rate immediately!)
+        const qRate = accuracy * (0.45 + 0.55 * coverage) + 0.64 * (1 - (0.45 + 0.55 * coverage));
+        rate = Math.min(1, qRate + bonus * (1 - qRate * 0.5));
+        if (mastered === qs.length && missed === 0) rate = 1;
+      }
+      return { total: qs.length, mastered, missed, attempted, pct: Math.round(rate * 100) };
+    }
+
+    function getEstimatedScore() {
+      let sum = 0;
+      MODULES.forEach(m => {
+        const st = getModuleStats(m.id);
+        sum += (st.pct / 100) * m.weight;
+      });
+      return Math.round(sum);
+    }
+
+    function recordOutcome(q, isCorrect, myAnsText) {
+      STATE.totalAnswered++;
+      if (isCorrect) {
+        STATE.streak++;
+        if (STATE.streak > STATE.bestStreak) STATE.bestStreak = STATE.streak;
+        if (!q.isDynamic) {
+          STATE.questionStatus[q.id] = 'mastered';
+        }
+      } else {
+        STATE.streak = 0;
+        if (!q.isDynamic) {
+          STATE.questionStatus[q.id] = 'missed';
+          const prev = STATE.mistakes[q.id];
+          STATE.mistakes[q.id] = {
+            id: q.id,
+            count: (prev ? prev.count : 0) + 1,
+            lastWrong: Date.now(),
+            myAns: myAnsText || ''
+          };
+        }
+      }
+      saveState();
+      updateHeaderBadges();
+    }
+
+    function updateHeaderBadges() {
+      const scoreEl = document.getElementById('hdr-est-score');
+      if (scoreEl) scoreEl.textContent = getEstimatedScore();
+      const streakEl = document.getElementById('hdr-streak');
+      if (streakEl) streakEl.textContent = STATE.streak;
+      const mCount = Object.keys(STATE.mistakes).length;
+      const badge = document.getElementById('nav-mistake-badge');
+      if (badge) {
+        badge.textContent = mCount;
+        badge.classList.toggle('hidden', mCount === 0);
+      }
+    }
+
+    // Toast & Celebration Confetti
+    let TOAST_TIMER = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      if (!box) return;
+      box.textContent = msg;
+      box.style.opacity = '1';
+      box.style.transform = 'translate(-50%, 0)';
+      clearTimeout(TOAST_TIMER);
+      TOAST_TIMER = setTimeout(() => {
+        box.style.opacity = '0';
+        box.style.transform = 'translate(-50%, 8px)';
+      }, 2400);
+    }
+
+    function fireConfetti() {
+      const cvs = document.getElementById('confetti-canvas');
+      if (!cvs || !cvs.getContext) return;
+      cvs.width = window.innerWidth; cvs.height = window.innerHeight;
+      cvs.style.display = 'block';
+      const ctx = cvs.getContext('2d');
+      const colors = ['#2563eb', '#16a34a', '#ea580c', '#dc2626', '#7c3aed', '#eab308'];
+      const parts = Array.from({ length: 60 }, () => ({
+        x: Math.random() * cvs.width, y: -15 - Math.random() * 60,
+        vx: (Math.random() - 0.5) * 5, vy: 2.5 + Math.random() * 4,
+        s: 5 + Math.random() * 5, c: colors[Math.floor(Math.random() * colors.length)],
+        r: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.25
+      }));
+      let frames = 0;
+      function step() {
+        ctx.clearRect(0, 0, cvs.width, cvs.height);
+        parts.forEach(p => {
+          p.x += p.vx; p.y += p.vy; p.r += p.vr;
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r);
+          ctx.fillStyle = p.c; ctx.fillRect(-p.s / 2, -p.s / 2, p.s, p.s * 0.65);
+          ctx.restore();
+        });
+        if (++frames < 65) requestAnimationFrame(step);
+        else cvs.style.display = 'none';
+      }
+      requestAnimationFrame(step);
+    }
+
+    // =========================================================================
+    // 8. TAB ROUTER & VIEW STATES
+    // =========================================================================
+    let CURRENT_TAB = 'dashboard';
+    let SHOW_PARENT_PLAN = false;
+    let RESET_ARMED = false;
+
+    // Dictation tab state
+    let DICT_SUBTAB = 'audio'; // 'audio' | 'tianzige' | 'speed'
+    let DICT_INDEX = 0;
+    let DICT_ONLY_UNPASSED = false;
+    let DICT_REVEALED = false;
+    let DICT_INPUT_VAL = '';
+    let DICT_LAST_RESULT = null; // null | 'ok' | 'err'
+
+    // Speed sprint state
+    let SPEED_STATE = { running: false, finished: false, timeLeft: 60, score: 0, total: 0, idx: 0, pool: [], lastFeedback: '', timer: null };
+
+    // Classics tab state
+    let CLASSIC_ID = 'sima';
+    let CLASSIC_MASK = false;
+    let CLASSIC_ACTIVE_WORD = '';
+
+    // Workshop tab state
+    let WORKSHOP_SUB = 'sentence'; // 'sentence' | 'reading' | 'essay'
+    let SICK_SELECTED = {}; // { ss1: '改正符号' }
+    let QUOTE_IDX = 0;
+    let READING_REVEALED = {}; // { 0: true }
+    let ESSAY_ID = 'e1';
+
+    // Practice tab state
+    let PRAC_MOD = 'all';
+    let PRAC_LEVEL = 0; // 0 = all, 1/2/3
+    let PRAC_CUR_Q = null;
+    let PRAC_SELECTED = null;
+    let PRAC_INPUT = '';
+    let PRAC_SHOW_HINT = false;
+    let PRAC_SUBMITTED = false;
+    let PRAC_IS_CORRECT = false;
+
+    // Exam tab state
+    const EXAM_BLUEPRINTS = {
+      diag: {
+        id: 'diag', title: '10分钟全册摸底诊断卷', badge: '⚡ 快速查缺', durationSec: 600,
+        desc: '6大板块各抽 2 题共 12 题（满分100分），10分钟精准定位失分重灾区！',
+        main: [
+          { id: 'c1_b1', pts: 8 }, { id: 'c1_t1', pts: 9 },
+          { id: 'c2_b1', pts: 8 }, { id: 'c2_t1', pts: 9 },
+          { id: 'c3_b1', pts: 8 }, { id: 'c3_b3', pts: 9 },
+          { id: 'c4_b1', pts: 8 }, { id: 'c4_t1', pts: 8 },
+          { id: 'c5_b2', pts: 8 }, { id: 'c5_t1', pts: 9 },
+          { id: 'c6_b1', pts: 8 }, { id: 'c6_t1', pts: 8 }
+        ],
+        bonus: []
+      },
+      paperA: {
+        id: 'paperA', title: '仿真期末A卷 · 稳拿95+基础盘', badge: '📘 标准仿真', durationSec: 1800,
+        desc: '严格按照期末真卷 6 大模块配比：20道主卷题（100分）+ 2道附加题（10分）！',
+        main: [
+          'c1_b2','c1_b3','c1_b4','c1_t2',
+          'c2_b2','c2_t2','c2_t4',
+          'c3_b2','c3_b4','c3_t2','c3_t4',
+          'c4_b2','c4_b3','c4_t2',
+          'c5_b1','c5_t2','c5_t3',
+          'c6_b2','c6_t2','c6_t3'
+        ].map(id => ({ id, pts: 5 })),
+        bonus: ['c1_p1','c3_p1'].map(id => ({ id, pts: 5 }))
+      },
+      paperB: {
+        id: 'paperB', title: '名校提优B卷 · 冲刺100+10拔高盘', badge: '🏆 冲刺满分', durationSec: 2100,
+        desc: '全册高频易错坑+新教材压轴题全覆盖：20道主卷题（100分）+ 2道清北附加题（10分）！',
+        main: [
+          'c1_t1','c1_t3','c1_t4','c1_t5',
+          'c2_t1','c2_t3','c2_p3',
+          'c3_t1','c3_t3','c3_t5','c3_p2',
+          'c4_t1','c4_t3','c4_p1',
+          'c5_t1','c5_t4','c5_p2',
+          'c6_t1','c6_p1','c6_p2'
+        ].map(id => ({ id, pts: 5 })),
+        bonus: ['c2_p1','c5_p1'].map(id => ({ id, pts: 5 }))
+      }
+    };
+
+    let EXAM_STATE = {
+      active: false, finished: false, blueprintId: null, title: '',
+      items: [], answers: {}, timeLeft: 0, timer: null, submitArmed: false, report: null
+    };
+
+    // Mistake redo state
+    let MISTAKE_REDO_ID = null;
+    let MISTAKE_REDO_VAL = '';
+    let MISTAKE_REDO_ERR = false;
+
+    function switchTab(tab) {
+      if (SPEED_STATE.running && tab !== 'dictation') stopSpeedTimer();
+      CURRENT_TAB = tab;
+      RESET_ARMED = false;
+      document.querySelectorAll('.nav-tab').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-tab') === tab);
+      });
+      if (tab === 'practice' && !PRAC_CUR_Q) pickNextPracticeQuestion();
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderApp() {
+      updateHeaderBadges();
+      const root = document.getElementById('app-root');
+      if (!root) return;
+      if (CURRENT_TAB === 'dashboard') root.innerHTML = renderDashboard();
+      else if (CURRENT_TAB === 'dictation') root.innerHTML = renderDictationView();
+      else if (CURRENT_TAB === 'classics') root.innerHTML = renderClassicsView();
+      else if (CURRENT_TAB === 'workshop') root.innerHTML = renderWorkshopView();
+      else if (CURRENT_TAB === 'practice') root.innerHTML = renderPracticeView();
+      else if (CURRENT_TAB === 'exam') root.innerHTML = renderExamView();
+      else if (CURRENT_TAB === 'mistakes') root.innerHTML = renderMistakesView();
+    }
+
+    // =========================================================================
+    // 9. TAB 1: DASHBOARD (6-Axis Mastery Radar + 二八提分处方 + 7天20分钟冲刺表)
+    // =========================================================================
+    const SEVEN_DAY_ZH_PLAN = [
+      { id: 'd1', day: 'Day 1', theme: '10分钟全景摸底 + 一二单元词/诗清零', task: '先做【10分钟摸底】定位失分点；听写一二单元8组易错词；背熟《山行》《望洞庭》标红字义。' },
+      { id: 'd2', day: 'Day 2', theme: '三四单元词 + 病句3大符号 & 引号标点', task: '在【病句·阅读·习作】通关 5 道病句手术台 + 3 种引号站位（前冒/中逗/后句），做完 M2 全部闯关题！' },
+      { id: 'd3', day: 'Day 3', theme: '文言文《司马光》+ 日积月累名言全通', task: '精研《司马光》10个标红实词与停顿断句，遮罩默写全篇；背熟说理、团结、仁爱三组名言（死盯“理不辩不明”）。' },
+      { id: 'd4', day: 'Day 4', theme: '五六七八单元易错词 + 田字格解剖墙', task: '刷完剩余 16 组听写高频词，重点攻克“荒/暴/翠/戴/融/舞/敲”10字；玩 2 轮 60秒多音字闪电排雷！' },
+      { id: 'd5', day: 'Day 5', theme: '现代文阅读理解 3 大万能公式实战', task: '在【阅读公式工坊】吃透《秋天的银杏树》，背熟解词4招+中心句+修辞赏析模板，刷通 M5 闯关题。' },
+      { id: 'd6', day: 'Day 6', theme: '4大必考母题作文积木 + 300字微扩写', task: '对比 4 篇“流水账 vs 一类文”，套用五感放大镜在微练笔框写出 1 段神仙开头+细节，完成【仿真A卷】！' },
+      { id: 'd7', day: 'Day 7', theme: '错题歼灭清零 + 名校提优B卷冲100+10', task: '把【错题歼灭本】全部重做清零（亲眼看预估分涨上 98+！），挑战【名校提优B卷】，考前翻一遍口诀安心上场！' }
+    ];
+
+    function buildRadarSvg(modStats) {
+      const cx = 150, cy = 132, r = 82;
+      const n = MODULES.length;
+      const ptsFor = (ratio) => MODULES.map((m, i) => {
+        const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+        return [cx + Math.cos(ang) * r * ratio, cy + Math.sin(ang) * r * ratio];
+      });
+      const rings = [0.25, 0.5, 0.75, 1].map(ratio => {
+        const p = ptsFor(ratio).map(xy => `${xy[0].toFixed(1)},${xy[1].toFixed(1)}`).join(' ');
+        return `<polygon points="${p}" fill="none" stroke="var(--border)" stroke-width="1" stroke-dasharray="${ratio < 1 ? '3 3' : ''}"/>`;
+      }).join('');
+      const axes = ptsFor(1).map(xy =>
+        `<line x1="${cx}" y1="${cy}" x2="${xy[0].toFixed(1)}" y2="${xy[1].toFixed(1)}" stroke="var(--border)" stroke-width="1"/>`
+      ).join('');
+      const dataPts = MODULES.map((m, i) => {
+        const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+        const val = Math.max(0.15, modStats[m.id].pct / 100);
+        return [cx + Math.cos(ang) * r * val, cy + Math.sin(ang) * r * val];
+      });
+      const polyStr = dataPts.map(xy => `${xy[0].toFixed(1)},${xy[1].toFixed(1)}`).join(' ');
+      const dots = dataPts.map((xy, i) =>
+        `<circle cx="${xy[0].toFixed(1)}" cy="${xy[1].toFixed(1)}" r="4.2" fill="var(${MODULES[i].colorVar})" stroke="var(--card)" stroke-width="1.5"/>`
+      ).join('');
+      const labels = MODULES.map((m, i) => {
+        const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+        const lx = cx + Math.cos(ang) * (r + 28);
+        const ly = cy + Math.sin(ang) * (r + 22);
+        const anchor = Math.abs(Math.cos(ang)) < 0.2 ? 'middle' : (Math.cos(ang) > 0 ? 'start' : 'end');
+        return `<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${anchor}" font-size="12" font-weight="700" fill="var(--foreground)">${m.short} ${modStats[m.id].pct}%</text>`;
+      }).join('');
+      return `
+        <svg viewBox="0 0 300 264" class="w-full max-w-[300px] mx-auto block" role="img" aria-label="六大语文能力雷达图">
+          ${rings}${axes}
+          <polygon points="${polyStr}" fill="color-mix(in srgb, var(--primary) 20%, transparent)" stroke="var(--primary)" stroke-width="2.2"/>
+          ${dots}${labels}
+        </svg>
+      `;
+    }
+
+    function renderDashboard() {
+      const modStats = Object.fromEntries(MODULES.map(m => [m.id, getModuleStats(m.id)]));
+      const est = getEstimatedScore();
+      const sortedWeak = [...MODULES].sort((a, b) => modStats[a.id].pct - modStats[b.id].pct);
+      const weakest = sortedWeak[0];
+      const dictDone = Object.keys(STATE.dictationPassed).length;
+      const poemDone = Object.keys(STATE.poemsMemorized).length;
+      const mistakeCount = Object.keys(STATE.mistakes).length;
+      const planCheckedCount = Object.keys(STATE.dayPlanChecked).filter(k => STATE.dayPlanChecked[k]).length;
+
+      const scoreBadge = est >= 95 ? '🏆 稳冲满分状元线' : est >= 88 ? '🌟 优等梯队 · 拔高冲100' : est >= 78 ? '📈 夯实提优 · 重点抓拉分项' : '🚀 黄金提分期 · 先拿死分再拔高';
+
+      return `
+        <div class="view-enter space-y-5">
+          <!-- Hero Summary Banner -->
+          <section class="surface-card p-4 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+            <div class="lg:col-span-7 space-y-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${scoreBadge}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border soft-success">2025/2026统编新教材校准</span>
+              </div>
+              <div class="flex items-baseline gap-3 flex-wrap">
+                <div class="text-4xl sm:text-5xl font-black math-num text-[var(--primary)]">${est}<span class="text-lg font-bold text-[var(--muted-foreground)]"> / 100分</span></div>
+                <div class="text-xs text-[var(--muted-foreground)] space-y-0.5">
+                  <div>听写过关 <strong class="math-num text-[var(--foreground)]">${dictDone}/${DICTATION_WORDS.length}</strong> 词 · 古诗文背熟 <strong class="math-num text-[var(--foreground)]">${poemDone}/${CLASSICS_DATA.length}</strong> 篇</div>
+                  <div>待歼灭错题 <strong class="math-num text-[var(--error)]">${mistakeCount}</strong> 道 · 最高连对 <strong class="math-num text-[var(--warning)]">${STATE.bestStreak}</strong> 题</div>
+                </div>
+              </div>
+
+              <!-- Master Teacher 20/80 Prescription -->
+              <div class="inset-panel p-3.5 space-y-1.5">
+                <div class="text-xs font-bold text-[var(--primary)]">👨‍🏫 清北特级名师「有限时间二八提分处方」</div>
+                <p class="text-xs sm:text-sm text-[var(--foreground)]">
+                  语文内容虽多，但期末卷 <strong>80% 的失分集中在 20% 的高频靶点</strong>！当前最急需提分的是
+                  <strong class="text-[var(--error)]">【${weakest.name}】（掌握 ${modStats[weakest.id].pct}%，${weakest.weightLabel}）</strong>。
+                  每天按“<strong>5分钟语音听写 + 5分钟古诗文遮罩 + 10分钟病句/阅读/习作公式</strong>”执行，7天即可把分数拉满！
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-2 pt-1">
+                <button onclick="startDiagnosticExam()" class="btn-primary px-3.5 py-2 text-xs sm:text-sm">⚡ 10分钟摸底诊断</button>
+                <button onclick="jumpToModulePractice('${weakest.id}')" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">🎯 猛攻最弱项：${weakest.short}</button>
+                <button onclick="switchTab('dictation')" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">🔊 开始语音听写</button>
+                <button onclick="toggleParentPlan()" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">
+                  👨‍👩‍👧 7天每天20分钟冲刺表 (${planCheckedCount}/7)
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 inset-panel p-3">
+              <div class="text-xs font-bold text-center text-[var(--muted-foreground)] mb-1">三上语文六维掌握度雷达图</div>
+              ${buildRadarSvg(modStats)}
+            </div>
+          </section>
+
+          ${SHOW_PARENT_PLAN ? renderParentPlanCard() : ''}
+
+          <!-- 6 Module Cards -->
+          <section class="space-y-3">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <h2 class="text-base font-bold">📚 六大考场得分板块全景图（点击直达专项）</h2>
+              <div class="flex items-center gap-2">
+                ${RESET_ARMED ? `
+                  <button onclick="confirmResetProgress()" class="btn-danger-confirm px-3 py-1.5 text-xs">确认清空全部进度？</button>
+                  <button onclick="cancelResetProgress()" class="btn-secondary px-2.5 py-1.5 text-xs">取消</button>
+                ` : `
+                  <button onclick="armResetProgress()" class="btn-secondary px-2.5 py-1.5 text-xs">🔄 重置进度</button>
+                `}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+              ${MODULES.map(m => {
+                const st = modStats[m.id];
+                const barColor = st.pct >= 85 ? 'var(--success)' : st.pct >= 70 ? 'var(--primary)' : 'var(--warning)';
+                return `
+                  <div class="surface-card p-4 flex flex-col justify-between gap-3">
+                    <div class="space-y-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-primary">${m.code} · ${m.weight}分</span>
+                        <span class="text-sm font-black math-num" style="color:${barColor};">${st.pct}%</span>
+                      </div>
+                      <div>
+                        <h3 class="font-bold text-sm sm:text-base">${m.name}</h3>
+                        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">${m.desc}</p>
+                      </div>
+                      <div class="w-full h-2 rounded-full bg-[var(--content)] overflow-hidden border border-[var(--card-border)]">
+                        <div class="h-full rounded-full transition-all duration-300" style="width:${st.pct}%;background:${barColor};"></div>
+                      </div>
+                      <div class="flex flex-wrap gap-1.5 pt-0.5">
+                        ${m.keyPoints.map(kp => `<span class="px-2 py-0.5 rounded-md text-xs bg-[var(--content)] border border-[var(--card-border)] text-[var(--muted-foreground)]">${kp}</span>`).join('')}
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)]">
+                      <span class="text-xs text-[var(--muted-foreground)] math-num">已掌握 ${st.mastered}/${st.total} 题</span>
+                      <div class="flex gap-1.5">
+                        ${m.targetTab !== 'practice' ? `<button onclick="openModuleLab('${m.id}')" class="btn-secondary px-2.5 py-1 text-xs">专项工具</button>` : ''}
+                        <button onclick="jumpToModulePractice('${m.id}')" class="btn-primary px-2.5 py-1 text-xs">刷题提分</button>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderParentPlanCard() {
+      return `
+        <section class="surface-card p-4 sm:p-5 space-y-3 border-2" style="border-color:color-mix(in srgb, var(--primary) 40%, var(--border));">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm sm:text-base font-bold">🗓️ 家长陪学 · 考前7天「每天20分钟」语文满分冲刺表</h3>
+              <p class="text-xs text-[var(--muted-foreground)]">拒绝题海和盲目抄写！每日 5分听写 + 5分古诗文 + 10分病句阅读习作，逐天打卡清零。</p>
+            </div>
+            <div class="flex gap-2 no-print">
+              <button onclick="copySevenDayPlan()" class="btn-secondary px-2.5 py-1.5 text-xs">📋 复制计划</button>
+              <button onclick="window.print()" class="btn-secondary px-2.5 py-1.5 text-xs">🖨️ 打印打卡表</button>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            ${SEVEN_DAY_ZH_PLAN.map(item => {
+              const checked = !!STATE.dayPlanChecked[item.id];
+              return `
+                <button onclick="toggleDayCheck('${item.id}')" class="opt-btn p-3 flex items-start gap-2.5 ${checked ? 'correct' : ''}">
+                  <span class="text-base leading-none mt-0.5">${checked ? '✅' : '⬜'}</span>
+                  <div class="text-left min-w-0">
+                    <div class="text-xs font-bold">${item.day} · ${item.theme}</div>
+                    <div class="text-xs text-[var(--muted-foreground)] mt-0.5">${item.task}</div>
+                  </div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function toggleParentPlan() { SHOW_PARENT_PLAN = !SHOW_PARENT_PLAN; renderApp(); }
+    function toggleDayCheck(id) {
+      STATE.dayPlanChecked[id] = !STATE.dayPlanChecked[id];
+      saveState(); playTone('ok'); renderApp();
+    }
+    function copySevenDayPlan() {
+      const txt = SEVEN_DAY_ZH_PLAN.map(d => `${d.day}【${d.theme}】：${d.task}`).join('\n');
+      try {
+        navigator.clipboard.writeText('【清北名师·三上语文考前7天每天20分钟冲刺表】\n' + txt);
+        showToast('已复制到剪贴板，可直接发到家庭群打卡！');
+      } catch (e) { showToast('请直接点击“打印打卡表”保存！'); }
+    }
+    function armResetProgress() { RESET_ARMED = true; renderApp(); }
+    function cancelResetProgress() { RESET_ARMED = false; renderApp(); }
+    function confirmResetProgress() {
+      STATE = DEFAULT_STATE(); saveState(); RESET_ARMED = false;
+      showToast('已重置全部语文学习记录，重新启航冲100分！'); renderApp();
+    }
+    function openModuleLab(modId) {
+      if (modId === 'm1') switchTab('dictation');
+      else if (modId === 'm3') switchTab('classics');
+      else if (modId === 'm2') { WORKSHOP_SUB = 'sentence'; switchTab('workshop'); }
+      else if (modId === 'm5') { WORKSHOP_SUB = 'reading'; switchTab('workshop'); }
+      else if (modId === 'm6') { WORKSHOP_SUB = 'essay'; switchTab('workshop'); }
+      else jumpToModulePractice(modId);
+    }
+    function jumpToModulePractice(modId) {
+      PRAC_MOD = modId; PRAC_LEVEL = 0; PRAC_CUR_Q = null;
+      switchTab('practice');
+    }
+
+    // =========================================================================
+    // 10. TAB 2: 🔊 听写与字词馆 (语音听写报幕 + 田字格解剖墙 + 60秒排雷战)
+    // =========================================================================
+    function getDictationPool() {
+      if (!DICT_ONLY_UNPASSED) return DICTATION_WORDS;
+      const un = DICTATION_WORDS.filter(d => !STATE.dictationPassed[d.w]);
+      return un.length ? un : DICTATION_WORDS;
+    }
+
+    function renderDictationView() {
+      const passedCount = Object.keys(STATE.dictationPassed).length;
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">🔊 字词听写与易错字排雷馆（占卷面22分 · 绝不丢分）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">拒绝盲目抄写！只死磕全册 24 组最高频听写易错词 + 10 大坑字解剖 + 60秒多音字闪电战。</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="setDictSub('audio')" class="nav-tab px-3 py-1.5 text-xs ${DICT_SUBTAB === 'audio' ? 'active' : ''}">🎙️ AI语音听写 (${passedCount}/${DICTATION_WORDS.length})</button>
+              <button onclick="setDictSub('tianzige')" class="nav-tab px-3 py-1.5 text-xs ${DICT_SUBTAB === 'tianzige' ? 'active' : ''}">✍️ 田字格解剖墙 (10字)</button>
+              <button onclick="setDictSub('speed')" class="nav-tab px-3 py-1.5 text-xs ${DICT_SUBTAB === 'speed' ? 'active' : ''}">⚡ 60秒多音字排雷</button>
+            </div>
+          </section>
+
+          ${DICT_SUBTAB === 'audio' ? renderDictAudioSub() : DICT_SUBTAB === 'tianzige' ? renderTianzigeSub() : renderSpeedZhSub()}
+        </div>
+      `;
+    }
+
+    function renderDictAudioSub() {
+      const pool = getDictationPool();
+      if (DICT_INDEX >= pool.length) DICT_INDEX = 0;
+      const item = pool[DICT_INDEX];
+      const isPassed = !!STATE.dictationPassed[item.w];
+      const passedCount = Object.keys(STATE.dictationPassed).length;
+      const maskedSentence = item.sentence.replaceAll(item.w, '（ ______ ）');
+
+      return `
+        <section class="surface-card p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${item.u}</span>
+              <span class="text-xs text-[var(--muted-foreground)] math-num">第 ${DICT_INDEX + 1} / ${pool.length} 词</span>
+              ${isPassed ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold border soft-success">✓ 已过关</span>` : ''}
+            </div>
+            <button onclick="toggleOnlyUnpassed()" class="btn-secondary px-3 py-1.5 text-xs">
+              ${DICT_ONLY_UNPASSED ? '🎯 当前：只练未过关词（点此切回全册）' : `🔍 只练未过关词（剩 ${DICTATION_WORDS.length - passedCount} 词）`}
+            </button>
+          </div>
+
+          <div class="inset-panel p-5 text-center space-y-3">
+            <div class="text-2xl sm:text-3xl font-black tracking-wider text-[var(--primary)]">${item.py}</div>
+            <div class="text-xs sm:text-sm text-[var(--muted-foreground)]">语境提示：${maskedSentence}</div>
+            <div class="flex flex-wrap justify-center gap-2 pt-1">
+              <button onclick="speakCurrentDictation(false)" class="btn-primary px-4 py-2 text-xs sm:text-sm">🔊 播报词语 + 例句</button>
+              <button onclick="speakCurrentDictation(true)" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">🐢 慢速复读词语</button>
+              <button onclick="toggleDictReveal()" class="btn-secondary px-3.5 py-2 text-xs sm:text-sm">${DICT_REVEALED ? '🙈 隐藏田字格答案' : '👀 核对田字格答案'}</button>
+            </div>
+
+            <!-- Type-in check or paper self-check -->
+            <div class="max-w-md mx-auto pt-2 flex gap-2">
+              <input id="dict-input" type="text" value="${escHtml(DICT_INPUT_VAL)}" oninput="DICT_INPUT_VAL=this.value"
+                onkeydown="if(event.key==='Enter') checkDictationInput()"
+                placeholder="也可直接输入汉字校验（或拿纸手写后点核对）"
+                class="flex-1 px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+              <button onclick="checkDictationInput()" class="btn-primary px-4 py-2 text-xs sm:text-sm shrink-0">核对</button>
+            </div>
+          </div>
+
+          ${DICT_REVEALED ? `
+            <div class="inset-panel p-4 space-y-3 view-enter">
+              ${DICT_LAST_RESULT === 'ok' ? `<div class="text-xs font-bold text-[var(--success)]">🎉 太棒了！字形一笔不差，已自动标记过关！</div>` : DICT_LAST_RESULT === 'err' ? `<div class="text-xs font-bold text-[var(--error)]">💡 写错了一点点，快对照下面红框田字格找出陷阱！</div>` : ''}
+              <div class="flex flex-wrap justify-center gap-3 py-1">
+                ${Array.from(item.w).map(ch => `<div class="tianzige"><span>${ch}</span></div>`).join('')}
+              </div>
+              <div class="p-3 rounded-xl border soft-error text-xs sm:text-sm">
+                <strong>🚨 名师红笔避坑：</strong>${item.trap}
+              </div>
+              <div class="flex flex-wrap justify-center gap-2">
+                <button onclick="markDictPassed(true)" class="btn-primary px-4 py-2 text-xs sm:text-sm">✅ 我在纸上写对了（过关+下一词）</button>
+                <button onclick="markDictPassed(false)" class="btn-secondary px-4 py-2 text-xs sm:text-sm">📌 写错了，保留再练（下一词）</button>
+              </div>
+            </div>
+          ` : ''}
+
+          <div class="flex items-center justify-between pt-2 border-t border-[var(--card-border)]">
+            <button onclick="stepDict(-1)" class="btn-secondary px-3 py-1.5 text-xs">← 上一词</button>
+            <div class="flex flex-wrap gap-1 justify-center max-w-lg">
+              ${pool.map((d, i) => `
+                <button onclick="jumpDict(${i})" class="w-6 h-6 rounded-md text-xs font-bold math-num border cursor-pointer ${i === DICT_INDEX ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent' : STATE.dictationPassed[d.w] ? 'soft-success' : 'bg-[var(--content)] border-[var(--border)] text-[var(--muted-foreground)]'}">${i + 1}</button>
+              `).join('')}
+            </div>
+            <button onclick="stepDict(1)" class="btn-secondary px-3 py-1.5 text-xs">下一词 →</button>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderTianzigeSub() {
+      return `
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+          ${TRICKY_CHARS.map(tc => `
+            <div class="surface-card p-4 flex items-center gap-4">
+              <div class="tianzige shrink-0"><span>${tc.ch}</span></div>
+              <div class="min-w-0 space-y-1 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="font-bold text-sm">${tc.ch} <span class="text-xs font-semibold text-[var(--primary)] ml-1">${tc.py}</span></div>
+                  <button onclick="speakZh('${tc.ch}，${tc.words}')" class="btn-secondary px-2 py-0.5 text-xs">🔊 读音</button>
+                </div>
+                <div class="text-xs font-semibold text-[var(--muted-foreground)]">结构拆解：${tc.parts} · 组词：${tc.words}</div>
+                <div class="text-xs text-[var(--error)] font-semibold">⚠️ ${tc.trap}</div>
+              </div>
+            </div>
+          `).join('')}
+        </section>
+      `;
+    }
+
+    function renderSpeedZhSub() {
+      const s = SPEED_STATE;
+      if (!s.running && !s.finished) {
+        return `
+          <section class="surface-card p-6 text-center space-y-4 max-w-xl mx-auto">
+            <div class="text-4xl">⚡</div>
+            <h3 class="text-lg font-bold">60秒多音字 · 易错字 · 标点闪电排雷战</h3>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">把全册最爱丢分的 22 个高频死穴做成二选一快问快答，练出考场 1 秒条件反射！历史最高：<strong class="math-num text-[var(--primary)]">${STATE.speedBest}</strong> 题。</p>
+            <button onclick="startSpeedZh()" class="btn-primary px-6 py-2.5 text-sm">🚀 开始 60 秒挑战</button>
+          </section>
+        `;
+      }
+      if (s.finished) {
+        const acc = s.total ? Math.round((s.score / s.total) * 100) : 0;
+        return `
+          <section class="surface-card p-6 text-center space-y-4 max-w-xl mx-auto view-enter">
+            <div class="text-4xl">${s.score >= 15 ? '🏆' : '🌟'}</div>
+            <h3 class="text-xl font-black">排雷战绩：<span class="text-[var(--primary)] math-num">${s.score}</span> 题全对（正确率 ${acc}%）</h3>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">历史最高纪录：<strong class="math-num">${STATE.speedBest}</strong> 题。考前连刷 3 轮，选择题稳稳零失误！</p>
+            <div class="flex justify-center gap-2">
+              <button onclick="startSpeedZh()" class="btn-primary px-5 py-2 text-sm">再来一轮</button>
+              <button onclick="setDictSub('audio')" class="btn-secondary px-4 py-2 text-sm">回到语音听写</button>
+            </div>
+          </section>
+        `;
+      }
+      const cur = s.pool[s.idx % s.pool.length];
+      return `
+        <section class="surface-card p-5 space-y-4 max-w-xl mx-auto">
+          <div class="flex items-center justify-between text-xs font-bold math-num">
+            <span class="px-2.5 py-1 rounded-lg border soft-warning">⏱️ 剩余 ${s.timeLeft}s</span>
+            <span class="px-2.5 py-1 rounded-lg border soft-success">已排雷 ${s.score} 题</span>
+            <button onclick="stopSpeedTimer();SPEED_STATE.finished=true;renderApp();" class="btn-secondary px-2.5 py-1 text-xs">结束本轮</button>
+          </div>
+          <div class="inset-panel p-5 text-center space-y-4">
+            <div class="text-base sm:text-lg font-bold">${cur.q}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${cur.opts.map((opt, i) => `
+                <button onclick="answerSpeedZh(${i})" class="opt-btn p-4 text-center font-bold text-base">${opt}</button>
+              `).join('')}
+            </div>
+            ${s.lastFeedback ? `<div class="text-xs font-semibold text-[var(--muted-foreground)]">${s.lastFeedback}</div>` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    function setDictSub(sub) {
+      if (SPEED_STATE.running && sub !== 'speed') stopSpeedTimer();
+      DICT_SUBTAB = sub; renderApp();
+    }
+    function toggleOnlyUnpassed() { DICT_ONLY_UNPASSED = !DICT_ONLY_UNPASSED; DICT_INDEX = 0; DICT_REVEALED = false; DICT_INPUT_VAL = ''; DICT_LAST_RESULT = null; renderApp(); }
+    function speakCurrentDictation(slow) {
+      const pool = getDictationPool();
+      const item = pool[DICT_INDEX] || DICTATION_WORDS[0];
+      speakZh(slow ? `${item.w}，${item.w}` : `${item.w}。${item.sentence}`, slow ? 0.68 : 0.88);
+    }
+    function toggleDictReveal() { DICT_REVEALED = !DICT_REVEALED; renderApp(); }
+    function checkDictationInput() {
+      const pool = getDictationPool();
+      const item = pool[DICT_INDEX] || DICTATION_WORDS[0];
+      const ok = normalizeZhAnswer(DICT_INPUT_VAL) === normalizeZhAnswer(item.w);
+      DICT_REVEALED = true;
+      DICT_LAST_RESULT = ok ? 'ok' : 'err';
+      if (ok) {
+        STATE.dictationPassed[item.w] = true;
+        saveState(); playTone('ok');
+      } else {
+        playTone('err');
+      }
+      renderApp();
+    }
+    function markDictPassed(pass) {
+      const pool = getDictationPool();
+      const item = pool[DICT_INDEX] || DICTATION_WORDS[0];
+      if (pass) { STATE.dictationPassed[item.w] = true; playTone('ok'); }
+      else { delete STATE.dictationPassed[item.w]; }
+      saveState();
+      stepDict(1);
+    }
+    function stepDict(delta) {
+      const pool = getDictationPool();
+      DICT_INDEX = (DICT_INDEX + delta + pool.length) % pool.length;
+      DICT_REVEALED = false; DICT_INPUT_VAL = ''; DICT_LAST_RESULT = null;
+      renderApp();
+    }
+    function jumpDict(i) { DICT_INDEX = i; DICT_REVEALED = false; DICT_INPUT_VAL = ''; DICT_LAST_RESULT = null; renderApp(); }
+
+    function stopSpeedTimer() {
+      if (SPEED_STATE.timer) { clearInterval(SPEED_STATE.timer); SPEED_STATE.timer = null; }
+      SPEED_STATE.running = false;
+    }
+    function startSpeedZh() {
+      stopSpeedTimer();
+      const shuffled = [...SPEED_ZH_POOL].sort(() => Math.random() - 0.5);
+      SPEED_STATE = { running: true, finished: false, timeLeft: 60, score: 0, total: 0, idx: 0, pool: shuffled, lastFeedback: '看清陷阱，果断点击！', timer: null };
+      SPEED_STATE.timer = setInterval(() => {
+        SPEED_STATE.timeLeft--;
+        if (SPEED_STATE.timeLeft <= 0) {
+          stopSpeedTimer();
+          SPEED_STATE.finished = true;
+          if (SPEED_STATE.score > STATE.speedBest) { STATE.speedBest = SPEED_STATE.score; saveState(); }
+          playTone('win');
+        }
+        renderApp();
+      }, 1000);
+      renderApp();
+    }
+    function answerSpeedZh(choiceIdx) {
+      if (!SPEED_STATE.running) return;
+      const cur = SPEED_STATE.pool[SPEED_STATE.idx % SPEED_STATE.pool.length];
+      SPEED_STATE.total++;
+      if (choiceIdx === cur.ans) {
+        SPEED_STATE.score++;
+        SPEED_STATE.lastFeedback = `✅ 秒杀！${cur.note}`;
+        playTone('ok');
+      } else {
+        SPEED_STATE.lastFeedback = `❌ 记住：${cur.note}`;
+        playTone('err');
+      }
+      SPEED_STATE.idx++;
+      if (SPEED_STATE.score > STATE.speedBest) { STATE.speedBest = SPEED_STATE.score; saveState(); }
+      renderApp();
+    }
+
+    // =========================================================================
+    // 11. TAB 3: 📜 古诗文精研实验室 (逐字点译 + 一键遮罩背诵 + 司马光精析)
+    // =========================================================================
+    function formatClassicLine(line, maskMode) {
+      let displayLine = line;
+      if (maskMode) {
+        const parts = line.split('，');
+        displayLine = parts.map((seg, idx) => {
+          if (idx % 2 === 1) {
+            const plain = seg.replaceAll('【', '').replaceAll('】', '');
+            const tail = /[。！？]$/.test(plain) ? plain.slice(-1) : '';
+            const bodyLen = plain.length - tail.length;
+            return `<span class="px-2 py-0.5 rounded-md bg-[var(--content)] border border-dashed border-[var(--primary)] text-[var(--primary)] font-bold text-sm">（${'＿'.repeat(Math.min(7, bodyLen))}）</span>${tail}`;
+          }
+          return seg;
+        }).join('，');
+      }
+      return displayLine.replace(/【([^】]+)】/g, (_, word) => {
+        const activeCls = CLASSIC_ACTIVE_WORD === word ? 'active' : '';
+        return `<span class="gloss-word ${activeCls}" onclick="selectGlossWord('${word}')">${word}</span>`;
+      });
+    }
+
+    function renderClassicsView() {
+      const cur = CLASSICS_DATA.find(c => c.id === CLASSIC_ID) || CLASSICS_DATA[0];
+      const memCount = Object.keys(STATE.poemsMemorized).length;
+      const isMem = !!STATE.poemsMemorized[cur.id];
+      const glossKeys = Object.keys(cur.glossary);
+      const activeKey = cur.glossary[CLASSIC_ACTIVE_WORD] ? CLASSIC_ACTIVE_WORD : glossKeys[0];
+
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="text-base sm:text-lg font-bold">📜 古诗文精研实验室（占卷面18分 · 已背熟 ${memCount}/${CLASSICS_DATA.length} 篇）</h2>
+                <p class="text-xs text-[var(--muted-foreground)]">点击诗句中任何<span class="text-[var(--error)] font-bold">标红实词</span>即可弹出考场标准注释；开启“遮罩自测”高效默写！</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${CLASSICS_DATA.map(c => {
+                const done = !!STATE.poemsMemorized[c.id];
+                const act = c.id === cur.id;
+                return `
+                  <button onclick="selectClassic('${c.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition ${act ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent' : done ? 'soft-success' : 'bg-[var(--content)] border-[var(--border)] text-[var(--foreground)]'}">
+                    ${done ? '✓ ' : ''}${c.title.replace(/（.*）/, '')}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <section class="surface-card p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--card-border)] pb-3">
+              <div>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <h3 class="text-lg font-black">${cur.title}</h3>
+                  <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-warning">${cur.tag}</span>
+                </div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">${cur.author}</div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <button onclick="speakClassic('${cur.id}')" class="btn-secondary px-3 py-1.5 text-xs">🔊 范读背诵</button>
+                <button onclick="toggleClassicMask()" class="btn-secondary px-3 py-1.5 text-xs">${CLASSIC_MASK ? '👁️ 显示完整原文' : '🙈 遮罩自测背诵'}</button>
+                <button onclick="toggleClassicMemorized('${cur.id}')" class="${isMem ? 'btn-secondary' : 'btn-primary'} px-3 py-1.5 text-xs">
+                  ${isMem ? '✅ 已背熟（点此取消）' : '⭐ 标记已背熟打卡'}
+                </button>
+              </div>
+            </div>
+
+            <!-- Poem / Classical Text Display -->
+            <div class="inset-panel p-5 text-center space-y-3">
+              ${cur.lines.map(ln => `
+                <div class="text-lg sm:text-xl font-bold tracking-wide leading-relaxed">${formatClassicLine(ln, CLASSIC_MASK)}</div>
+              `).join('')}
+            </div>
+
+            <!-- Tap-to-translate glossary box -->
+            <div class="p-4 rounded-xl border soft-primary space-y-2">
+              <div class="text-xs font-bold">🔎 逐字点击精译（点上方红字或下方词卡切换）：</div>
+              <div class="flex flex-wrap gap-1.5">
+                ${glossKeys.map(k => `
+                  <button onclick="selectGlossWord('${k}')" class="px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer ${k === activeKey ? 'bg-[var(--error)] text-[var(--primary-foreground)] border-transparent' : 'bg-[var(--card)] border-[var(--border)] text-[var(--foreground)]'}">${k}</button>
+                `).join('')}
+              </div>
+              <div class="text-sm font-bold text-[var(--foreground)] pt-1">
+                【${activeKey}】⇒ ${cur.glossary[activeKey]}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="inset-panel p-3.5 space-y-1">
+                <div class="text-xs font-bold text-[var(--primary)]">📖 现代白话精译</div>
+                <p class="text-xs sm:text-sm">${cur.translation}</p>
+              </div>
+              <div class="inset-panel p-3.5 space-y-1">
+                <div class="text-xs font-bold text-[var(--error)]">🎯 期末必考高频陷阱</div>
+                <p class="text-xs sm:text-sm">${cur.examPoint}</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 日积月累 · 名言谚语与秋景成语遮罩背诵卡 -->
+          <section class="surface-card p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-sm sm:text-base font-bold">📌 语文园地「日积月累」必默名言 & 秋景成语速记卡</h3>
+                <p class="text-xs text-[var(--muted-foreground)]">期末必考 4~6 分情境填空！开启遮罩，默出下半句再点揭晓。</p>
+              </div>
+              <button onclick="toggleQuotesMask()" class="btn-secondary px-3 py-1.5 text-xs">
+                ${QUOTES_MASK ? '👁️ 显示完整下半句' : '🙈 遮罩下半句自测'}
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${QUOTES_BANK.map(grp => `
+                <div class="inset-panel p-3.5 space-y-2">
+                  <div class="text-xs font-bold text-[var(--primary)]">${grp.group}</div>
+                  <div class="space-y-1.5">
+                    ${grp.items.map(it => `
+                      <div class="p-2 rounded-lg bg-[var(--card)] border border-[var(--card-border)] text-xs space-y-0.5">
+                        <div class="font-bold">
+                          <span>${it.a}</span>
+                          <span class="text-[var(--muted-foreground)]"> —— </span>
+                          ${QUOTES_MASK
+                            ? `<span class="px-2 py-0.5 rounded bg-[var(--content)] border border-dashed border-[var(--primary)] text-[var(--primary)]">（心里默背下半句）</span>`
+                            : `<span class="text-[var(--primary)]">${it.b}</span>`}
+                        </div>
+                        <div class="text-[var(--muted-foreground)]">💡 ${it.trap}</div>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    let QUOTES_MASK = false;
+    function toggleQuotesMask() { QUOTES_MASK = !QUOTES_MASK; renderApp(); }
+    function selectClassic(id) { CLASSIC_ID = id; CLASSIC_ACTIVE_WORD = ''; CLASSIC_MASK = false; renderApp(); }
+    function selectGlossWord(w) { CLASSIC_ACTIVE_WORD = w; playTone('ok'); renderApp(); }
+    function toggleClassicMask() { CLASSIC_MASK = !CLASSIC_MASK; renderApp(); }
+    function toggleClassicMemorized(id) {
+      if (STATE.poemsMemorized[id]) delete STATE.poemsMemorized[id];
+      else { STATE.poemsMemorized[id] = true; playTone('win'); showToast('🎉 已打卡背熟！古诗文掌握度已提升！'); }
+      saveState(); renderApp();
+    }
+    function speakClassic(id) {
+      const c = CLASSICS_DATA.find(x => x.id === id);
+      if (!c) return;
+      const clean = c.lines.map(l => l.replaceAll('【', '').replaceAll('】', '')).join('');
+      speakZh(`${c.title.replace(/（.*）/, '')}。${clean}`, 0.8);
+    }
+    function speakReadingPassage() {
+      speakZh(READING_LAB_TEXT.paragraphs.join(''), 0.88);
+    }
+
+    // =========================================================================
+    // 12. TAB 4: 🛠️ 病句手术台 · 阅读万能公式 · 习作积木工厂 (核心拉分50分!)
+    // =========================================================================
+    function renderWorkshopView() {
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">🛠️ 三上三大拉分专项工坊（病句14分 + 阅读16分 + 习作20分 = 50分！）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">三年级语文成绩拉开差距的关键就在这三大块！学完直接套公式上考场。</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="setWorkshopSub('sentence')" class="nav-tab px-3 py-1.5 text-xs ${WORKSHOP_SUB === 'sentence' ? 'active' : ''}">🩺 病句手术台 & 引号</button>
+              <button onclick="setWorkshopSub('reading')" class="nav-tab px-3 py-1.5 text-xs ${WORKSHOP_SUB === 'reading' ? 'active' : ''}">🔍 阅读万能公式</button>
+              <button onclick="setWorkshopSub('essay')" class="nav-tab px-3 py-1.5 text-xs ${WORKSHOP_SUB === 'essay' ? 'active' : ''}">✍️ 习作积木工厂</button>
+            </div>
+          </section>
+
+          ${WORKSHOP_SUB === 'sentence' ? renderSentenceWorkshop() : WORKSHOP_SUB === 'reading' ? renderReadingWorkshop() : renderEssayWorkshop()}
+        </div>
+      `;
+    }
+
+    function renderSentenceWorkshop() {
+      const qCase = QUOTE_LAB_CASES[QUOTE_IDX];
+      const symbols = ['改正符号', '增补符号', '删除符号'];
+      return `
+        <div class="space-y-4">
+          <section class="surface-card p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <h3 class="font-bold text-sm sm:text-base">🩺 语文园地三 · 病句手术台（点选正确修改符号，立现红笔订正）</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-warning">口诀：错字改正 · 漏字增补 · 多余删除</span>
+            </div>
+            <div class="space-y-3">
+              ${SICK_SENTENCES.map(ss => {
+                const picked = SICK_SELECTED[ss.id];
+                const isOk = picked && ss.symbol.includes(picked);
+                return `
+                  <div class="inset-panel p-3.5 space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <div class="text-sm font-bold">原病句：<span class="text-[var(--error)]">${ss.orig}</span></div>
+                      <span class="text-xs px-2 py-0.5 rounded-md bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">病因：${ss.errType}</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                      ${symbols.map(sym => `
+                        <button onclick="pickSickSymbol('${ss.id}','${sym}')" class="opt-btn px-3 py-1.5 text-xs font-bold ${picked === sym ? (ss.symbol.includes(sym) ? 'correct' : 'wrong') : ''}">
+                          ${sym}
+                        </button>
+                      `).join('')}
+                    </div>
+                    ${picked ? `
+                      <div class="p-2.5 rounded-lg border text-xs ${isOk ? 'soft-success' : 'soft-error'}">
+                        <div><strong>${isOk ? '✅ 手术成功！' : `💡 再想想：本题应用【${ss.symbol}】`}</strong></div>
+                        <div class="mt-1 text-[var(--foreground)]">修改后：<strong>${ss.fixed}</strong></div>
+                        <div class="mt-0.5 text-[var(--muted-foreground)]">${ss.explain}</div>
+                      </div>
+                    ` : ''}
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <section class="surface-card p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-bold text-sm sm:text-base">💬 语文园地四 · 引号提示语 3 位置对比器</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-error">必背口诀：前冒、中逗、后句！</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              ${QUOTE_LAB_CASES.map((c, i) => `
+                <button onclick="QUOTE_IDX=${i};STATE.workshopDone['m2_q'+${i}]=true;saveState();renderApp();" class="nav-tab px-3 py-1.5 text-xs ${QUOTE_IDX === i ? 'active' : ''}">${c.pos}</button>
+              `).join('')}
+            </div>
+            <div class="inset-panel p-4 space-y-2.5">
+              <div class="text-xs text-[var(--muted-foreground)]">无标点原句：<code>${qCase.raw}</code></div>
+              <div class="text-base sm:text-lg font-black text-[var(--primary)]">${qCase.fixed}</div>
+              <div class="p-2.5 rounded-lg border soft-warning text-xs font-semibold">📌 ${qCase.rule}</div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderReadingWorkshop() {
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <section class="lg:col-span-6 surface-card p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-sm sm:text-base">📖 ${READING_LAB_TEXT.title}</h3>
+              <button onclick="speakReadingPassage()" class="btn-secondary px-2.5 py-1 text-xs">🔊 朗读短文</button>
+            </div>
+            <div class="essay-paper space-y-3 text-sm">
+              ${READING_LAB_TEXT.paragraphs.map(p => `<p class="indent-7">${p}</p>`).join('')}
+            </div>
+            <div class="p-3 rounded-xl border soft-primary text-xs space-y-1">
+              <div class="font-bold">🏆 清北阅读理解 3 步做题法</div>
+              <div>1. 标自然段序号（①②③） → 2. 先看题干圈关键词 → 3. 回原文定位句子套公式作答！</div>
+            </div>
+          </section>
+
+          <section class="lg:col-span-6 space-y-3">
+            ${READING_LAB_TEXT.drills.map((d, i) => {
+              const rev = !!READING_REVEALED[i];
+              return `
+                <div class="surface-card p-4 space-y-2.5">
+                  <div class="text-sm font-bold">考题 ${i + 1}：${d.q}</div>
+                  <button onclick="toggleReadingDrill(${i})" class="${rev ? 'btn-secondary' : 'btn-primary'} px-3 py-1.5 text-xs">
+                    ${rev ? '🙈 收起满分答案与公式' : '✨ 点击查看满分答案 & 答题万能公式'}
+                  </button>
+                  ${rev ? `
+                    <div class="space-y-2 pt-1 view-enter">
+                      <div class="p-3 rounded-xl border soft-success text-xs sm:text-sm"><strong>✅ 满分标准答案：</strong>${d.a}</div>
+                      <div class="p-3 rounded-xl border soft-warning text-xs font-semibold">${d.formula}</div>
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')}
+          </section>
+        </div>
+      `;
+    }
+
+    const ESSAY_SELF_CHECKS = [
+      { id: 'ec1', text: '题目居中，没跑题（如《猜猜他是谁》藏住了姓名）' },
+      { id: 'ec2', text: '分了 3~4 个自然段，每段开头空两格' },
+      { id: 'ec3', text: '用上了至少 1 句比喻或拟人（五感放大镜）' },
+      { id: 'ec4', text: '标点符号占一格，对话引号符合“前冒中逗后句”' },
+      { id: 'ec5', text: '回头通读一遍，消灭了错别字和不通顺的病句' }
+    ];
+
+    function renderEssayWorkshop() {
+      const tpl = ESSAY_TEMPLATES.find(e => e.id === ESSAY_ID) || ESSAY_TEMPLATES[0];
+      const charCount = (STATE.essayDraft || '').replace(/\s/g, '').length;
+      return `
+        <div class="space-y-4">
+          <section class="surface-card p-4 space-y-3">
+            <div class="text-xs font-bold text-[var(--muted-foreground)]">选择三上期末四大必考母题（吃透这 4 篇模板，考场 95% 作文题都能直接迁移！）：</div>
+            <div class="flex flex-wrap gap-2">
+              ${ESSAY_TEMPLATES.map(e => `
+                <button onclick="ESSAY_ID='${e.id}';renderApp();" class="nav-tab px-3 py-1.5 text-xs ${ESSAY_ID === e.id ? 'active' : ''}">${e.title}</button>
+              `).join('')}
+            </div>
+
+            <!-- Before vs After Comparison -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
+              <div class="inset-panel p-3.5 space-y-1.5">
+                <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-error">❌ 干巴流水账（13分三类文）</span>
+                <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">${tpl.boring}</p>
+              </div>
+              <div class="inset-panel p-3.5 space-y-1.5 border-2" style="border-color:color-mix(in srgb, var(--success) 45%, var(--border));">
+                <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-success">🏆 清北一类文升级版（19~20分）</span>
+                <p class="text-xs sm:text-sm font-medium">${tpl.vivid}</p>
+              </div>
+            </div>
+
+            <!-- 4-step Scaffold + Gold Word Bank -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="inset-panel p-3.5 space-y-1.5">
+                <div class="text-xs font-bold text-[var(--primary)]">🧱 四段一类文搭积木支架</div>
+                <ul class="space-y-1 text-xs">
+                  ${tpl.blocks.map(b => `<li>• ${b}</li>`).join('')}
+                </ul>
+              </div>
+              <div class="inset-panel p-3.5 space-y-2">
+                <div class="text-xs font-bold text-[var(--warning)]">✨ 点击高分好词直接插入下方练笔框：</div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${tpl.goldWords.map(w => `
+                    <button onclick="insertGoldWord('${w}')" class="btn-secondary px-2.5 py-1 text-xs">+ ${w}</button>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Interactive Mini-Essay Box + 5-item Checklist -->
+          <section class="surface-card p-4 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div class="lg:col-span-7 space-y-2">
+              <div class="flex items-center justify-between">
+                <label for="essay-draft-area" class="text-sm font-bold">📝 考前微练笔实战框（练写 1 段神仙开头或细节）</label>
+                <span id="essay-char-badge" class="text-xs font-bold math-num px-2 py-0.5 rounded-md border ${charCount >= 80 ? 'soft-success' : 'soft-primary'}">已写 ${charCount} 字（微练笔目标 ≥80字）</span>
+              </div>
+              <textarea id="essay-draft-area" rows="5" oninput="updateEssayDraft(this.value)"
+                placeholder="试着点击上方好词，用五感放大镜写一段精彩画面吧！例如：一阵秋风拂过，金黄的银杏叶像一把把小扇子……"
+                class="w-full p-3 rounded-xl border border-[var(--border)] bg-[var(--content)] text-sm text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]">${escHtml(STATE.essayDraft || '')}</textarea>
+            </div>
+            <div class="lg:col-span-5 space-y-2">
+              <div class="text-sm font-bold">✅ 考场交卷前 5 步自查表</div>
+              <div class="space-y-1.5">
+                ${ESSAY_SELF_CHECKS.map(chk => {
+                  const done = !!STATE.essayChecks[chk.id];
+                  return `
+                    <button onclick="toggleEssayCheck('${chk.id}')" class="opt-btn w-full px-3 py-2 text-xs flex items-center gap-2 ${done ? 'correct' : ''}">
+                      <span>${done ? '✅' : '⬜'}</span>
+                      <span>${chk.text}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function setWorkshopSub(s) { WORKSHOP_SUB = s; renderApp(); }
+    function pickSickSymbol(id, sym) {
+      SICK_SELECTED[id] = sym;
+      const item = SICK_SENTENCES.find(x => x.id === id);
+      if (item && item.symbol.includes(sym)) {
+        STATE.workshopDone['m2_' + id] = true; saveState(); playTone('ok');
+      } else { playTone('err'); }
+      renderApp();
+    }
+    function toggleReadingDrill(i) {
+      READING_REVEALED[i] = !READING_REVEALED[i];
+      STATE.workshopDone['m5_r' + i] = true; saveState(); renderApp();
+    }
+    function updateEssayDraft(val) {
+      STATE.essayDraft = val;
+      const len = val.replace(/\s/g, '').length;
+      if (len >= 30) STATE.workshopDone['m6_draft'] = true;
+      saveState();
+      const badge = document.getElementById('essay-char-badge');
+      if (badge) {
+        badge.textContent = `已写 ${len} 字（微练笔目标 ≥80字）`;
+        badge.className = `text-xs font-bold math-num px-2 py-0.5 rounded-md border ${len >= 80 ? 'soft-success' : 'soft-primary'}`;
+      }
+    }
+    function insertGoldWord(w) {
+      STATE.essayDraft = (STATE.essayDraft || '') + w;
+      STATE.workshopDone['m6_draft'] = true;
+      saveState(); playTone('ok'); renderApp();
+    }
+    function toggleEssayCheck(id) {
+      STATE.essayChecks[id] = !STATE.essayChecks[id];
+      STATE.workshopDone['m6_chk'] = true;
+      saveState(); playTone('ok'); renderApp();
+    }
+
+    // =========================================================================
+    // 13. TAB 5: ⚔️ 三阶闯关题库 (Lv.1固本 / Lv.2排雷 / Lv.3清北拔高 + 启发提示)
+    // =========================================================================
+    function getFilteredPracticePool() {
+      return STATIC_QUESTIONS.filter(q =>
+        (PRAC_MOD === 'all' || q.mod === PRAC_MOD) &&
+        (PRAC_LEVEL === 0 || q.level === PRAC_LEVEL)
+      );
+    }
+
+    function pickNextPracticeQuestion(forceDynamic = false) {
+      PRAC_SELECTED = null; PRAC_INPUT = ''; PRAC_SHOW_HINT = false; PRAC_SUBMITTED = false; PRAC_IS_CORRECT = false;
+      if (forceDynamic) {
+        const targetMod = PRAC_MOD === 'm3' ? 'm3' : 'm1';
+        PRAC_CUR_Q = generateDynamicZhQuestion(targetMod);
+        return;
+      }
+      const pool = getFilteredPracticePool();
+      if (!pool.length) { PRAC_CUR_Q = STATIC_QUESTIONS[0]; return; }
+      // Prefer missed or unseen questions first!
+      const unseen = pool.filter(q => STATE.questionStatus[q.id] !== 'mastered' && (!PRAC_CUR_Q || q.id !== PRAC_CUR_Q.id));
+      const src = unseen.length ? unseen : pool.filter(q => !PRAC_CUR_Q || q.id !== PRAC_CUR_Q.id);
+      PRAC_CUR_Q = (src.length ? src : pool)[randInt(0, (src.length ? src : pool).length - 1)];
+    }
+
+    function setPracticeFilter(mod, lvl) {
+      if (mod !== null) PRAC_MOD = mod;
+      if (lvl !== null) PRAC_LEVEL = lvl;
+      pickNextPracticeQuestion();
+      renderApp();
+    }
+
+    function renderPracticeView() {
+      if (!PRAC_CUR_Q) pickNextPracticeQuestion();
+      const q = PRAC_CUR_Q;
+      const pool = getFilteredPracticePool();
+      const masteredInPool = pool.filter(x => STATE.questionStatus[x.id] === 'mastered').length;
+      const modInfo = MOD_MAP[q.mod];
+      const lvlLabel = q.level === 1 ? 'Lv.1 固本稳分' : q.level === 2 ? 'Lv.2 高频排雷' : 'Lv.3 清北拔高';
+      const lvlCls = q.level === 1 ? 'soft-success' : q.level === 2 ? 'soft-warning' : 'soft-error';
+
+      return `
+        <div class="view-enter space-y-4">
+          <!-- Filters -->
+          <section class="surface-card p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="setPracticeFilter('all', null)" class="nav-tab px-2.5 py-1 text-xs ${PRAC_MOD === 'all' ? 'active' : ''}">全册综合 (${STATIC_QUESTIONS.length}题)</button>
+                ${MODULES.map(m => `
+                  <button onclick="setPracticeFilter('${m.id}', null)" class="nav-tab px-2.5 py-1 text-xs ${PRAC_MOD === m.id ? 'active' : ''}">${m.short}</button>
+                `).join('')}
+              </div>
+              <div class="flex items-center gap-1.5">
+                ${[0, 1, 2, 3].map(lv => `
+                  <button onclick="setPracticeFilter(null, ${lv})" class="px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer ${PRAC_LEVEL === lv ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent' : 'bg-[var(--content)] border-[var(--border)] text-[var(--muted-foreground)]'}">
+                    ${lv === 0 ? '全部难度' : lv === 1 ? 'Lv.1固本' : lv === 2 ? 'Lv.2排雷' : 'Lv.3拔高'}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+              <span>当前筛选已掌握：<strong class="math-num text-[var(--foreground)]">${masteredInPool} / ${pool.length}</strong> 题</span>
+              <button onclick="pickNextPracticeQuestion(true);renderApp();" class="btn-secondary px-2.5 py-1 text-xs">🎲 随机生成听写/默写变式题</button>
+            </div>
+          </section>
+
+          <!-- Question Card -->
+          <section class="surface-card p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${modInfo.short}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${lvlCls}">${lvlLabel}</span>
+                <span class="text-xs text-[var(--muted-foreground)] font-semibold">${q.tag}</span>
+              </div>
+              <button onclick="PRAC_SHOW_HINT=!PRAC_SHOW_HINT;renderApp();" class="btn-secondary px-3 py-1 text-xs">
+                💡 ${PRAC_SHOW_HINT ? '隐藏思路提示' : '名师思路提示（不泄答案）'}
+              </button>
+            </div>
+
+            <div class="text-base sm:text-lg font-bold leading-relaxed">${q.prompt}</div>
+
+            ${PRAC_SHOW_HINT ? `
+              <div class="p-3 rounded-xl border soft-warning text-xs sm:text-sm view-enter">
+                <strong>🧭 启发提示：</strong>${q.hint}
+              </div>
+            ` : ''}
+
+            ${q.type === 'choice' ? `
+              <div class="grid grid-cols-1 gap-2.5">
+                ${q.options.map((opt, idx) => {
+                  const letter = String.fromCharCode(65 + idx);
+                  let cls = '';
+                  if (PRAC_SUBMITTED) {
+                    if (idx === q.answer) cls = 'correct';
+                    else if (idx === PRAC_SELECTED) cls = 'wrong';
+                  } else if (idx === PRAC_SELECTED) {
+                    cls = 'selected';
+                  }
+                  return `
+                    <button ${PRAC_SUBMITTED ? 'disabled' : ''} onclick="PRAC_SELECTED=${idx};renderApp();" class="opt-btn p-3.5 text-sm font-medium flex items-start gap-2.5 ${cls}">
+                      <span class="w-6 h-6 rounded-full border border-[var(--border)] flex items-center justify-center text-xs font-bold shrink-0 bg-[var(--card)]">${letter}</span>
+                      <span>${opt}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            ` : `
+              <div class="max-w-md space-y-2">
+                <input id="prac-input" type="text" ${PRAC_SUBMITTED ? 'disabled' : ''} value="${escHtml(PRAC_INPUT)}"
+                  oninput="PRAC_INPUT=this.value"
+                  onkeydown="if(event.key==='Enter' && !PRAC_SUBMITTED) submitPracticeAnswer()"
+                  placeholder="请输入你的汉字答案（按回车键提交）"
+                  class="w-full px-4 py-3 rounded-xl border border-[var(--border)] bg-[var(--content)] text-base font-bold text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+              </div>
+            `}
+
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              ${!PRAC_SUBMITTED ? `
+                <button onclick="submitPracticeAnswer()" class="btn-primary px-5 py-2.5 text-sm">提交答案</button>
+                <button onclick="pickNextPracticeQuestion();renderApp();" class="btn-secondary px-4 py-2.5 text-sm">换一题</button>
+              ` : `
+                <button onclick="pickNextPracticeQuestion();renderApp();" class="btn-primary px-5 py-2.5 text-sm">下一题 →</button>
+              `}
+            </div>
+
+            ${PRAC_SUBMITTED ? renderTeacherBreakdown(q, PRAC_IS_CORRECT) : ''}
+          </section>
+        </div>
+      `;
+    }
+
+    function renderTeacherBreakdown(q, isCorrect) {
+      const correctDisplay = q.type === 'choice'
+        ? `${String.fromCharCode(65 + q.answer)}. ${q.options[q.answer]}`
+        : q.answer;
+      return `
+        <div class="inset-panel p-4 space-y-3 view-enter border-2" style="border-color:${isCorrect ? 'var(--success)' : 'var(--error)'};">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="text-sm font-black ${isCorrect ? 'text-[var(--success)]' : 'text-[var(--error)]'}">
+              ${isCorrect ? '🎉 回答正确！掌握度已提升！' : `❌ 差一点点！已自动收入【错题歼灭本】`}
+            </div>
+            <span class="px-2.5 py-0.5 rounded-lg text-xs font-bold border soft-success">标准答案：${correctDisplay}</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--card-border)] space-y-1">
+              <div class="font-bold text-[var(--primary)]">🎯 考点精析与步骤</div>
+              <div class="text-[var(--muted-foreground)]">${q.tip}</div>
+              ${q.steps.map(s => `<div>${s}</div>`).join('')}
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--card-border)] space-y-1.5">
+              <div><strong class="text-[var(--error)]">⚠️ 高频易错坑：</strong>${q.trap}</div>
+              <div class="p-2 rounded-md soft-primary font-bold">🎵 考场速记口诀：${q.chant}</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function submitPracticeAnswer() {
+      const q = PRAC_CUR_Q;
+      if (!q || PRAC_SUBMITTED) return;
+      if (q.type === 'choice' && PRAC_SELECTED === null) { showToast('请先选择一个选项哦！'); return; }
+      if (q.type === 'input' && !PRAC_INPUT.trim()) { showToast('请先输入你的答案哦！'); return; }
+      const userVal = q.type === 'choice' ? PRAC_SELECTED : PRAC_INPUT;
+      const myText = q.type === 'choice' ? q.options[PRAC_SELECTED] : PRAC_INPUT.trim();
+      PRAC_IS_CORRECT = checkQuestionAnswer(q, userVal);
+      PRAC_SUBMITTED = true;
+      recordOutcome(q, PRAC_IS_CORRECT, myText);
+      if (PRAC_IS_CORRECT) {
+        playTone('ok');
+        if (STATE.streak > 0 && STATE.streak % 5 === 0) { fireConfetti(); showToast(`🔥 连续答对 ${STATE.streak} 题！势不可挡！`); }
+      } else {
+        playTone('err');
+      }
+      renderApp();
+    }
+
+    // =========================================================================
+    // 14. TAB 6: 📝 100分仿真考场 (摸底卷 + 仿真A卷 + 提优B卷 + 智能靶向C卷)
+    // =========================================================================
+    function stopExamTimer() {
+      if (EXAM_STATE.timer) { clearInterval(EXAM_STATE.timer); EXAM_STATE.timer = null; }
+    }
+
+    function buildAdaptivePaperItems() {
+      const missedIds = Object.keys(STATE.mistakes);
+      const sortedMods = [...MODULES].sort((a, b) => getModuleStats(a.id).pct - getModuleStats(b.id).pct).map(m => m.id);
+      const picked = [];
+      const seen = new Set();
+      const pushId = (id) => { if (!seen.has(id) && QUESTION_MAP[id]) { seen.add(id); picked.push(id); } };
+
+      missedIds.forEach(pushId);
+      for (const mId of sortedMods) {
+        STATIC_QUESTIONS.filter(q => q.mod === mId && q.level <= 2).forEach(q => {
+          if (picked.length < 20) pushId(q.id);
+        });
+      }
+      STATIC_QUESTIONS.forEach(q => { if (picked.length < 20) pushId(q.id); });
+      const main = picked.slice(0, 20).map(id => ({ id, pts: 5, isBonus: false }));
+
+      const bonusCandidates = STATIC_QUESTIONS.filter(q => q.level === 3 && !seen.has(q.id));
+      const bonus = bonusCandidates.slice(0, 2).map(q => ({ id: q.id, pts: 5, isBonus: true }));
+      return [...main, ...bonus];
+    }
+
+    function startDiagnosticExam() {
+      switchTab('exam');
+      startExam('diag');
+    }
+
+    function startExam(typeId) {
+      stopExamTimer();
+      let title = '', duration = 1800, items = [];
+      if (typeId === 'paperC') {
+        title = '智能靶向弱项卷（千人千面 · 100+10）';
+        duration = 1800;
+        items = buildAdaptivePaperItems();
+      } else {
+        const bp = EXAM_BLUEPRINTS[typeId];
+        if (!bp) return;
+        title = bp.title;
+        duration = bp.durationSec;
+        items = [
+          ...bp.main.map(x => ({ id: x.id, pts: x.pts, isBonus: false })),
+          ...bp.bonus.map(x => ({ id: x.id, pts: x.pts, isBonus: true }))
+        ];
+      }
+      EXAM_STATE = {
+        active: true, finished: false, blueprintId: typeId, title,
+        items, answers: {}, timeLeft: duration, timer: null, submitArmed: false, report: null
+      };
+      EXAM_STATE.timer = setInterval(() => {
+        EXAM_STATE.timeLeft--;
+        const tEl = document.getElementById('exam-timer-txt');
+        if (tEl) tEl.textContent = formatSec(EXAM_STATE.timeLeft);
+        if (EXAM_STATE.timeLeft <= 0) {
+          finishExam();
+        }
+      }, 1000);
+      renderApp();
+    }
+
+    function formatSec(sec) {
+      const s = Math.max(0, sec);
+      const mm = String(Math.floor(s / 60)).padStart(2, '0');
+      const ss = String(s % 60).padStart(2, '0');
+      return `${mm}:${ss}`;
+    }
+
+    function setExamAnswer(qid, val) {
+      EXAM_STATE.answers[qid] = val;
+      EXAM_STATE.submitArmed = false;
+    }
+
+    function armSubmitExam() {
+      const answeredCount = Object.keys(EXAM_STATE.answers).filter(k => String(EXAM_STATE.answers[k]).trim() !== '').length;
+      if (answeredCount < EXAM_STATE.items.length && !EXAM_STATE.submitArmed) {
+        EXAM_STATE.submitArmed = true;
+        renderApp();
+        return;
+      }
+      finishExam();
+    }
+
+    function finishExam() {
+      stopExamTimer();
+      let mainScore = 0, bonusScore = 0, correctCount = 0;
+      const details = EXAM_STATE.items.map(it => {
+        const q = getQuestionById(it.id);
+        const rawAns = EXAM_STATE.answers[it.id];
+        const hasAns = rawAns !== undefined && rawAns !== null && String(rawAns).trim() !== '';
+        const ok = hasAns ? checkQuestionAnswer(q, rawAns) : false;
+        const myText = !hasAns ? '（未作答）' : q.type === 'choice' ? q.options[Number(rawAns)] : String(rawAns).trim();
+        if (ok) {
+          correctCount++;
+          if (it.isBonus) bonusScore += it.pts; else mainScore += it.pts;
+        }
+        recordOutcome(q, ok, myText);
+        return { it, q, ok, myText };
+      });
+
+      STATE.examsHistory.unshift({
+        type: EXAM_STATE.blueprintId, title: EXAM_STATE.title,
+        mainScore, bonusScore, ts: Date.now()
+      });
+      if (STATE.examsHistory.length > 10) STATE.examsHistory.pop();
+      saveState();
+
+      EXAM_STATE.active = false;
+      EXAM_STATE.finished = true;
+      EXAM_STATE.report = { mainScore, bonusScore, correctCount, total: EXAM_STATE.items.length, details };
+      if (mainScore >= 90) { playTone('win'); fireConfetti(); } else { playTone('ok'); }
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderExamView() {
+      if (EXAM_STATE.active) return renderExamActive();
+      if (EXAM_STATE.finished && EXAM_STATE.report) return renderExamReport();
+
+      const cards = [
+        EXAM_BLUEPRINTS.diag,
+        EXAM_BLUEPRINTS.paperA,
+        EXAM_BLUEPRINTS.paperB,
+        {
+          id: 'paperC', title: '智能靶向弱项卷 · 千人千面', badge: '🎯 精准提分', durationSec: 1800,
+          desc: '系统自动优先抓取你的错题本与最弱板块组卷（100分主卷 + 10分清北附加题），专治屡错屡犯！'
+        }
+      ];
+
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 sm:p-5 space-y-1">
+            <h2 class="text-base sm:text-lg font-bold">📝 100分仿真考场（交卷即出诊断报告 + 自动收录错题）</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">建议考前至少完成 1 次摸底卷 + A卷 + B卷，提前适应期末出题节奏与时间分配！</p>
+          </section>
+
+          <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${cards.map(c => `
+              <div class="surface-card p-5 flex flex-col justify-between gap-3">
+                <div class="space-y-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border soft-primary">${c.badge}</span>
+                    <span class="text-xs font-semibold text-[var(--muted-foreground)] math-num">⏱️ ${Math.round(c.durationSec / 60)} 分钟</span>
+                  </div>
+                  <h3 class="text-base font-bold">${c.title}</h3>
+                  <p class="text-xs text-[var(--muted-foreground)]">${c.desc}</p>
+                </div>
+                <button onclick="startExam('${c.id}')" class="btn-primary w-full py-2.5 text-sm">开始计时作答</button>
+              </div>
+            `).join('')}
+          </section>
+
+          ${STATE.examsHistory.length ? `
+            <section class="surface-card p-4 space-y-2.5">
+              <h3 class="text-sm font-bold">📈 历次模考成绩曲线</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                ${STATE.examsHistory.slice(0, 6).map(h => `
+                  <div class="inset-panel p-3 flex items-center justify-between text-xs">
+                    <div class="min-w-0 pr-2">
+                      <div class="font-bold truncate">${h.title}</div>
+                      <div class="text-[var(--muted-foreground)]">${new Date(h.ts).toLocaleDateString()}</div>
+                    </div>
+                    <div class="text-right shrink-0 math-num font-black text-base text-[var(--primary)]">
+                      ${h.mainScore}${h.bonusScore ? `<span class="text-xs text-[var(--warning)]">+${h.bonusScore}</span>` : ''}分
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </section>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function renderExamActive() {
+      const answeredCount = Object.keys(EXAM_STATE.answers).filter(k => String(EXAM_STATE.answers[k]).trim() !== '').length;
+      return `
+        <div class="view-enter space-y-4">
+          <div class="surface-card p-3.5 sticky top-[108px] z-20 flex flex-wrap items-center justify-between gap-2">
+            <div class="font-bold text-sm truncate">${EXAM_STATE.title}</div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-lg border soft-primary text-xs font-bold math-num">已答 ${answeredCount}/${EXAM_STATE.items.length}</span>
+              <span class="px-2.5 py-1 rounded-lg border soft-warning text-xs font-bold math-num">⏱️ <span id="exam-timer-txt">${formatSec(EXAM_STATE.timeLeft)}</span></span>
+              ${EXAM_STATE.submitArmed ? `
+                <button onclick="finishExam()" class="btn-danger-confirm px-3 py-1.5 text-xs">还有未答题目，确认交卷</button>
+                <button onclick="EXAM_STATE.submitArmed=false;renderApp();" class="btn-secondary px-2.5 py-1.5 text-xs">继续检查</button>
+              ` : `
+                <button onclick="armSubmitExam()" class="btn-primary px-4 py-1.5 text-xs">交卷评分</button>
+              `}
+            </div>
+          </div>
+
+          <div class="space-y-3.5">
+            ${EXAM_STATE.items.map((it, idx) => {
+              const q = getQuestionById(it.id);
+              const val = EXAM_STATE.answers[it.id];
+              return `
+                <div class="surface-card p-4 sm:p-5 space-y-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="px-2 py-0.5 rounded-md text-xs font-bold math-num ${it.isBonus ? 'soft-warning border' : 'soft-primary border'}">
+                        ${it.isBonus ? `附加题 +${it.pts}分` : `第 ${idx + 1} 题 · ${it.pts}分`}
+                      </span>
+                      <span class="text-xs text-[var(--muted-foreground)]">${MOD_MAP[q.mod].short} · ${q.tag}</span>
+                    </div>
+                  </div>
+                  <div class="text-sm sm:text-base font-bold leading-relaxed">${q.prompt}</div>
+                  ${q.type === 'choice' ? `
+                    <div class="grid grid-cols-1 gap-2">
+                      ${q.options.map((opt, oi) => `
+                        <button onclick="setExamAnswer('${it.id}', ${oi});renderApp();" class="opt-btn p-3 text-xs sm:text-sm flex items-start gap-2 ${Number(val) === oi && val !== undefined ? 'selected' : ''}">
+                          <span class="font-bold">${String.fromCharCode(65 + oi)}.</span>
+                          <span>${opt}</span>
+                        </button>
+                      `).join('')}
+                    </div>
+                  ` : `
+                    <input type="text" value="${escHtml(val || '')}" oninput="setExamAnswer('${it.id}', this.value)"
+                      placeholder="请输入汉字答案（不带标点）"
+                      class="w-full max-w-md px-3.5 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--content)] text-sm font-bold text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+                  `}
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <div class="flex justify-center pb-6">
+            ${EXAM_STATE.submitArmed ? `
+              <div class="flex gap-2">
+                <button onclick="finishExam()" class="btn-danger-confirm px-6 py-2.5 text-sm">确认现在交卷并评分</button>
+                <button onclick="EXAM_STATE.submitArmed=false;renderApp();" class="btn-secondary px-4 py-2.5 text-sm">回去补答</button>
+              </div>
+            ` : `
+              <button onclick="armSubmitExam()" class="btn-primary px-8 py-3 text-sm">✅ 全部检查完毕，交卷评分</button>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderExamReport() {
+      const r = EXAM_STATE.report;
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-6 text-center space-y-3 relative overflow-hidden">
+            <div class="inline-block px-4 py-1 rounded-full border-2 text-xs font-black stamp-anim ${r.mainScore >= 95 ? 'soft-success' : r.mainScore >= 85 ? 'soft-primary' : 'soft-warning'}">
+              ${r.mainScore >= 95 ? '🏆 状元满分线' : r.mainScore >= 85 ? '🌟 优秀稳升' : '🚀 查漏提分大好时机'}
+            </div>
+            <h2 class="text-lg font-bold">${EXAM_STATE.title} · 成绩单</h2>
+            <div class="text-5xl font-black math-num text-[var(--primary)]">
+              ${r.mainScore}<span class="text-xl text-[var(--muted-foreground)]"> / 100分</span>
+              ${r.bonusScore ? `<span class="text-2xl text-[var(--warning)] ml-2">+ ${r.bonusScore} 附加分</span>` : ''}
+            </div>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+              共答对 <strong class="math-num text-[var(--foreground)]">${r.correctCount} / ${r.total}</strong> 题，错题已自动全部收录至【错题歼灭本】！
+            </p>
+            <div class="flex flex-wrap justify-center gap-2 pt-2">
+              <button onclick="EXAM_STATE.finished=false;renderApp();" class="btn-secondary px-4 py-2 text-xs sm:text-sm">返回考场大厅</button>
+              <button onclick="switchTab('mistakes')" class="btn-primary px-4 py-2 text-xs sm:text-sm">📕 立刻去歼灭错题涨分</button>
+              <button onclick="switchTab('dashboard')" class="btn-secondary px-4 py-2 text-xs sm:text-sm">🎯 查看最新雷达图</button>
+            </div>
+          </section>
+
+          <section class="space-y-3">
+            <h3 class="text-sm sm:text-base font-bold">📋 逐题名师批阅与解析</h3>
+            ${r.details.map((d, i) => `
+              <div class="surface-card p-4 space-y-2 border-l-4" style="border-left-color:${d.ok ? 'var(--success)' : 'var(--error)'};">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span class="font-bold">${d.it.isBonus ? '附加题' : `第 ${i + 1} 题`}（${MOD_MAP[d.q.mod].short} · ${d.it.pts}分）</span>
+                  <span class="font-bold ${d.ok ? 'text-[var(--success)]' : 'text-[var(--error)]'}">${d.ok ? '✅ 正确' : `❌ 错误 · 你的答案：${d.myText}`}</span>
+                </div>
+                <div class="text-sm font-semibold">${d.q.prompt}</div>
+                <div class="text-xs text-[var(--muted-foreground)]">
+                  <strong class="text-[var(--success)]">标答：</strong>${d.q.type === 'choice' ? `${String.fromCharCode(65 + d.q.answer)}. ${d.q.options[d.q.answer]}` : d.q.answer} ｜
+                  <strong class="text-[var(--primary)]">口诀：</strong>${d.q.chant}
+                </div>
+              </div>
+            `).join('')}
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 15. TAB 7: 📕 错题歼灭本 (原题重做 · 消错即刻涨分 · 一键打印考前复盘纸)
+    // =========================================================================
+    function renderMistakesView() {
+      const list = Object.values(STATE.mistakes)
+        .map(m => ({ meta: m, q: getQuestionById(m.id) }))
+        .filter(x => !!x.q)
+        .sort((a, b) => b.meta.lastWrong - a.meta.lastWrong);
+
+      if (!list.length) {
+        return `
+          <div class="view-enter surface-card p-8 text-center space-y-3 max-w-xl mx-auto">
+            <div class="text-5xl">🎉</div>
+            <h2 class="text-xl font-black">太棒了！错题本已经全部清零！</h2>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">每一道被歼灭的错题，都是期末试卷上稳拿的分数。继续挑战名校提优B卷吧！</p>
+            <div class="flex justify-center gap-2 pt-2">
+              <button onclick="switchTab('exam')" class="btn-primary px-5 py-2 text-sm">📝 挑战名校提优B卷</button>
+              <button onclick="switchTab('practice')" class="btn-secondary px-4 py-2 text-sm">⚔️ 继续三阶闯关</button>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="view-enter space-y-4">
+          <section class="surface-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">📕 错题歼灭本（共 <span class="math-num text-[var(--error)]">${list.length}</span> 道待清零 · 消错即刻涨分！）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">点击“原题重做”，答对立刻移出错题本并同步拉升你的雷达图与预估分数！</p>
+            </div>
+            <button onclick="window.print()" class="btn-secondary px-3.5 py-2 text-xs no-print">🖨️ 打印考前错题复盘单</button>
+          </section>
+
+          <div class="space-y-3">
+            ${list.map(({ meta, q }) => {
+              const isRedoing = MISTAKE_REDO_ID === q.id;
+              return `
+                <div class="surface-card p-4 sm:p-5 space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-primary">${MOD_MAP[q.mod].short}</span>
+                      <span class="px-2 py-0.5 rounded-md text-xs font-bold border soft-error math-num">错 ${meta.count} 次</span>
+                      <span class="text-xs text-[var(--muted-foreground)]">${q.tag}</span>
+                    </div>
+                    <button onclick="toggleMistakeRedo('${q.id}')" class="btn-primary px-3 py-1.5 text-xs no-print">
+                      ${isRedoing ? '收起作答' : '⚔️ 原题重做歼灭'}
+                    </button>
+                  </div>
+                  <div class="text-sm sm:text-base font-bold">${q.prompt}</div>
+
+                  ${isRedoing ? `
+                    <div class="inset-panel p-4 space-y-3 view-enter no-print">
+                      ${q.type === 'choice' ? `
+                        <div class="grid grid-cols-1 gap-2">
+                          ${q.options.map((opt, oi) => `
+                            <button onclick="submitMistakeRedo('${q.id}', ${oi})" class="opt-btn p-3 text-xs sm:text-sm text-left">
+                              <strong>${String.fromCharCode(65 + oi)}.</strong> ${opt}
+                            </button>
+                          `).join('')}
+                        </div>
+                      ` : `
+                        <div class="flex gap-2 max-w-md">
+                          <input type="text" value="${escHtml(MISTAKE_REDO_VAL)}" oninput="MISTAKE_REDO_VAL=this.value"
+                            onkeydown="if(event.key==='Enter') submitMistakeRedo('${q.id}', MISTAKE_REDO_VAL)"
+                            placeholder="重新输入正确答案"
+                            class="flex-1 px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm font-bold text-[var(--foreground)]" />
+                          <button onclick="submitMistakeRedo('${q.id}', MISTAKE_REDO_VAL)" class="btn-primary px-4 py-2 text-xs">提交歼灭</button>
+                        </div>
+                      `}
+                      ${MISTAKE_REDO_ERR ? `<div class="text-xs font-bold text-[var(--error)]">💡 还是差一点！记住口诀：${q.chant}</div>` : ''}
+                    </div>
+                  ` : `
+                    <div class="text-xs text-[var(--muted-foreground)] space-y-1">
+                      <div>上次误答：${meta.myAns || '未填'} ｜ <strong class="text-[var(--error)]">避坑：</strong>${q.trap}</div>
+                      <div class="text-[var(--primary)] font-semibold">🎵 口诀：${q.chant}</div>
+                    </div>
+                  `}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleMistakeRedo(qid) {
+      MISTAKE_REDO_ID = MISTAKE_REDO_ID === qid ? null : qid;
+      MISTAKE_REDO_VAL = ''; MISTAKE_REDO_ERR = false;
+      renderApp();
+    }
+
+    function submitMistakeRedo(qid, val) {
+      const q = getQuestionById(qid);
+      if (!q) return;
+      const before = getEstimatedScore();
+      if (checkQuestionAnswer(q, val)) {
+        delete STATE.mistakes[qid];
+        STATE.questionStatus[qid] = 'mastered';
+        STATE.streak++;
+        if (STATE.streak > STATE.bestStreak) STATE.bestStreak = STATE.streak;
+        saveState();
+        const after = getEstimatedScore();
+        const delta = after - before;
+        MISTAKE_REDO_ID = null; MISTAKE_REDO_VAL = ''; MISTAKE_REDO_ERR = false;
+        playTone('win');
+        showToast(delta > 0 ? `🎉 错题已歼灭！预估成绩立刻上涨 +${delta} 分！` : '🎉 错题已彻底歼灭！离满分又近一步！');
+        if (Object.keys(STATE.mistakes).length === 0) fireConfetti();
+      } else {
+        MISTAKE_REDO_ERR = true;
+        playTone('err');
+      }
+      renderApp();
+    }
+
+    // Bootstrap
+    renderApp();
+  
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./sw.js").then(function() {
+          var badge = document.getElementById("pwa-offline-badge");
+          if (badge) badge.textContent = "✅ 已开启离线缓存 · 断网/飞行模式也能用";
+        }).catch(function() {});
+      });
+    }
+
+  </script>
+</body>
+</html>

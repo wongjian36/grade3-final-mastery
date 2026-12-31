@@ -1,0 +1,14 @@
+{
+  "name": "清北名师 · 小学三上冲刺100分",
+  "short_name": "三上100分",
+  "description": "人教版数学 · 统编语文 · 人教PEP英语 三年级上册期末冲刺100分全科实验室（支持iPad离线缓存）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
